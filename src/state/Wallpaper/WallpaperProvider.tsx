@@ -5,7 +5,7 @@ import {
 	type ShaderUniforms,
 } from '@/components/ShaderRenderer';
 import { srgbEquals } from '@/lib/color.ts';
-import { DEFAULT_TARGET_ID } from '@/lib/resolution.ts';
+import { AUTO_TARGET_ID } from '@/lib/resolution.ts';
 import {
 	loadStoredConfig,
 	readSeedRgbFromCss,
@@ -69,13 +69,13 @@ function buildInitialConfig(): WallpaperConfig {
 		return {
 			preset: defaultTheme.preset,
 			uniforms: defaultTheme.uniforms,
-			targetId: DEFAULT_TARGET_ID,
+			targetId: AUTO_TARGET_ID,
 		};
 	}
 	return {
 		preset: 'plasma',
 		uniforms: withSeedColors({ ...DEFAULT_UNIFORMS }),
-		targetId: DEFAULT_TARGET_ID,
+		targetId: AUTO_TARGET_ID,
 	};
 }
 

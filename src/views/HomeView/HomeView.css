@@ -106,7 +106,6 @@
 	padding: var(--size-6) 0;
 	background: oklch(from var(--color-reading-surface) l c h / 0.2);
 	backdrop-filter: var(--strength-blur-heavy);
-
 }
 
 .HomeView__services-container {

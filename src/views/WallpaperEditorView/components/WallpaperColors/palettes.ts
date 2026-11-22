@@ -8,7 +8,7 @@ export const COLOR_PALETTES: ColorPalette[] = [
 	{
 		id: 'default',
 		label: 'Default',
-		colors: ['#3772bb', '#00698f', '#005c65', '#234456'],
+		colors: ['#1b2536', '#50668b', '#4f6d58', '#c1afa2'],
 	},
 	{
 		id: 'bliss',
