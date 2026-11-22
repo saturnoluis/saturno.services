@@ -4,7 +4,7 @@
 	"version": "0.0.0",
 	"type": "module",
 	"scripts": {
-		"dev": "vite",
+		"dev": "BROWSER=./scripts/open-chromium.js vite --open",
 		"build": "tsc -b && vite build",
 		"lint": "oxlint",
 		"format": "prettier --write .",

@@ -8,7 +8,7 @@ The site is a desktop metaphor: a full-screen `Desktop` hosts a fixed `Taskbar`
 at the top, a wallpaper (a live WebGL2 shader) behind everything, and draggable,
 resizable `Window`s that wrap the routed pages.
 
-> **Last updated:** November 19, 2026 — keep this document updated on a regular
+> **Last updated:** November 22, 2026 — keep this document updated on a regular
 > basis as the project evolves.
 
 > Working instructions for AI agents (workflow, conventions, commit rules) live
@@ -35,15 +35,15 @@ npm run dev       # starts Vite on http://localhost:2727
 
 Other scripts (see `package.json`):
 
-| Script                 | What it does                                           |
-| ---------------------- | ------------------------------------------------------ |
-| `npm run dev`          | Start the dev server (port **2727**)                   |
-| `npm run build`        | `tsc -b && vite build` (type-check + production build) |
-| `npm run lint`         | `oxlint` (lint only, no type-check)                    |
-| `npm run format`       | Format the whole repo with Prettier                    |
-| `npm run format:check` | Check formatting without writing                       |
-| `npm run preview`      | Preview the production build                           |
-| `npm run create`       | Scaffold a new component (see below)                   |
+| Script                 | What it does                                                                     |
+| ---------------------- | -------------------------------------------------------------------------------- |
+| `npm run dev`          | Start the dev server (port **2727**) and open it in Chromium (flatpak) incognito |
+| `npm run build`        | `tsc -b && vite build` (type-check + production build)                           |
+| `npm run lint`         | `oxlint` (lint only, no type-check)                                              |
+| `npm run format`       | Format the whole repo with Prettier                                              |
+| `npm run format:check` | Check formatting without writing                                                 |
+| `npm run preview`      | Preview the production build                                                     |
+| `npm run create`       | Scaffold a new component (see below)                                             |
 
 ## Project structure
 
