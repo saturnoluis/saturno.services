@@ -4,12 +4,12 @@
 	align-items: center;
 	padding: 0;
 
-	---homeview-section-height: calc(99dvh - var(--size-taskbar));
+	--homeview-section-height: calc(99dvh - var(--size-taskbar));
 }
 
 @media (max-width: 640px) {
 	.HomeView {
-		---homeview-section-height: calc(90dvh - var(--size-taskbar));
+		--homeview-section-height: calc(90dvh - var(--size-taskbar));
 	}
 }
 
@@ -21,11 +21,11 @@
 	justify-content: center;
 	align-items: center;
 	width: 100%;
-	min-height: var(---homeview-section-height);
+	min-height: var(--homeview-section-height);
 	backdrop-filter: var(--backdrop-filter);
 }
 
-.HomeView__hero .Window {
+.HomeView__hero-window {
 	width: 100%;
 	max-width: var(--size-content-max);
 }
@@ -102,7 +102,7 @@
 	justify-content: center;
 	align-items: center;
 	width: 100%;
-	min-height: var(---homeview-section-height);
+	min-height: var(--homeview-section-height);
 	padding: var(--size-6) 0;
 	backdrop-filter: var(--strength-blur-heavy);
 	background: linear-gradient(
@@ -123,7 +123,7 @@
 	max-width: var(--size-content-max);
 }
 
-.HomeView__services-container .Window .Window__body {
+.HomeView__service-card-body {
 	display: flex;
 	flex-direction: column;
 	gap: var(--size-5);
@@ -162,10 +162,10 @@
 	flex-direction: column;
 	justify-content: center;
 	align-items: center;
-	height: var(---homeview-section-height);
+	height: var(--homeview-section-height);
 }
 
-.HomeView__sales .Window {
+.HomeView__sales-window {
 	width: 100%;
 	max-width: var(--size-content-max);
 }
@@ -264,7 +264,7 @@
 	margin: 0;
 }
 
-.HomeView__experience .Window {
+.HomeView__contact-window {
 	max-width: calc(var(--size-7) * 5);
 	min-height: calc(var(--size-7) * 3);
 	transform: translateY(calc(var(--size-6) * -1));

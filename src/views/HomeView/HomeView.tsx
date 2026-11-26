@@ -25,7 +25,11 @@ export default function HomeView() {
 		<div className='HomeView'>
 			{/* ---- Hero Section ---------------------------------------------- */}
 			<section className='HomeView__hero'>
-				<Window title={t('home.hero.windowTitle')} static>
+				<Window
+					title={t('home.hero.windowTitle')}
+					static
+					className='HomeView__hero-window'
+				>
 					<Content variant='sunken'>
 						<Columns columns={2} ratios={[1, 2]}>
 							<div className='HomeView__hero-image'>
@@ -56,28 +60,34 @@ export default function HomeView() {
 						{t('home.services.body')}
 					</p>
 					<Columns minWidth='16rem' columns={3}>
-						<Window static>
-							<h2>{t('home.services.card1.title')}</h2>
-							<p>{t('home.services.card1.body')}</p>
-							<Information title={t('home.services.infoTitle')}>
-								{t('home.services.card1.info')}
-							</Information>
+						<Window static className='HomeView__service-card'>
+							<div className='HomeView__service-card-body'>
+								<h2>{t('home.services.card1.title')}</h2>
+								<p>{t('home.services.card1.body')}</p>
+								<Information title={t('home.services.infoTitle')}>
+									{t('home.services.card1.info')}
+								</Information>
+							</div>
 						</Window>
 
-						<Window static>
-							<h2>{t('home.services.card2.title')}</h2>
-							<p>{t('home.services.card2.body')}</p>
-							<Information title={t('home.services.infoTitle')}>
-								{t('home.services.card2.info')}
-							</Information>
+						<Window static className='HomeView__service-card'>
+							<div className='HomeView__service-card-body'>
+								<h2>{t('home.services.card2.title')}</h2>
+								<p>{t('home.services.card2.body')}</p>
+								<Information title={t('home.services.infoTitle')}>
+									{t('home.services.card2.info')}
+								</Information>
+							</div>
 						</Window>
 
-						<Window static>
-							<h2>{t('home.services.card3.title')}</h2>
-							<p>{t('home.services.card3.body')}</p>
-							<Information title={t('home.services.infoTitle')}>
-								{t('home.services.card3.info')}
-							</Information>
+						<Window static className='HomeView__service-card'>
+							<div className='HomeView__service-card-body'>
+								<h2>{t('home.services.card3.title')}</h2>
+								<p>{t('home.services.card3.body')}</p>
+								<Information title={t('home.services.infoTitle')}>
+									{t('home.services.card3.info')}
+								</Information>
+							</div>
 						</Window>
 					</Columns>
 				</div>
@@ -85,7 +95,11 @@ export default function HomeView() {
 
 			{/* ---- Sales Section ---------------------------------------------- */}
 			<section className='HomeView__sales'>
-				<Window title={t('home.sales.windowTitle')} static>
+				<Window
+					title={t('home.sales.windowTitle')}
+					static
+					className='HomeView__sales-window'
+				>
 					<Content variant='sunken'>
 						<h1>{t('home.sales.title')}</h1>
 						<p>
@@ -120,10 +134,14 @@ export default function HomeView() {
 					</div>
 				</div>
 
-					<Window title={t('home.sales.windowTitle')} static>
-							<h1>{t('home.sales.title')}</h1>
-							<p>{t('home.sales.body')}</p>
-					</Window>
+				<Window
+					title={t('home.sales.windowTitle')}
+					static
+					className='HomeView__contact-window'
+				>
+					<h1>{t('home.sales.title')}</h1>
+					<p>{t('home.sales.body')}</p>
+				</Window>
 			</section>
 		</div>
 	);

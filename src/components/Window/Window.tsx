@@ -39,6 +39,7 @@ export interface WindowControl {
 }
 
 interface WindowProps {
+	className?: string;
 	height?: CSSProperties['height'];
 	width?: CSSProperties['width'];
 	top?: CSSProperties['top'];
@@ -97,6 +98,7 @@ function computeCompact(
 }
 
 export default function Window({
+	className,
 	height: initialHeight,
 	width: initialWidth,
 	top: initialTop,
@@ -226,6 +228,7 @@ export default function Window({
 			aria-labelledby={title ? titleId : undefined}
 			className={[
 				'Window',
+				className,
 				isCompact ? 'Window--compact' : '',
 				isStatic ? 'Window--static' : '',
 				title ? 'Window--titled' : '',
