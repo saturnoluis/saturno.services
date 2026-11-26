@@ -23,7 +23,7 @@
 
 :root {
 	/* Root rem baseline for the --font-size-* scale */
-	font-size: 20px;
+	font-size: 17px;
 
 	/* Typefaces */
 	--font-title: 'Sysfont', system-ui, sans-serif;

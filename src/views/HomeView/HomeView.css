@@ -104,8 +104,15 @@
 	width: 100%;
 	min-height: var(---homeview-section-height);
 	padding: var(--size-6) 0;
-	background: oklch(from var(--color-reading-surface) l c h / 0.2);
 	backdrop-filter: var(--strength-blur-heavy);
+	background: linear-gradient(
+		to bottom,
+		oklch(from var(--color-reading-surface) l 0.11 h / 0.5),
+		oklch(from var(--color-reading-surface) l c h / 0.1)
+	);
+	box-shadow:
+		inset var(--size-1) var(--size-1) var(--color-border-bright),
+		0 30px 60px -30px rgba(0, 0, 0, 0.65);
 }
 
 .HomeView__services-container {
@@ -119,7 +126,8 @@
 .HomeView__services-container .Window .Window__body {
 	display: flex;
 	flex-direction: column;
-	gap: var(--size-4);
+	gap: var(--size-5);
+	padding: var(--size-3);
 	justify-content: space-between;
 }
 
@@ -141,6 +149,10 @@
 	font-family: var(--font-body);
 	font-size: var(--font-size-3);
 	line-height: 1.25;
+}
+
+.HomeView__services-container .HomeView__services-subtitle {
+	font-size: var(--font-size-4);
 }
 
 /* ---- Sales Section ------------------------------------------------------------ */
@@ -198,17 +210,33 @@
 /* ---- Experience Section -------------------------------------------------------- */
 
 .HomeView__experience {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: var(--size-4);
+	width: 100%;
+	padding-bottom: var(--size-7);
+}
+
+.HomeView__experience-panel {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: var(--size-5);
+	margin: 0 auto;
 	width: 100%;
 	padding: var(--size-6) 0;
-	background: oklch(from var(--color-reading-surface) l c h / 0.7);
+	padding-bottom: var(--size-7);
+	background: oklch(from var(--color-reading-surface) l c h / 0.8);
 	backdrop-filter: var(--strength-blur-heavy);
 }
 
-.HomeView__experience-container {
+.HomeView__experience-columns {
 	display: flex;
 	flex-direction: column;
 	gap: var(--size-5);
-	margin: 0 auto;
 	max-width: var(--size-content-max);
 }
 
@@ -234,4 +262,10 @@
 	font-family: var(--font-body);
 	line-height: 1.25;
 	margin: 0;
+}
+
+.HomeView__experience .Window {
+	max-width: calc(var(--size-7) * 5);
+	min-height: calc(var(--size-7) * 3);
+	transform: translateY(calc(var(--size-6) * -1));
 }

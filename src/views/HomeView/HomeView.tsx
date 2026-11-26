@@ -52,7 +52,9 @@ export default function HomeView() {
 			<section className='HomeView__services'>
 				<div className='HomeView__services-container'>
 					<h1>{t('home.services.title')}</h1>
-					<p>{t('home.services.body')}</p>
+					<p className='HomeView__services-subtitle'>
+						{t('home.services.body')}
+					</p>
 					<Columns minWidth='16rem' columns={3}>
 						<Window static>
 							<h2>{t('home.services.card1.title')}</h2>
@@ -99,19 +101,29 @@ export default function HomeView() {
 
 			{/* ---- Experience Section ------------------------------------------ */}
 			<section className='HomeView__experience'>
-				<div className='HomeView__experience-container'>
-					<h1>{t('home.experience.title')}</h1>
-					<Columns columns={3} minWidth='16rem' gap={32} divided>
-						{EXPERIENCE_KEYS.map((id) => (
-							<div key={id} className='HomeView__experience-card'>
-								<h2 className='HomeView__experience-title'>
-									{t(`home.experience.${id}.title`)}
-								</h2>
-								<p>{t(`home.experience.${id}.body`)}</p>
-							</div>
-						))}
-					</Columns>
+				<div className='HomeView__experience-panel'>
+					<div className='HomeView__experience-columns'>
+						<h1>{t('home.experience.title')}</h1>
+						<Columns columns={3} minWidth='16rem' gap={32} divided>
+							{EXPERIENCE_KEYS.map((id) => (
+								<div
+									key={id}
+									className='HomeView__experience-card'
+								>
+									<h2 className='HomeView__experience-title'>
+										{t(`home.experience.${id}.title`)}
+									</h2>
+									<p>{t(`home.experience.${id}.body`)}</p>
+								</div>
+							))}
+						</Columns>
+					</div>
 				</div>
+
+					<Window title={t('home.sales.windowTitle')} static>
+							<h1>{t('home.sales.title')}</h1>
+							<p>{t('home.sales.body')}</p>
+					</Window>
 			</section>
 		</div>
 	);

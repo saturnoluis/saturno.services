@@ -50,3 +50,13 @@
 	min-block-size: 100dvh;
 	color: var(--color-text);
 }
+
+:where(p) {
+	text-align: justify;
+	text-wrap: pretty;
+	hyphens: auto;
+}
+
+:where(h1, h2) {
+	text-wrap: balance;
+}
