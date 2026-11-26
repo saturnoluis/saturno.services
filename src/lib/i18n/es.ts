@@ -15,12 +15,16 @@ export const es: MessageCatalog = {
 	'menu.about.description': 'Quién soy, mi experiencia y mi formación',
 	'menu.editor.title': 'Editor de wallpaper',
 	'menu.editor.description': 'Crea y descarga tu propio wallpaper abstracto',
+	'menu.contact.title': 'Contacto',
+	'menu.contact.description': 'Hablemos de tu proyecto o de tu equipo',
 
 	'footer.copyright': '© 2026 Luis Saturno',
 
 	'about.title': 'Sobre mí',
 	'about.help': 'Ayuda',
 	'about.close': 'Cerrar',
+
+	'contact.title': 'Contacto',
 
 	'editor.title': 'Editor de wallpaper',
 	'editor.help': 'Ayuda',
@@ -59,6 +63,13 @@ export const es: MessageCatalog = {
 	'home.sales.body':
 		'Trabajo bajo un modelo abierto (open-book) como profesional autónomo registrado en España. Hablas directamente con la persona que diseña y programa tu solución, sin intermediarios ni costes ocultos: si tu proyecto requiere contratar un dominio, servidor o servicio externo, te asesoro para que lo contrates directamente a tu nombre y al precio real del proveedor. Sin comisiones opacas ni ataduras; el código y la infraestructura son tuyos desde el primer día.',
 	'home.sales.imageAlt': 'Representación en pixel-art de mí vendiendo algo',
+
+	'home.contact.windowTitle': 'Contacto',
+	'home.contact.h1':
+		'¿Tienes un proyecto en mente o necesitas reforzar tu equipo?',
+	'home.contact.body':
+		'Cuéntame brevemente qué necesitas y revisamos cómo puedo ayudarte.',
+	'home.contact.cta': 'Hablemos →',
 
 	'home.experience.title': 'Experiencia probada en entornos reales',
 	'home.experience.1.title': 'Equipos Internacionales y Producto',

@@ -15,12 +15,16 @@ export const en: MessageCatalog = {
 	'menu.about.description': 'Who I am, my experience and background',
 	'menu.editor.title': 'Wallpaper editor',
 	'menu.editor.description': 'Create and download your own abstract wallpaper',
+	'menu.contact.title': 'Contact',
+	'menu.contact.description': "Let's talk about your project or your team",
 
 	'footer.copyright': '© 2026 Luis Saturno',
 
 	'about.title': 'About me',
 	'about.help': 'Help',
 	'about.close': 'Close',
+
+	'contact.title': 'Contact',
 
 	'editor.title': 'Wallpaper Editor',
 	'editor.help': 'Help',
@@ -59,6 +63,13 @@ export const en: MessageCatalog = {
 	'home.sales.body':
 		'I work under an open-book model as a self-employed professional registered in Spain. You talk directly with the person who designs and builds your solution, with no middlemen or hidden costs: if your project requires a domain, server, or external service, I advise you to contract it directly in your name and at the provider\u2019s real price. No opaque commissions or lock-in; the code and infrastructure are yours from day one.',
 	'home.sales.imageAlt': 'Pixel-art representation of me selling something',
+
+	'home.contact.windowTitle': 'Contact',
+	'home.contact.h1':
+		'Do you have a project in mind or need to strengthen your team?',
+	'home.contact.body':
+		'Briefly tell me what you need and we\u2019ll review how I can help.',
+	'home.contact.cta': 'Let\u2019s talk \u2192',
 
 	'home.experience.title': 'Proven experience in real environments',
 	'home.experience.1.title': 'International Teams and Product',

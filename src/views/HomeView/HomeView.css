@@ -267,5 +267,33 @@
 .HomeView__contact-window {
 	max-width: calc(var(--size-7) * 5);
 	min-height: calc(var(--size-7) * 3);
-	transform: translateY(calc(var(--size-6) * -1));
+	transform: translateY(calc(var(--size-6) * -1 * var(--scroll-progress, 0)));
+}
+
+.HomeView__contact-window .Window__body {
+	display: flex;
+	flex-direction: column;
+}
+
+.HomeView__contact-window-content {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-around;
+	align-items: center;
+	gap: var(--size-4);
+	flex: 1;
+}
+
+.HomeView__contact-window h1 {
+	padding: 0 var(--size-4);
+	font-size: calc(2 * var(--font-size-4));
+	line-height: 1;
+	text-align: center;
+}
+
+.HomeView__contact-window p {
+	padding: 0 var(--size-5);
+	font-size: var(--font-size-4);
+	line-height: 1.5;
+	text-align: center;
 }

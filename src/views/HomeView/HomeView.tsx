@@ -1,4 +1,4 @@
-import { useLayoutEffect } from 'react';
+import { useLayoutEffect, useRef } from 'react';
 import Window from '@/components/Window';
 import Button from '@/components/Button';
 import Content from '@/components/Content';
@@ -7,6 +7,7 @@ import Information from '@/components/Information';
 import { useDesktopMode } from '@/state/DesktopMode';
 import { useI18n } from '@/state/I18n';
 import { usePageTitle } from '@/state/usePageTitle';
+import { useScrollProgress } from '@/state/useScrollProgress';
 import './HomeView.css';
 
 const EXPERIENCE_KEYS = ['1', '2', '3'];
@@ -14,7 +15,9 @@ const EXPERIENCE_KEYS = ['1', '2', '3'];
 export default function HomeView() {
 	const { setScrollable } = useDesktopMode();
 	const { t } = useI18n();
+	const rootRef = useRef<HTMLDivElement>(null);
 	usePageTitle();
+	useScrollProgress(rootRef, { start: 0.9 });
 
 	useLayoutEffect(() => {
 		setScrollable(true);
@@ -22,7 +25,7 @@ export default function HomeView() {
 	}, [setScrollable]);
 
 	return (
-		<div className='HomeView'>
+		<div ref={rootRef} className='HomeView'>
 			{/* ---- Hero Section ---------------------------------------------- */}
 			<section className='HomeView__hero'>
 				<Window
@@ -135,12 +138,15 @@ export default function HomeView() {
 				</div>
 
 				<Window
-					title={t('home.sales.windowTitle')}
+					title={t('home.contact.windowTitle')}
 					static
 					className='HomeView__contact-window'
 				>
-					<h1>{t('home.sales.title')}</h1>
-					<p>{t('home.sales.body')}</p>
+					<div className='HomeView__contact-window-content'>
+						<h1>{t('home.contact.h1')}</h1>
+						<p>{t('home.contact.body')}</p>
+						<Button to='/contact'>{t('home.contact.cta')}</Button>
+					</div>
 				</Window>
 			</section>
 		</div>

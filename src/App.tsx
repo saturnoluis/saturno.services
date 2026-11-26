@@ -5,6 +5,7 @@ import Footer from '@/components/Footer';
 import MainMenu from '@/components/MainMenu';
 import Taskbar from '@/components/Taskbar';
 import AboutMeView from '@/views/AboutMeView';
+import ContactView from '@/views/ContactView';
 import HomeView from '@/views/HomeView';
 import WallpaperEditorView from '@/views/WallpaperEditorView';
 import { DesktopModeProvider } from '@/state/DesktopMode';
@@ -82,6 +83,10 @@ function App() {
 										<Route
 											path='wallpaper-editor'
 											element={<WallpaperEditorView />}
+										/>
+										<Route
+											path='contact'
+											element={<ContactView />}
 										/>
 									</Route>
 								</Routes>
