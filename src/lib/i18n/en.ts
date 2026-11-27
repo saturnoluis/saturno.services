@@ -23,6 +23,19 @@ export const en: MessageCatalog = {
 	'about.title': 'About me',
 	'about.help': 'Help',
 	'about.close': 'Close',
+	'about.imageAlt': 'Pixel-art representation of me and my dog',
+	'about.greeting': 'Hi, I\u2019m Luis Saturno.',
+	'about.subtitle':
+		'Senior Frontend Developer, Computer Engineer, and Graphic Designer based in Barcelona.',
+	'about.body.1':
+		'For over 10 years I\u2019ve been building digital products remotely for companies in the United States, Europe, and Latin America, spanning everything from e-commerce and finance platforms to tools powered by artificial intelligence.',
+	'about.body.2':
+		'My background unites two worlds that go hand in hand in how I work: Computer Engineering and Graphic Design. That\u2019s why I care as much about an application being solid on the inside as I do about it feeling clear, fast, and pleasant to use on the outside.',
+	'about.body.3':
+		'I enjoy pairing the foundations of classic web standards (well-written HTML, CSS, JavaScript, and TypeScript) with modern AI tools to iterate nimbly and avoid unnecessary complexity. Today I put all of that experience at the service of both technical teams and small businesses and freelancers looking for a trusted digital ally.',
+	'about.more.title': 'A little more personal',
+	'about.more.body':
+		'Originally from Venezuela, I lived for almost nine years in Argentina \u2014 where I learned to drink mate, work with ceramics, and adopted Napole\u00f3n (Napo), the dog in the photo \u2014 before moving to Barcelona, where I live with my wife. Away from the code editor, I like exploring the Linux ecosystem and free software, reading science fiction, or discovering a new place to eat around the city.',
 
 	'contact.title': 'Contact',
 
