@@ -50,9 +50,9 @@ function App() {
 							>
 								<feTurbulence
 									type='fractalNoise'
-									baseFrequency='0.008 0.008'
-									numOctaves='2'
-									seed='92'
+									baseFrequency='0.003 0.003'
+									numOctaves='1'
+									seed='50'
 									result='noise'
 								/>
 								<feGaussianBlur
@@ -63,7 +63,7 @@ function App() {
 								<feDisplacementMap
 									in='SourceGraphic'
 									in2='blurred'
-									scale='70'
+									scale='85'
 									xChannelSelector='R'
 									yChannelSelector='G'
 									result='displaced'

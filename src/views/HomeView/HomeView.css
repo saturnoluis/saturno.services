@@ -267,7 +267,7 @@
 .HomeView__contact-window {
 	max-width: calc(var(--size-7) * 5);
 	min-height: calc(var(--size-7) * 3);
-	transform: translateY(calc(var(--size-6) * -1 * var(--scroll-progress, 0)));
+	transform: translateY(calc(var(--size-6) * -1.5 * var(--scroll-progress, 0)));
 }
 
 .HomeView__contact-window .Window__body {
