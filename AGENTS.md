@@ -22,6 +22,10 @@ Do not commit, amend, or push unless the user explicitly asks.
   (`export { default } from './ComponentName.tsx'`). Views follow the same shape.
 - CSS naming is BEM-ish: `.Component`, `.Component__element`,
   `.Component--modifier`. Co-located CSS files use PostCSS-style nesting.
+- Style shared components from a view or parent by passing a BEM element class
+  through the component's `className` prop (e.g. `HomeView__hero-window` on
+  `<Window>`), not by targeting the component's `.Component` /
+  `.Component__element` classes from another file's CSS.
 - No code comments unless asked; keep code self-explanatory.
 - Formatting is enforced by Prettier (`.prettierrc.json`): tabs (width 4), print
   width 82, single quotes, trailing commas. Run `npm run format` after changes.

@@ -128,6 +128,8 @@ container with:
   offset = taskbar height + gap).
 - Window `controls` (e.g. help, close) rendered as `Button`s; a string `action`
   is treated as a `Link` route.
+- Accepts a `className` prop (merged with `Window` and its modifier classes) so
+  host views can style individual windows via BEM element classes.
 
 ### Window positioning
 
@@ -182,6 +184,10 @@ When adding a token that JS must read, prefer a dedicated indirection token
   (`export { default } from './ComponentName.tsx'`). Views follow the same shape.
 - **CSS naming:** BEM-ish — `.Component`, `.Component__element`,
   `.Component--modifier`. Co-located CSS files use PostCSS-style nesting.
+- **Component styling across files:** when a view or parent needs to restyle a
+  shared component, pass a BEM element class via its `className` prop (e.g.
+  `HomeView__hero-window` on `<Window>`) rather than reaching into the
+  component's `.Component` classes from the view's CSS.
 - **No code comments** unless genuinely necessary; the codebase favors
   self-documenting code.
 - **Formatting** is enforced by Prettier (`.prettierrc.json`): tabs (width 4),
