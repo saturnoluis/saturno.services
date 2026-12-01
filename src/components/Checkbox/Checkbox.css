@@ -17,8 +17,8 @@
 
 .Checkbox input[type='checkbox'] {
 	position: relative;
-	width: var(--size-input);
-	height: var(--size-input);
+	width: var(--size-control);
+	height: var(--size-control);
 	appearance: none;
 	flex-shrink: 0;
 
@@ -45,8 +45,8 @@
 	position: absolute;
 	top: 50%;
 	left: 50%;
-	width: calc(var(--size-input) / 4);
-	height: calc(var(--size-input) / 2);
+	width: calc(var(--size-control) / 4);
+	height: calc(var(--size-control) / 2);
 	border-right: var(--size-1) solid var(--color-text);
 	border-bottom: var(--size-1) solid var(--color-text);
 	transform: translate(-50%, -60%) rotate(45deg);
