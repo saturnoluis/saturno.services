@@ -11,7 +11,7 @@
 .Information__title {
 	display: block;
 	margin: 0;
-	padding: var(--size-3) var(--size-3);
+	padding: var(--size-3);
 	background: var(--color-accent-muted);
 	color: var(--color-text-inverted);
 	text-shadow: var(--size-1) var(--size-1) var(--color-text-emboss);
@@ -20,5 +20,5 @@
 
 .Information__body {
 	font-size: var(--font-size-1);
-	padding: var(--size-3) var(--size-3);
+	padding: var(--size-3);
 }

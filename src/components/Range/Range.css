@@ -40,7 +40,7 @@
 	cursor: pointer;
 }
 
-/* Pseudo-element styles for stupid chromium browsers */
+/* WebKit / Blink */
 
 .Range__element-wrapper input[type='range']::-webkit-slider-runnable-track {
 	height: var(--size-2);
@@ -69,7 +69,7 @@
 	box-shadow: inset var(--size-1) var(--size-1) var(--color-border-bright);
 }
 
-/* Pseudo-element styles for Firefox-based browsers */
+/* Firefox */
 
 .Range__element-wrapper input[type='range']::-moz-range-track {
 	height: var(--size-2);

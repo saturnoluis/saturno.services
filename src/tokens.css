@@ -15,10 +15,11 @@
  *
  * Prefixes:
  *   --font-*             typefaces + the font-size scale
- *   --color-*            palette (seed / accent / text / border / surface / reading)
+ *   --color-*            palette (seed / accent / text / border / surface / reading / error)
  *   --gradient-*         title-bar background gradients
  *   --size-*             spacing scale + layout dimensions
  *   --strength-*         reusable filter primitives (blur / saturate)
+ *   --shadow-*           reusable drop shadows
  */
 
 :root {
@@ -66,6 +67,9 @@
 	/* Reading */
 	--color-reading-surface: oklch(from var(--color-seed-1) 0.98 0.005 h);
 
+	/* Feedback */
+	--color-error: var(--color-text);
+
 	/* Title gradients */
 	--gradient-menu-title: linear-gradient(
 		to top,
@@ -104,6 +108,7 @@
 	--strength-blur-normal: blur(16px);
 	--strength-blur-heavy: blur(32px);
 	--strength-saturation-normal: saturate(180%);
+	--shadow-window: 0 30px 60px -30px rgba(0, 0, 0, 0.65);
 }
 
 /* Responsive overrides — keep near the layout tokens they adjust */

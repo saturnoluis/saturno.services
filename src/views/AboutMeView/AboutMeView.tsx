@@ -9,7 +9,7 @@ import { useRandomWindowPosition } from '@/state/useRandomWindowPosition';
 import './AboutMeView.css';
 
 const WINDOW_WIDTH = 1200;
-const WINDOW_HEIGHT = 780;
+const WINDOW_HEIGHT = 800;
 
 export default function AboutMeView() {
 	const position = useRandomWindowPosition(WINDOW_WIDTH, WINDOW_HEIGHT);

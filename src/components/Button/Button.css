@@ -44,7 +44,7 @@
 
 @media (pointer: coarse) {
 	.Button {
-		min-height: 44px;
-		min-width: 44px;
+		min-height: var(--size-5);
+		min-width: var(--size-5);
 	}
 }

@@ -155,11 +155,11 @@ dimensions. It keeps windows clear of the taskbar and inside the viewport.
 ## Design tokens & theming
 
 `src/tokens.css` is the single source of truth for spacing, color, and
-typography. It uses five prefixes: `--font-*` (typefaces + the type scale),
+typography. It uses six prefixes: `--font-*` (typefaces + the type scale),
 `--color-*` (palette), `--gradient-*` (title-bar background gradients),
 `--size-*` (spacing scale + layout dimensions), and
-`--strength-*` / `--backdrop-filter-*` (effects). See the header comment in
-`tokens.css` for the full taxonomy.
+`--strength-*` / `--backdrop-filter-*` (effects), and `--shadow-*` (drop
+shadows). See the header comment in `tokens.css` for the full taxonomy.
 
 **Seeds and derivation.** `--color-seed-1..4` are the only colors authored from
 scratch — they carry the hue and chroma. Every other `--color-*` token is

@@ -11,7 +11,7 @@
 	border-radius: var(--size-1);
 	box-shadow:
 		inset var(--size-1) var(--size-1) var(--color-border-bright),
-		0 30px 60px -30px rgba(0, 0, 0, 0.65);
+		var(--shadow-window);
 
 	background: var(--color-surface-primary);
 	backdrop-filter: url(#glass-distortion);
@@ -39,12 +39,6 @@
 
 	&:active {
 		cursor: default;
-	}
-}
-
-@media (max-width: 640px) {
-	.Window--compact {
-		top: calc(var(--size-taskbar) + var(--size-2));
 	}
 }
 

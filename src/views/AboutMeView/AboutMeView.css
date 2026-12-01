@@ -101,19 +101,11 @@
 	font-size: calc(var(--font-size-3) * 1.2);
 }
 
+.AboutMeView__social-link-label {
+	transform: translateY(var(--size-1)); /* Visual correction */
+}
+
 @media (max-width: 640px) {
-	.AboutMeView {
-		grid-template-columns: 1fr;
-		grid-template-areas:
-			'image'
-			'body'
-			'more';
-	}
-
-	.AboutMeView__image {
-		max-width: 16rem;
-	}
-
 	.AboutMeView__social-link-label {
 		display: none;
 	}
