@@ -28,14 +28,17 @@ export const es: MessageCatalog = {
 	'about.subtitle':
 		'Desarrollador Frontend Senior, Ingeniero en Computación y Diseñador Gráfico afincado en Barcelona.',
 	'about.body.1':
-		'Llevo más de 10 años construyendo productos digitales en remoto para empresas de Estados Unidos, Europa y Latinoamérica, abarcando desde plataformas de comercio electrónico y finanzas hasta herramientas con inteligencia artificial.',
+		'Llevo más de 10 años construyendo productos digitales en remoto para empresas y Startups en Latinoamérica, Europa y Estados Unidos, abarcando desde plataformas de comercio electrónico y finanzas hasta herramientas de automatización con inteligencia artificial.',
 	'about.body.2':
 		'Mi formación une dos mundos que van de la mano en mi forma de trabajar: la Ingeniería en Computación y el Diseño Gráfico. Por eso me importa tanto que una aplicación sea sólida por dentro como que resulte clara, rápida y agradable de usar por fuera.',
 	'about.body.3':
 		'Disfruto combinando la base de los estándares web clásicos (HTML, CSS, JavaScript y TypeScript bien escritos) con herramientas modernas de IA para iterar con agilidad y evitar complejidad innecesaria. Hoy pongo toda esa experiencia al servicio tanto de equipos técnicos como de pequeños negocios y autónomos que buscan un aliado digital de confianza.',
+	'about.social.contact': 'Contacto',
+
 	'about.more.title': 'Un poco más personal',
 	'about.more.body':
-		'Originario de Venezuela, viví casi nueve años en Argentina —donde aprendí a tomar mate, a trabajar con cerámica y adopté a Napoleón (Napo), el perro de la foto— antes de mudarme a Barcelona, donde vivo con mi esposa. Fuera del editor de código, suelo explorar el ecosistema Linux y el software libre, leer ciencia ficción o descubrir algún sitio nuevo donde comer por la ciudad.',
+		'Originario de Venezuela, viví casi nueve años en Argentina, donde aprendí a tomar mate, a trabajar con cerámica, y la importancia de tener amistades. En el 2024 me mudé a Barcelona, donde vivo con mi esposa y nuestro perro Napo (que también es Argentino y es conocido como el mejor perro del mundo). Fuera de mi trabajo, suelo explorar el ecosistema Linux y el software libre, leer ciencia ficción o descubrir algún sitio nuevo donde comer por la ciudad. Si crees que mi perfil o mi forma de trabajar encaja con lo que buscas, estaré encantado de leerte. Te invito a ',
+	'about.more.contact': 'contactarme',
 
 	'contact.title': 'Contacto',
 

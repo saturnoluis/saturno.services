@@ -1,11 +1,14 @@
 import Content from '@/components/Content';
 import Window from '@/components/Window';
+import Button from '@/components/Button';
+import Icon from '@/components/Icon';
+import { Link } from 'react-router';
 import { useI18n } from '@/state/I18n';
 import { usePageTitle } from '@/state/usePageTitle';
 import { useRandomWindowPosition } from '@/state/useRandomWindowPosition';
 import './AboutMeView.css';
 
-const WINDOW_WIDTH = 900;
+const WINDOW_WIDTH = 1200;
 const WINDOW_HEIGHT = 780;
 
 export default function AboutMeView() {
@@ -28,27 +31,92 @@ export default function AboutMeView() {
 				},
 				{ label: '✖', title: t('about.close'), action: '/' },
 			]}
+			footer={
+				<div className='AboutMeView__social-links'>
+					<ul>
+						<li>
+							<Button
+								className='AboutMeView__social-link'
+								to='/contact'
+								aria-label={t('about.social.contact')}
+							>
+								<Icon name='envelope' />
+								<span className='AboutMeView__social-link-label'>
+									{t('about.social.contact')}
+								</span>
+							</Button>
+						</li>
+						<li>
+							<Button
+								className='AboutMeView__social-link'
+								to='https://www.linkedin.com/in/saturnoluis'
+								target='_blank'
+								rel='noreferrer'
+								aria-label='LinkedIn'
+							>
+								<Icon name='linkedin' />
+								<span className='AboutMeView__social-link-label'>
+									LinkedIn
+								</span>
+							</Button>
+						</li>
+						<li>
+							<Button
+								className='AboutMeView__social-link'
+								to='https://github.com/saturnoluis'
+								target='_blank'
+								rel='noreferrer'
+								aria-label='GitHub'
+							>
+								<Icon name='github' />
+								<span className='AboutMeView__social-link-label'>
+									GitHub
+								</span>
+							</Button>
+						</li>
+						<li>
+							<Button
+								className='AboutMeView__social-link'
+								to='https://www.instagram.com/saturnoluis'
+								target='_blank'
+								rel='noreferrer'
+								aria-label='Instagram'
+							>
+								<Icon name='instagram' />
+								<span className='AboutMeView__social-link-label'>
+									Instagram
+								</span>
+							</Button>
+						</li>
+					</ul>
+				</div>
+			}
 		>
 			<Content variant='sunken'>
 				<div className='AboutMeView'>
-					<div className='AboutMeView__image'>
+					<div className='AboutMeView__body'>
 						<img
 							src='/images/me_and_napo.jpg'
 							alt={t('about.imageAlt')}
 						/>
-					</div>
-					<div className='AboutMeView__body'>
 						<h1>{t('about.greeting')}</h1>
-						<p className='AboutMeView__subtitle'>
-							{t('about.subtitle')}
-						</p>
+						<strong>{t('about.subtitle')}</strong>
 						<p>{t('about.body.1')}</p>
 						<p>{t('about.body.2')}</p>
 						<p>{t('about.body.3')}</p>
 					</div>
 					<div className='AboutMeView__more'>
 						<h2>{t('about.more.title')}</h2>
-						<p>{t('about.more.body')}</p>
+						<p>
+							{t('about.more.body')}
+							<Link
+								className='AboutMeView__contact-link'
+								to='/contact'
+							>
+								{t('about.more.contact')}
+							</Link>
+							.
+						</p>
 					</div>
 				</div>
 			</Content>

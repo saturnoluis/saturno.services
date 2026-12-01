@@ -9,7 +9,7 @@
 	width: 100%;
 	min-width: var(--button-size);
 
-	background: none;
+	background: var(--color-surface-secondary);
 	border: var(--size-1) solid var(--color-border-dark);
 	border-radius: var(--size-1);
 	box-shadow:

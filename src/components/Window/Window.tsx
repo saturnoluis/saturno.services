@@ -47,6 +47,7 @@ interface WindowProps {
 	title?: ReactNode;
 	controls?: WindowControl[];
 	children?: ReactNode;
+	footer?: ReactNode;
 	static?: boolean;
 }
 
@@ -106,6 +107,7 @@ export default function Window({
 	title,
 	controls,
 	children,
+	footer,
 	static: isStatic = false,
 }: WindowProps) {
 	const [position, setPosition] = useState(() => ({
@@ -284,6 +286,7 @@ export default function Window({
 				</header>
 			)}
 			<div className='Window__body'>{children}</div>
+			{footer && <footer className='Window__footer'>{footer}</footer>}
 			{!isCompact &&
 				!isStatic &&
 				RESIZE_HANDLES.map((direction) => (

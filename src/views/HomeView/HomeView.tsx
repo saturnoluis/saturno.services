@@ -58,10 +58,12 @@ export default function HomeView() {
 			{/* ---- Services Section ------------------------------------------ */}
 			<section className='HomeView__services'>
 				<div className='HomeView__services-container'>
-					<h1>{t('home.services.title')}</h1>
-					<p className='HomeView__services-subtitle'>
-						{t('home.services.body')}
-					</p>
+					<Content variant='plain' overflowY='auto'>
+						<h1>{t('home.services.title')}</h1>
+						<p className='HomeView__services-subtitle'>
+							{t('home.services.body')}
+						</p>
+					</Content>
 					<Columns minWidth='16rem' columns={3}>
 						<Window static className='HomeView__service-card'>
 							<div className='HomeView__service-card-body'>
@@ -142,11 +144,13 @@ export default function HomeView() {
 					static
 					className='HomeView__contact-window'
 				>
-					<div className='HomeView__contact-window-content'>
-						<h1>{t('home.contact.h1')}</h1>
-						<p>{t('home.contact.body')}</p>
-						<Button to='/contact'>{t('home.contact.cta')}</Button>
-					</div>
+					<Content variant='sunken'>
+						<div className='HomeView__contact-window-content'>
+							<h1>{t('home.contact.h1')}</h1>
+							<p>{t('home.contact.body')}</p>
+							<Button to='/contact'>{t('home.contact.cta')}</Button>
+						</div>
+					</Content>
 				</Window>
 			</section>
 		</div>

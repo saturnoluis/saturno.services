@@ -107,12 +107,10 @@
 	backdrop-filter: var(--strength-blur-heavy);
 	background: linear-gradient(
 		to bottom,
-		oklch(from var(--color-reading-surface) l 0.11 h / 0.5),
+		oklch(from var(--color-reading-surface) l c h / 1),
+		oklch(from var(--color-reading-surface) l c h / 0.6),
 		oklch(from var(--color-reading-surface) l c h / 0.1)
 	);
-	box-shadow:
-		inset var(--size-1) var(--size-1) var(--color-border-bright),
-		0 30px 60px -30px rgba(0, 0, 0, 0.65);
 }
 
 .HomeView__services-container {
@@ -132,6 +130,7 @@
 }
 
 .HomeView__services-container h1 {
+	margin-bottom: var(--size-3);
 	font-weight: normal;
 	font-size: var(--font-size-extra);
 	font-family: var(--font-title);
@@ -266,8 +265,7 @@
 
 .HomeView__contact-window {
 	max-width: calc(var(--size-7) * 5);
-	min-height: calc(var(--size-7) * 3);
-	transform: translateY(calc(var(--size-6) * -1.5 * var(--scroll-progress, 0)));
+	transform: translateY(calc(var(--size-6) * -1.2 * var(--scroll-progress, 0)));
 }
 
 .HomeView__contact-window .Window__body {
