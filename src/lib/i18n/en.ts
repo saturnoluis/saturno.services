@@ -41,6 +41,26 @@ export const en: MessageCatalog = {
 	'about.more.contact': 'contact me',
 
 	'contact.title': 'Contact',
+	'contact.help': 'Help',
+	'contact.close': 'Close',
+	'contact.hero.body':
+		"If you have an idea, a web project, or you're looking for technical support for your team, write to me directly.",
+	'contact.before.title': 'Before writing to me',
+	'contact.before.body':
+		"So I can give you a useful answer from the very first moment, you don't need a closed technical specification; just tell me in a few lines:",
+	'contact.before.item1':
+		'What you need to solve or build (a new website, support for your team, an automation, or a consultation).',
+	'contact.before.item2':
+		"Where you're at and whether you have any approximate date or deadline in mind.",
+	'contact.email': 'Send email',
+	'contact.whatsapp': 'WhatsApp',
+	'contact.commitment.title': 'Response commitment',
+	'contact.commitment.lead': 'Typical response: 24–48 business hours',
+	'contact.commitment.body':
+		'I read every message personally and usually reply within 24 to 48 business hours to tell you honestly whether I can help you and to propose a short call or exchange to define the next steps.',
+	'contact.copyEmail': 'Copy email',
+	'contact.copied': 'Copied!',
+	'contact.imageAlt': 'Pixel-art representation of me selling something',
 
 	'editor.title': 'Wallpaper Editor',
 	'editor.help': 'Help',

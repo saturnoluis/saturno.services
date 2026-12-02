@@ -1,0 +1,203 @@
+.ContactView {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto;
+	grid-template-areas:
+		'hero hero'
+		'before aside'
+		'commitment commitment';
+	gap: var(--size-4);
+	align-items: start;
+}
+
+.ContactView__hero {
+	grid-area: hero;
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-3);
+}
+
+.ContactView__hero h1 {
+	font-family: var(--font-title);
+	font-size: calc(var(--font-size-7) * 1.4);
+	font-weight: normal;
+	text-shadow: var(--size-1) var(--size-1) var(--color-text-emboss);
+	line-height: 1.05;
+	margin: 0;
+}
+
+.ContactView__hero p {
+	font-family: var(--font-body);
+	font-size: var(--font-size-2);
+	line-height: 1.4;
+	margin: 0;
+}
+
+.ContactView__before {
+	grid-area: before;
+}
+
+.ContactView__before h2 {
+	font-family: var(--font-title);
+	font-size: var(--font-size-5);
+	font-weight: normal;
+	text-shadow: var(--size-1) var(--size-1) var(--color-text-emboss);
+	margin: 0 0 var(--size-3);
+}
+
+.ContactView__before p {
+	font-family: var(--font-body);
+	font-size: var(--font-size-2);
+	line-height: 1.4;
+	margin: 0 0 var(--size-3);
+}
+
+.ContactView__before ul {
+	list-style: none;
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-3);
+	padding: 0;
+	margin: 0;
+}
+
+.ContactView__before li {
+	font-family: var(--font-body);
+	font-size: var(--font-size-2);
+	line-height: 1.4;
+	padding-left: var(--size-4);
+	position: relative;
+}
+
+.ContactView__before li::before {
+	content: '▪';
+	position: absolute;
+	left: 0;
+	color: var(--color-text);
+}
+
+.ContactView__aside {
+	grid-area: aside;
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-3);
+	width: 240px;
+}
+
+.ContactView__aside img {
+	display: block;
+	width: 100%;
+	aspect-ratio: 1 / 1;
+	object-fit: cover;
+	padding: var(--size-1);
+	box-shadow:
+		inset calc(var(--size-1) * -1) calc(var(--size-1) * -1)
+			var(--color-border-bright),
+		inset var(--size-1) var(--size-1) var(--color-border-dark);
+}
+
+.ContactView__ctas {
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-3);
+}
+
+.ContactView__ctas .Button {
+	padding: var(--size-3);
+	font-size: var(--font-size-3);
+}
+
+.ContactView__commitment {
+	grid-area: commitment;
+}
+
+.ContactView__commitment p {
+	font-family: var(--font-body);
+	font-size: var(--font-size-2);
+	line-height: 1.4;
+	margin: 0;
+}
+
+.ContactView__commitment-lead {
+	font-weight: bold;
+}
+
+.ContactView__social-links ul {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	align-items: center;
+	gap: var(--size-2);
+	list-style: none;
+	max-width: var(--size-content-max);
+	padding: 0;
+	margin: 0 auto;
+}
+
+.ContactView__social-links li {
+	flex: 1;
+}
+
+.ContactView__social-links li .Button {
+	height: calc(var(--size-5) * 1.2);
+}
+
+.ContactView__social-link {
+	gap: var(--size-2);
+}
+
+.ContactView__social-link .Icon {
+	font-size: calc(var(--font-size-3) * 1.2);
+	transform: translateY(calc(-1 * var(--size-1) / 2));
+}
+
+@container window (max-width: 768px) {
+	.ContactView {
+		grid-template-columns: 1fr;
+		grid-template-areas:
+			'hero'
+			'aside'
+			'before'
+			'commitment';
+	}
+
+	.ContactView__aside {
+		width: 100%;
+		max-width: 240px;
+		justify-self: center;
+	}
+
+	.ContactView__social-links ul {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+	}
+
+	.ContactView__social-link-label {
+		display: none;
+	}
+}
+
+@media (max-width: 768px) {
+	.ContactView {
+		grid-template-columns: 1fr;
+		grid-template-areas:
+			'hero'
+			'aside'
+			'before'
+			'commitment';
+	}
+
+	.ContactView__aside {
+		width: 100%;
+		max-width: 240px;
+		justify-self: center;
+	}
+
+	.ContactView__social-links ul {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+	}
+
+	.ContactView__social-link-label {
+		display: none;
+	}
+}

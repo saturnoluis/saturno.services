@@ -41,6 +41,26 @@ export const es: MessageCatalog = {
 	'about.more.contact': 'contactarme',
 
 	'contact.title': 'Contacto',
+	'contact.help': 'Ayuda',
+	'contact.close': 'Cerrar',
+	'contact.hero.body':
+		'Si tienes una idea, un proyecto web o buscas apoyo técnico para tu equipo, escríbeme directamente.',
+	'contact.before.title': 'Antes de escribirme',
+	'contact.before.body':
+		'Para poder darte una respuesta útil desde el primer momento, no hace falta que tengas una especificación técnica cerrada; basta con que me cuentes en pocas líneas:',
+	'contact.before.item1':
+		'Qué necesitas resolver o construir (una web nueva, soporte para tu equipo, una automatización o una consulta).',
+	'contact.before.item2':
+		'En qué punto estás y si tienes alguna fecha o plazo aproximado en mente.',
+	'contact.email': 'Enviar email',
+	'contact.whatsapp': 'WhatsApp',
+	'contact.commitment.title': 'Compromiso de respuesta',
+	'contact.commitment.lead': 'Respuesta habitual: 24–48h laborables',
+	'contact.commitment.body':
+		'Leo todos los mensajes personalmente y suelo responder en un plazo de 24 a 48 horas laborables para decirte con honestidad si puedo ayudarte y proponer una breve llamada o intercambio para definir los siguientes pasos.',
+	'contact.copyEmail': 'Copiar email',
+	'contact.copied': '¡Copiado!',
+	'contact.imageAlt': 'Representación en pixel-art de mí vendiendo algo',
 
 	'editor.title': 'Editor de wallpaper',
 	'editor.help': 'Ayuda',
