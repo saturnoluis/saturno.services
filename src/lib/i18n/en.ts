@@ -17,6 +17,8 @@ export const en: MessageCatalog = {
 	'menu.editor.description': 'Create and download your own abstract wallpaper',
 	'menu.contact.title': 'Contact',
 	'menu.contact.description': "Let's talk about your project or your team",
+	'menu.services.title': 'Services',
+	'menu.services.description': 'What I offer and how I can help you',
 
 	'footer.copyright': '© 2026 Luis Saturno',
 
@@ -93,6 +95,8 @@ export const en: MessageCatalog = {
 		'Not every problem needs a large platform. I develop scripts, data extractors (web scrapers), automations with or without AI, and small internal tools to remove repetitive tasks, plus technical consulting to organize your digital processes.',
 	'home.services.card3.info':
 		'Businesses and professionals who waste time on manual tasks or need honest technical judgment for digital decisions.',
+	'home.services.details': 'See service details \u2192',
+	'home.services.detailsShort': 'View details',
 
 	'home.sales.windowTitle': 'Why hire me?',
 	'home.sales.title': 'Total transparency and control over your project',
@@ -117,6 +121,79 @@ export const en: MessageCatalog = {
 	'home.experience.3.title': 'Engineering + Graphic Design',
 	'home.experience.3.body':
 		'A dual background combining solid frontend architecture (TypeScript, Vue.js, SvelteKit, React) with visual judgment, accessibility, and web performance from the first line of code.',
+
+	'services.title': 'Services',
+	'services.subtitle':
+		'Three concrete ways I can help you, always with direct communication, clean code, and full transparency.',
+	'services.help': 'Help',
+	'services.close': 'Close',
+	'services.imageAlt': 'Representative image of the service',
+	'services.index.title': 'Index',
+	'services.index.1': 'Staff Augmentation',
+	'services.index.2': 'Web Development',
+	'services.index.3': 'Digital Solutions & Automation',
+	'services.tab.1': 'Teams',
+	'services.tab.2': 'Web',
+	'services.tab.3': 'Automation',
+	'services.doubts.windowTitle': 'Questions?',
+	'services.doubts.title': 'Not sure which one fits your case?',
+	'services.doubts.body':
+		"Write to me with what you need to solve and we'll figure out together the simplest, most direct option.",
+	'services.doubts.cta': 'Go to contact \u2192',
+
+	'services.panel1.title': 'Senior Frontend Development (Staff Augmentation)',
+	'services.panel1.intro':
+		'I join your product or engineering team as one more senior developer, bringing immediate execution and technical judgment without the friction of a traditional hiring process.',
+	'services.panel1.listTitle': 'Where I can add value:',
+	'services.panel1.item1.title': 'Product development and complex interfaces',
+	'services.panel1.item1.body':
+		'Building reactive, fast, and accessible web applications with TypeScript, SvelteKit, Vue.js, and React.',
+	'services.panel1.item2.title': 'Architecture and design systems',
+	'services.panel1.item2.body':
+		'Creating or migrating reusable component libraries from scratch or across frameworks, prioritizing web standards and maintainability.',
+	'services.panel1.item3.title': 'Quality and delivery cadence',
+	'services.panel1.item3.body':
+		'Documented code, automated tests (unit and E2E), and workflows supported by AI tools to speed up iterations without neglecting architecture.',
+	'services.panel1.fieldsetLabel': 'Engagement model',
+	'services.panel1.fieldsetBody':
+		'Remote collaboration by the hour or an agreed monthly dedication, adapting to your tools (Git, Jira, Notion, Slack) and agile dynamics.',
+
+	'services.panel2.title': 'Web Design, Development, and Deployment',
+	'services.panel2.intro':
+		'I handle the full lifecycle of your web presence, combining graphic design judgment with custom development so you get a fast, ownable, easy-to-maintain site.',
+	'services.panel2.listTitle': "What's included:",
+	'services.panel2.item1.title': 'Functional UI/UX design',
+	'services.panel2.item1.body':
+		'Clear interfaces, designed so your visitors understand what you offer and how to contact you in seconds, adapted to mobile and desktop.',
+	'services.panel2.item2.title': 'Development without baggage',
+	'services.panel2.item2.body':
+		'Sites built on modern web standards, lightweight and optimized to load fast and rank well, avoiding unnecessary heavy templates.',
+	'services.panel2.item3.title': 'Open-book deployment and infrastructure',
+	'services.panel2.item3.body':
+		'I set up your domain, SSL certificates, and server directly in your name and with the provider best suited to your budget, with no hidden costs or lock-in.',
+	'services.panel2.fieldsetLabel': 'Ideal for',
+	'services.panel2.fieldsetBody':
+		'Freelancers, creative studios, and small businesses that want to launch or renovate their professional website end to end.',
+
+	'services.panel3.title': 'Digital Solutions and Automation',
+	'services.panel3.intro':
+		'Many businesses lose hours every week on manual tasks or struggle with disconnected tools. I design lightweight, pragmatic technical solutions to solve concrete operational problems.',
+	'services.panel3.listTitle': 'Examples of what I build:',
+	'services.panel3.item1.title': 'Process automation',
+	'services.panel3.item1.body':
+		'Scripts and flows that connect tools, process files, or remove repetitive day-to-day tasks.',
+	'services.panel3.item2.title': 'Data extraction and cleaning',
+	'services.panel3.item2.body':
+		'Web scrapers and custom utilities to gather structured public information and turn it into useful data for your business.',
+	'services.panel3.item3.title': 'Internal tools and prototypes',
+	'services.panel3.item3.body':
+		'Small custom web apps or practical AI integrations to streamline specific tasks without paying for expensive corporate licenses.',
+	'services.panel3.item4.title': 'Honest technical consulting',
+	'services.panel3.item4.body':
+		'A review of your current stack or guidance to make technology decisions with good judgment before investing time or money.',
+	'services.panel3.fieldsetLabel': 'Ideal for',
+	'services.panel3.fieldsetBody':
+		'Small shops, independent professionals, and operations teams that need to solve a specific bottleneck.',
 
 	'editor.properties': 'Properties',
 	'editor.effects': 'Effects',

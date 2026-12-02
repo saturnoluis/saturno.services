@@ -7,6 +7,7 @@ import Taskbar from '@/components/Taskbar';
 import AboutMeView from '@/views/AboutMeView';
 import ContactView from '@/views/ContactView';
 import HomeView from '@/views/HomeView';
+import ServicesView from '@/views/ServicesView';
 import WallpaperEditorView from '@/views/WallpaperEditorView';
 import { DesktopModeProvider } from '@/state/DesktopMode';
 import { I18nProvider } from '@/state/I18n';
@@ -87,6 +88,10 @@ function App() {
 										<Route
 											path='contact'
 											element={<ContactView />}
+										/>
+										<Route
+											path='services'
+											element={<ServicesView />}
 										/>
 									</Route>
 								</Routes>

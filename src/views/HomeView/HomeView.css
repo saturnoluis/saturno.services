@@ -133,6 +133,23 @@
 	justify-content: space-between;
 }
 
+.HomeView__service-card-link {
+	margin-top: auto;
+	padding: var(--size-2) var(--size-3);
+	font-size: var(--font-size-2);
+}
+
+.HomeView__services-more {
+	display: flex;
+	justify-content: center;
+}
+
+.HomeView__services-more .Button {
+	width: auto;
+	padding: var(--size-3) var(--size-5);
+	font-size: var(--font-size-3);
+}
+
 .HomeView__services-container h1 {
 	margin-bottom: var(--size-3);
 	font-weight: normal;

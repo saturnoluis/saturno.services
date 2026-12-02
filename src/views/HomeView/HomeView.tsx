@@ -72,6 +72,12 @@ export default function HomeView() {
 								<Information title={t('home.services.infoTitle')}>
 									{t('home.services.card1.info')}
 								</Information>
+								<Button
+									className='HomeView__service-card-link'
+									to='/services#staff-augmentation'
+								>
+									{t('home.services.detailsShort')}
+								</Button>
 							</div>
 						</Window>
 
@@ -82,6 +88,12 @@ export default function HomeView() {
 								<Information title={t('home.services.infoTitle')}>
 									{t('home.services.card2.info')}
 								</Information>
+								<Button
+									className='HomeView__service-card-link'
+									to='/services#desarrollo-web'
+								>
+									{t('home.services.detailsShort')}
+								</Button>
 							</div>
 						</Window>
 
@@ -92,9 +104,21 @@ export default function HomeView() {
 								<Information title={t('home.services.infoTitle')}>
 									{t('home.services.card3.info')}
 								</Information>
+								<Button
+									className='HomeView__service-card-link'
+									to='/services#soluciones-digitales'
+								>
+									{t('home.services.detailsShort')}
+								</Button>
 							</div>
 						</Window>
 					</Columns>
+
+					<div className='HomeView__services-more'>
+						<Button to='/services'>
+							{t('home.services.details')}
+						</Button>
+					</div>
 				</div>
 			</section>
 

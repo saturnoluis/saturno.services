@@ -1,0 +1,293 @@
+.ServicesView {
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-5);
+	width: 100%;
+	max-width: var(--size-content-max);
+	margin: 0 auto;
+	padding: var(--size-5) var(--size-4) var(--size-7);
+
+	--services-sidebar-width: calc(var(--size-7) * 2.5);
+	--services-image-size: 170px;
+}
+
+/* ---- Floating header ---------------------------------------------------------- */
+
+.ServicesView__header {
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-3);
+}
+
+.ServicesView__header h1 {
+	font-family: var(--font-title);
+	font-size: var(--font-size-extra);
+	font-weight: normal;
+	line-height: 1;
+	text-shadow: var(--size-1) var(--size-1) var(--color-text-emboss);
+}
+
+.ServicesView__subtitle {
+	font-family: var(--font-body);
+	font-size: var(--font-size-4);
+	line-height: 1.3;
+}
+
+/* ---- Mobile tabs -------------------------------------------------------------- */
+
+.ServicesView__tabs {
+	display: none;
+}
+
+/* ---- Layout ------------------------------------------------------------------- */
+
+.ServicesView__layout {
+	display: grid;
+	grid-template-columns: var(--services-sidebar-width) minmax(0, 1fr);
+	gap: var(--size-4);
+	align-items: start;
+}
+
+.ServicesView__sidebar {
+	position: sticky;
+	top: calc(var(--size-taskbar) + var(--size-4));
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-4);
+}
+
+/* ---- Index window ------------------------------------------------------------- */
+
+.ServicesView__index {
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-2);
+}
+
+.ServicesView__index-link {
+	display: flex;
+	align-items: center;
+	gap: var(--size-2);
+	padding: var(--size-2) var(--size-3);
+	border-radius: var(--size-1);
+	text-decoration: none;
+	color: var(--color-text);
+	font-family: var(--font-title);
+	font-size: var(--font-size-3);
+	text-shadow: var(--size-1) var(--size-1) var(--color-text-emboss);
+}
+
+.ServicesView__index-link:hover {
+	background: var(--color-accent);
+	color: var(--color-text-inverted);
+	text-shadow: none;
+}
+
+.ServicesView__index-link:focus-visible {
+	outline: var(--size-1) solid var(--color-border-accent);
+	outline-offset: var(--size-1);
+}
+
+.ServicesView__index-number {
+	flex-shrink: 0;
+	color: var(--color-accent-muted);
+}
+
+.ServicesView__index-link:hover .ServicesView__index-number {
+	color: var(--color-text-inverted);
+}
+
+/* ---- Doubts window ------------------------------------------------------------ */
+
+.ServicesView__doubts {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--size-3);
+}
+
+.ServicesView__doubts h2 {
+	font-family: var(--font-title);
+	font-size: var(--font-size-5);
+	font-weight: normal;
+	text-shadow: var(--size-1) var(--size-1) var(--color-text-emboss);
+}
+
+.ServicesView__doubts p {
+	font-family: var(--font-body);
+	font-size: var(--font-size-2);
+	line-height: 1.4;
+}
+
+.ServicesView__doubts .Button {
+	padding: var(--size-3);
+	font-size: var(--font-size-3);
+}
+
+/* ---- Service panels ----------------------------------------------------------- */
+
+.ServicesView__feed {
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-4);
+}
+
+.ServicesView__panel {
+	scroll-margin-top: calc(var(--size-taskbar) + var(--size-4));
+}
+
+.ServicesView__panel-card {
+	display: flex;
+	gap: var(--size-4);
+	align-items: flex-start;
+}
+
+.ServicesView__panel-card--image-left {
+	flex-direction: row;
+}
+
+.ServicesView__panel-card--image-right {
+	flex-direction: row-reverse;
+}
+
+.ServicesView__panel-image {
+	width: var(--services-image-size);
+	aspect-ratio: 1 / 1;
+	object-fit: cover;
+	display: block;
+	padding: var(--size-1);
+	box-shadow:
+		inset calc(var(--size-1) * -1) calc(var(--size-1) * -1)
+			var(--color-border-bright),
+		inset var(--size-1) var(--size-1) var(--color-border-dark);
+}
+
+.ServicesView__panel-content {
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-3);
+	flex: 1;
+	min-width: 0;
+}
+
+.ServicesView__panel-content h2 {
+	font-family: var(--font-title);
+	font-size: var(--font-size-6);
+	font-weight: normal;
+	text-shadow: var(--size-1) var(--size-1) var(--color-text-emboss);
+}
+
+.ServicesView__panel-intro {
+	font-family: var(--font-body);
+	font-size: var(--font-size-3);
+	line-height: 1.25;
+}
+
+.ServicesView__panel-list-title {
+	font-family: var(--font-title);
+	font-size: var(--font-size-4);
+	font-weight: normal;
+	text-shadow: var(--size-1) var(--size-1) var(--color-text-emboss);
+}
+
+.ServicesView__panel-list {
+	list-style: none;
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-3);
+}
+
+.ServicesView__panel-list li {
+	font-family: var(--font-body);
+	font-size: var(--font-size-2);
+	line-height: 1.4;
+	padding-left: var(--size-4);
+	position: relative;
+}
+
+.ServicesView__panel-list li::before {
+	content: '▪';
+	position: absolute;
+	left: 0;
+	color: var(--color-text);
+}
+
+.ServicesView__panel-content .Fieldset p {
+	font-family: var(--font-body);
+	font-size: var(--font-size-2);
+	line-height: 1.4;
+	margin: 0;
+}
+
+/* ---- Responsive --------------------------------------------------------------- */
+
+@media (max-width: 768px) {
+	.ServicesView {
+		padding: var(--size-4) var(--size-3) var(--size-7);
+	}
+
+	.ServicesView__header h1 {
+		font-size: calc(var(--font-size-7) * 1.3);
+		line-height: 1.05;
+	}
+
+	.ServicesView__subtitle {
+		font-size: var(--font-size-3);
+	}
+
+	.ServicesView__tabs {
+		display: flex;
+		gap: var(--size-2);
+	}
+
+	.ServicesView__tab {
+		flex: 1;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: var(--size-2);
+		padding: var(--size-3) var(--size-2);
+		border: var(--size-1) solid var(--color-border-dark);
+		border-radius: var(--size-1);
+		box-shadow:
+			inset var(--size-1) var(--size-1) var(--color-border-bright),
+			inset calc(-1 * var(--size-1)) calc(-1 * var(--size-1))
+				var(--color-border-dark);
+		background: var(--color-surface-secondary);
+		text-decoration: none;
+		color: var(--color-text);
+		font-family: var(--font-title);
+		font-size: var(--font-size-2);
+	}
+
+	.ServicesView__tab-number {
+		color: var(--color-accent-muted);
+	}
+
+	.ServicesView__layout {
+		grid-template-columns: 1fr;
+	}
+
+	.ServicesView__feed {
+		order: 1;
+	}
+
+	.ServicesView__sidebar {
+		order: 2;
+		position: static;
+	}
+
+	.ServicesView__index-window {
+		display: none;
+	}
+
+	.ServicesView__panel-card {
+		flex-direction: column;
+	}
+
+	.ServicesView__panel-image {
+		width: 100%;
+		max-width: var(--services-image-size);
+		align-self: center;
+	}
+}

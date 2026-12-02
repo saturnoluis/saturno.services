@@ -25,6 +25,7 @@
 	scrollbar-gutter: stable;
 	scroll-padding-top: var(--size-taskbar);
 	scrollbar-width: thin;
+	scroll-behavior: smooth;
 }
 
 .Desktop--scrollable .Desktop__content::-webkit-scrollbar {

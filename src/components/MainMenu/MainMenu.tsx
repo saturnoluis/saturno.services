@@ -131,6 +131,22 @@ export default function MainMenu({ open, onClose }: MainMenuProps) {
 				<Link
 					className='MainMenu__link'
 					role='menuitem'
+					to='/services'
+					onClick={onClose}
+				>
+					<img
+						className='MainMenu__link-icon'
+						src='/icons/about-me.opti.webp'
+						alt=''
+					/>
+					<div className='MainMenu__link-description'>
+						<span>{t('menu.services.title')}</span>
+						<p>{t('menu.services.description')}</p>
+					</div>
+				</Link>
+				<Link
+					className='MainMenu__link'
+					role='menuitem'
 					to='/wallpaper-editor'
 					onClick={onClose}
 				>

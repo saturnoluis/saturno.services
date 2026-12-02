@@ -17,6 +17,8 @@ export const es: MessageCatalog = {
 	'menu.editor.description': 'Crea y descarga tu propio wallpaper abstracto',
 	'menu.contact.title': 'Contacto',
 	'menu.contact.description': 'Hablemos de tu proyecto o de tu equipo',
+	'menu.services.title': 'Servicios',
+	'menu.services.description': 'Qué ofrezco y cómo puedo ayudarte',
 
 	'footer.copyright': '© 2026 Luis Saturno',
 
@@ -93,6 +95,8 @@ export const es: MessageCatalog = {
 		'No todo problema requiere una gran plataforma. Desarrollo scripts, extractores de datos (web scrapers), automatizaciones con o sin IA y pequeñas herramientas internas para eliminar tareas repetitivas, además de ofrecer asesoría técnica para ordenar tus procesos digitales.',
 	'home.services.card3.info':
 		'Negocios y profesionales que pierden tiempo en tareas manuales o necesitan criterio técnico honesto para tomar decisiones digitales.',
+	'home.services.details': 'Ver detalles de servicios →',
+	'home.services.detailsShort': 'Ver detalles',
 
 	'home.sales.windowTitle': '¿Por qué contratarme?',
 	'home.sales.title': 'Transparencia total y control sobre tu proyecto',
@@ -117,6 +121,80 @@ export const es: MessageCatalog = {
 	'home.experience.3.title': 'Ingeniería + Diseño Gráfico',
 	'home.experience.3.body':
 		'Doble formación que une arquitectura frontend sólida (TypeScript, Vue.js, SvelteKit, React) con criterio visual, accesibilidad y rendimiento web desde la primera línea de código.',
+
+	'services.title': 'Servicios',
+	'services.subtitle':
+		'Tres formas concretas en las que puedo ayudarte, siempre con trato directo, código limpio y total transparencia.',
+	'services.help': 'Ayuda',
+	'services.close': 'Cerrar',
+	'services.imageAlt': 'Imagen representativa del servicio',
+	'services.index.title': 'Índice de temas',
+	'services.index.1': 'Staff Augmentation',
+	'services.index.2': 'Desarrollo Web',
+	'services.index.3': 'Soluciones y Automatización',
+	'services.tab.1': 'Equipos',
+	'services.tab.2': 'Web',
+	'services.tab.3': 'Automatización',
+	'services.doubts.windowTitle': '¿Dudas?',
+	'services.doubts.title': '¿No tienes claro cuál encaja mejor con tu caso?',
+	'services.doubts.body':
+		'Escríbeme con lo que necesitas resolver y vemos juntos cuál es la opción más sencilla y directa.',
+	'services.doubts.cta': 'Ir a contacto →',
+
+	'services.panel1.title': 'Desarrollo Frontend Senior (Staff Augmentation)',
+	'services.panel1.intro':
+		'Me integro en tu equipo de producto o ingeniería como un desarrollador senior más, aportando ejecución inmediata y criterio técnico sin la fricción de un proceso de contratación tradicional.',
+	'services.panel1.listTitle': 'En qué puedo aportar valor:',
+	'services.panel1.item1.title':
+		'Desarrollo de producto e interfaces complejas',
+	'services.panel1.item1.body':
+		'Construcción de aplicaciones web reactivas, rápidas y accesibles con TypeScript, SvelteKit, Vue.js y React.',
+	'services.panel1.item2.title': 'Arquitectura y sistemas de diseño',
+	'services.panel1.item2.body':
+		'Creación o migración de librerías de componentes reutilizables desde cero o entre frameworks, priorizando estándares web y mantenibilidad.',
+	'services.panel1.item3.title': 'Calidad y ritmo de entrega',
+	'services.panel1.item3.body':
+		'Código documentado, pruebas automatizadas (unitarias y E2E) y flujos de trabajo apoyados en herramientas de IA para acelerar iteraciones sin descuidar la arquitectura.',
+	'services.panel1.fieldsetLabel': 'Modalidad',
+	'services.panel1.fieldsetBody':
+		'Colaboración remota por horas o dedicación mensual acordada, adaptándome a vuestras herramientas (Git, Jira, Notion, Slack) y dinámicas ágiles.',
+
+	'services.panel2.title': 'Diseño, Desarrollo y Despliegue Web',
+	'services.panel2.intro':
+		'Me encargo del ciclo completo de tu presencia web, combinando criterio de diseño gráfico con desarrollo a medida para que tengas un sitio rápido, propio y fácil de mantener.',
+	'services.panel2.listTitle': 'Qué incluye el servicio:',
+	'services.panel2.item1.title': 'Diseño UI/UX funcional',
+	'services.panel2.item1.body':
+		'Interfaces claras, pensadas para que tus visitantes entiendan qué ofreces y cómo contactarte en segundos, adaptadas a móvil y escritorio.',
+	'services.panel2.item2.title': 'Desarrollo sin lastres',
+	'services.panel2.item2.body':
+		'Sitios construidos sobre estándares web modernos, ligeros y optimizados para cargar rápido y posicionar bien en buscadores, evitando plantillas pesadas innecesarias.',
+	'services.panel2.item3.title': 'Despliegue e infraestructura open-book',
+	'services.panel2.item3.body':
+		'Configuro tu dominio, certificados SSL y servidor directamente a tu nombre y con el proveedor más adecuado para tu presupuesto, sin sobrecostes ocultos ni dependencias.',
+	'services.panel2.fieldsetLabel': 'Ideal para',
+	'services.panel2.fieldsetBody':
+		'Autónomos, estudios creativos y pequeños negocios que quieren lanzar o renovar su web profesional de principio a fin.',
+
+	'services.panel3.title': 'Soluciones Digitales y Automatización',
+	'services.panel3.intro':
+		'Muchos negocios pierden horas cada semana en tareas manuales o lidian con herramientas desconectadas. Diseño soluciones técnicas ligeras y pragmáticas para resolver problemas operativos concretos.',
+	'services.panel3.listTitle': 'Ejemplos de lo que construyo:',
+	'services.panel3.item1.title': 'Automatización de procesos',
+	'services.panel3.item1.body':
+		'Scripts y flujos que conectan herramientas, procesan archivos o eliminan tareas repetitivas del día a día.',
+	'services.panel3.item2.title': 'Extracción y limpieza de datos',
+	'services.panel3.item2.body':
+		'Web scrapers y utilidades a medida para recopilar información pública estructurada y convertirla en datos útiles para tu negocio.',
+	'services.panel3.item3.title': 'Herramientas internas y prototipos',
+	'services.panel3.item3.body':
+		'Pequeñas aplicaciones web a medida o integraciones prácticas con IA para agilizar gestiones específicas sin tener que pagar licencias corporativas costosas.',
+	'services.panel3.item4.title': 'Asesoría técnica honesta',
+	'services.panel3.item4.body':
+		'Revisión de tu stack actual o acompañamiento para tomar decisiones tecnológicas con criterio antes de invertir tiempo o dinero.',
+	'services.panel3.fieldsetLabel': 'Ideal para',
+	'services.panel3.fieldsetBody':
+		'Pequeños comercios, profesionales independientes y equipos operativos que necesitan resolver un cuello de botella puntual.',
 
 	'editor.properties': 'Propiedades',
 	'editor.effects': 'Efectos',
