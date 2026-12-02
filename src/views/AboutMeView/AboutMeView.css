@@ -78,6 +78,9 @@
 
 .AboutMeView__social-links ul {
 	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	align-items: center;
 	gap: var(--size-2);
 	list-style: none;
 	max-width: var(--size-content-max);
@@ -99,13 +102,16 @@
 
 .AboutMeView__social-link .Icon {
 	font-size: calc(var(--font-size-3) * 1.2);
+	transform: translateY(calc(-1 * var(--size-1) / 2)); /* Visual correction */
 }
 
-.AboutMeView__social-link-label {
-	transform: translateY(var(--size-1)); /* Visual correction */
+@container window (max-width: 640px) {
+	.AboutMeView__social-link-label {
+		display: none;
+	}
 }
 
-@media (max-width: 640px) {
+@media (max-width: 684px) {
 	.AboutMeView__social-link-label {
 		display: none;
 	}

@@ -27,6 +27,11 @@
 	}
 }
 
+.Window:not(.Window--static):not(.Window--compact) {
+	container-type: inline-size;
+	container-name: window;
+}
+
 .Window--compact {
 	inset: var(--size-2);
 	top: calc(var(--size-taskbar) + var(--size-2));
