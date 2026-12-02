@@ -12,7 +12,7 @@
 .AboutMeView__body img {
 	display: block;
 	float: left;
-	max-width: 30%;
+	max-width: 35%;
 	padding: var(--size-1);
 	margin: 0 var(--size-4) var(--size-4);
 	box-shadow:
@@ -106,12 +106,40 @@
 }
 
 @container window (max-width: 640px) {
+	.AboutMeView__body {
+		display: flex;
+		flex-direction: column;
+		gap: var(--size-4);
+	}
+
+	.AboutMeView__more,
+	.AboutMeView__body p, 
+	.AboutMeView__body img {
+		float: none;
+		max-width: 100%;
+		margin: 0;
+	}
+
 	.AboutMeView__social-link-label {
 		display: none;
 	}
 }
 
 @media (max-width: 684px) {
+	.AboutMeView__body {
+		display: flex;
+		flex-direction: column;
+		gap: var(--size-4);
+	}
+
+	.AboutMeView__more,
+	.AboutMeView__body p, 
+	.AboutMeView__body img {
+		float: none;
+		max-width: 100%;
+		margin: 0;
+	}
+
 	.AboutMeView__social-link-label {
 		display: none;
 	}
