@@ -12,7 +12,7 @@
 
 .Columns__content > * {
 	flex: 1 1 var(--columns-basis, var(--size-column-min));
-	min-width: 0;
+	min-width: var(--size-column-min);
 }
 
 .Columns[data-stacked] {
@@ -40,4 +40,10 @@
 
 .Columns__divider--horizontal {
 	height: var(--size-1);
+}
+
+@media (max-width: 360px) {
+	.Columns__content > * {
+		min-width: 100%;
+	}
 }

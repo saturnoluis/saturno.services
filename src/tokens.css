@@ -101,7 +101,7 @@
 
 	/* Content measures */
 	--size-content-max: calc(var(--size-7) * 9);
-	--size-column-min: 20rem;
+	--size-column-min: calc(var(--size-7) * 2);
 	--size-input: var(--size-5);
 	--size-control: 1.2rem;
 
