@@ -19,12 +19,6 @@
 	backdrop-filter: var(--strength-blur-normal);
 }
 
-@media (max-width: 640px) {
-	.Taskbar {
-		padding: var(--size-2) var(--size-1) var(--size-2) var(--size-3);
-	}
-}
-
 .Taskbar--fixed {
 	position: sticky;
 	top: 0;

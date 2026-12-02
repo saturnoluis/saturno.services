@@ -72,7 +72,11 @@
 	padding: var(--size-4);
 }
 
-@media (max-width: 640px) {
+@media (max-width: 768px) {
+	.HomeView__hero {
+		padding-bottom: var(--size-5);
+	}
+
 	.HomeView__hero-content {
 		padding: var(--size-3) var(--size-2);
 		gap: var(--size-4);
@@ -104,20 +108,19 @@
 	align-items: center;
 	width: 100%;
 	min-height: var(--homeview-section-height);
-	padding: var(--size-6) 0;
-	backdrop-filter: var(--strength-blur-heavy);
+	padding: var(--size-4) var(--size-4);
 	background: linear-gradient(
 		to bottom,
 		oklch(from var(--color-reading-surface) l c h / 1),
 		oklch(from var(--color-reading-surface) l c h / 0.6),
-		oklch(from var(--color-reading-surface) l c h / 0.1)
+		oklch(from var(--color-reading-surface) l c h / 0)
 	);
 }
 
 .HomeView__services-container {
 	display: flex;
 	flex-direction: column;
-	gap: var(--size-5);
+	gap: var(--size-4);
 	margin: 0 auto;
 	max-width: var(--size-content-max);
 }
@@ -125,7 +128,7 @@
 .HomeView__service-card-body {
 	display: flex;
 	flex-direction: column;
-	gap: var(--size-5);
+	gap: var(--size-4);
 	padding: var(--size-3);
 	justify-content: space-between;
 }
@@ -162,7 +165,8 @@
 	flex-direction: column;
 	justify-content: center;
 	align-items: center;
-	height: var(--homeview-section-height);
+	min-height: var(--homeview-section-height);
+	padding: var(--size-4) var(--size-4);
 }
 
 .HomeView__sales-window {
@@ -199,7 +203,16 @@
 		inset var(--size-1) var(--size-1) var(--color-border-dark);
 }
 
-@media (max-width: 640px) {
+@media (max-width: 780px) {
+	.HomeView__sales {
+		padding: var(--size-4);
+		height: auto;
+	}
+
+	.HomeView__sales-window {
+		height: auto;
+	}
+
 	.HomeView__sales p img {
 		float: none;
 		width: 100%;
@@ -227,7 +240,7 @@
 	gap: var(--size-5);
 	margin: 0 auto;
 	width: 100%;
-	padding: var(--size-6) 0;
+	padding: var(--size-6) var(--size-4);
 	padding-bottom: var(--size-7);
 	background: oklch(from var(--color-reading-surface) l c h / 0.8);
 	backdrop-filter: var(--strength-blur-heavy);
@@ -295,4 +308,14 @@
 	font-size: var(--font-size-4);
 	line-height: 1.5;
 	text-align: center;
+}
+
+@media (max-width: 640px) {
+	.HomeView__experience-panel {
+		padding: var(--size-5);
+		padding-bottom: calc(var(--size-6) * 1.4);
+	}
+	.HomeView__contact-window {
+		max-width: calc(100dvw - var(--size-5));
+	}
 }
