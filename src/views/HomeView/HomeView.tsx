@@ -3,11 +3,13 @@ import Window from '@/components/Window';
 import Button from '@/components/Button';
 import Content from '@/components/Content';
 import Columns from '@/components/Columns';
+import Icon from '@/components/Icon';
 import Information from '@/components/Information';
 import { useDesktopMode } from '@/state/DesktopMode';
 import { useI18n } from '@/state/I18n';
 import { usePageTitle } from '@/state/usePageTitle';
 import { useScrollProgress } from '@/state/useScrollProgress';
+import { useScrollToTop } from '@/state/useScrollToTop';
 import './HomeView.css';
 
 const EXPERIENCE_KEYS = ['1', '2', '3'];
@@ -18,6 +20,7 @@ export default function HomeView() {
 	const rootRef = useRef<HTMLDivElement>(null);
 	usePageTitle();
 	useScrollProgress(rootRef, { start: 0.9 });
+	useScrollToTop(rootRef);
 
 	useLayoutEffect(() => {
 		setScrollable(true);
@@ -116,6 +119,7 @@ export default function HomeView() {
 
 					<div className='HomeView__services-more'>
 						<Button to='/services'>
+							<Icon name='cog' />
 							{t('home.services.details')}
 						</Button>
 					</div>
@@ -172,7 +176,10 @@ export default function HomeView() {
 						<div className='HomeView__contact-window-content'>
 							<h1>{t('home.contact.h1')}</h1>
 							<p>{t('home.contact.body')}</p>
-							<Button to='/contact'>{t('home.contact.cta')}</Button>
+							<Button to='/contact'>
+								<Icon name='envelope' />
+								{t('home.contact.cta')}
+							</Button>
 						</div>
 					</Content>
 				</Window>

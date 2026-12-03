@@ -1,7 +1,17 @@
 import type { ReactNode, SVGProps } from 'react';
 import './Icon.css';
 
-export type IconName = 'envelope' | 'github' | 'instagram' | 'linkedin';
+export type IconName =
+	| 'envelope'
+	| 'github'
+	| 'instagram'
+	| 'linkedin'
+	| 'handshake'
+	| 'code-block'
+	| 'robot'
+	| 'cog'
+	| 'email-me'
+	| 'message-me';
 
 const ICONS: Record<IconName, ReactNode> = {
 	envelope: (
@@ -23,16 +33,54 @@ const ICONS: Record<IconName, ReactNode> = {
 	linkedin: (
 		<path d='m22,2v-1H2v1h-1v20h1v1h20v-1h1V2h-1Zm-9,10v8h-3v-11h3v1h1v-1h4v1h1v10h-3v-8h-3Zm-9-4v-3h3v3h-3Zm3,1v11h-3v-11h3Z' />
 	),
+	handshake: (
+		<>
+			<polygon points='6 12 7 12 7 13 12 13 12 12 14 12 14 13 15 13 15 14 16 14 16 15 17 15 17 16 18 16 18 19 17 19 17 18 16 18 16 17 15 17 15 16 14 16 14 15 13 15 13 16 14 16 14 17 15 17 15 18 16 18 16 19 17 19 17 20 16 20 16 21 15 21 15 20 14 20 14 19 13 19 13 18 12 18 12 17 11 17 11 16 10 16 10 17 11 17 11 18 12 18 12 19 13 19 13 20 14 20 14 21 11 21 11 20 10 20 10 19 9 19 9 18 8 18 8 19 9 19 9 20 10 20 10 21 7 21 7 20 6 20 6 19 5 19 5 18 4 18 4 17 3 17 3 16 2 16 2 15 1 15 1 4 2 4 2 5 4 5 4 6 6 6 6 5 9 5 9 7 8 7 8 8 7 8 7 9 6 9 6 12' />
+			<polygon points='23 4 23 15 22 15 22 16 21 16 21 17 20 17 20 16 19 16 19 15 18 15 18 14 17 14 17 13 16 13 16 12 15 12 15 11 14 11 14 10 12 10 12 11 11 11 11 12 7 12 7 10 8 10 8 9 9 9 9 8 10 8 10 7 11 7 11 6 12 6 12 5 17 5 17 6 20 6 20 5 22 5 22 4 23 4' />
+		</>
+	),
+	'code-block': (
+		<>
+			<polygon points='18 4 18 7 17 7 17 8 16 8 16 9 15 9 15 10 13 10 13 8 14 8 14 7 15 7 15 6 16 6 16 5 15 5 15 4 14 4 14 3 13 3 13 1 15 1 15 2 16 2 16 3 17 3 17 4 18 4' />
+			<polygon points='12 1 12 3 11 3 11 5 10 5 10 8 9 8 9 10 7 10 7 8 8 8 8 6 9 6 9 3 10 3 10 1 12 1' />
+			<polygon points='2 7 1 7 1 4 2 4 2 3 3 3 3 2 4 2 4 1 6 1 6 3 5 3 5 4 4 4 4 5 3 5 3 6 4 6 4 7 5 7 5 8 6 8 6 10 4 10 4 9 3 9 3 8 2 8 2 7' />
+			<polygon points='23 5 23 22 22 22 22 23 2 23 2 22 1 22 1 9 2 9 2 10 3 10 3 11 4 11 4 20 20 20 20 7 19 7 19 4 22 4 22 5 23 5' />
+		</>
+	),
+	robot: (
+		<>
+			<rect x='14' y='15' width='3' height='1' />
+			<rect x='11' y='15' width='2' height='1' />
+			<rect x='7' y='15' width='3' height='1' />
+			<path d='m19,7h-1v-1h-5v-3h-2v3h-5v1h-1v1h-1v10h1v1h1v1h12v-1h1v-1h1v-10h-1v-1Zm-2,10v1H7v-1h-1v-8h1v-1h10v1h1v8h-1Z' />
+			<polygon points='23 11 23 16 22 16 22 17 21 17 21 10 22 10 22 11 23 11' />
+			<polygon points='2 10 3 10 3 17 2 17 2 16 1 16 1 11 2 11 2 10' />
+			<rect x='14' y='10' width='3' height='3' />
+			<rect x='7' y='10' width='3' height='3' />
+		</>
+	),
+	cog: (
+		<path d='m21,10v-1h-1v-2h1v-2h-1v-1h-1v-1h-2v1h-2v-1h-1V1h-4v2h-1v1h-2v-1h-2v1h-1v1h-1v2h1v2h-1v1H1v4h2v1h1v2h-1v2h1v1h1v1h2v-1h2v1h1v2h4v-2h1v-1h2v1h2v-1h1v-1h1v-2h-1v-2h1v-1h2v-4h-2Zm-11,0v-1h4v1h1v4h-1v1h-4v-1h-1v-4h1Z' />
+	),
+	'email-me': (
+		<path d='m21,5v-1H3v1H1v14h1v1h20v-1h1V5h-2Zm-11,7v-1h-1v-1h-1v-1h-1v-1h-1v-1h-1v-1h14v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-2v-1h-1Zm-6-5v1h1v1h1v1h1v1h1v1h1v1h1v1h1v1h2v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v11H3V7h1Z' />
+	),
+	'message-me': (
+		<>
+			<path d='m22,8v-2h-1v-1h-1v-1h-2v-1h-3v-1h-6v1h-3v1h-2v1h-1v1h-1v2h-1v6h1v2h1v2h-1v1h-1v2h5v-1h1v-1h2v1h6v-1h3v-1h2v-1h1v-1h1v-2h1v-6h-1Zm-2,6v2h-2v1h-3v1h-6v-1h-2v1h-1v1h-2v-1h1v-2h-1v-2h-1v-6h1v-2h2v-1h3v-1h6v1h3v1h2v2h1v6h-1Z' />
+			<polygon points='10,14 9,14 9,13 8,13 8,12 7,12 7,10 8,10 8,9 9,9 9,10 10,10 10,11 12,11 12,10 13,10 13,9 14,9 14,8 15,8 15,7 16,7 16,8 17,8 17,10 16,10 16,11 15,11 15,12 14,12 14,13 13,13 13,14 12,14 12,15 10,15' />
+		</>
+	),
 };
 
 interface IconProps extends SVGProps<SVGSVGElement> {
 	name: IconName;
 }
 
-export default function Icon({ name, ...props }: IconProps) {
+export default function Icon({ name, className, ...props }: IconProps) {
 	return (
 		<svg
-			className='Icon'
+			className={['Icon', className].filter(Boolean).join(' ')}
 			xmlns='http://www.w3.org/2000/svg'
 			viewBox='0 0 24 24'
 			fill='currentColor'

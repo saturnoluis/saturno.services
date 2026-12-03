@@ -110,7 +110,11 @@ export function loadStoredConfig(): WallpaperConfig | null {
 		return null;
 	}
 
-	const { preset: presetValue, uniforms, targetId } = data as {
+	const {
+		preset: presetValue,
+		uniforms,
+		targetId,
+	} = data as {
 		preset?: unknown;
 		uniforms?: unknown;
 		targetId?: unknown;

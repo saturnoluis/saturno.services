@@ -102,7 +102,6 @@
 
 .AboutMeView__social-link .Icon {
 	font-size: calc(var(--font-size-3) * 1.2);
-	transform: translateY(calc(-1 * var(--size-1) / 2)); /* Visual correction */
 }
 
 @container window (max-width: 640px) {

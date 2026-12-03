@@ -102,6 +102,7 @@
 }
 
 .ContactView__ctas .Button {
+	gap: var(--size-2);
 	padding: var(--size-3);
 	font-size: var(--font-size-3);
 }
@@ -147,7 +148,6 @@
 
 .ContactView__social-link .Icon {
 	font-size: calc(var(--font-size-3) * 1.2);
-	transform: translateY(calc(-1 * var(--size-1) / 2));
 }
 
 @container window (max-width: 768px) {

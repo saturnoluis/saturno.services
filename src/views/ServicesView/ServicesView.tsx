@@ -1,25 +1,27 @@
-import { useLayoutEffect, useEffect } from 'react';
+import { useLayoutEffect, useEffect, useRef } from 'react';
 import { useLocation } from 'react-router';
 import Button from '@/components/Button';
 import Content from '@/components/Content';
 import Fieldset from '@/components/Fieldset';
+import Icon from '@/components/Icon';
 import Window from '@/components/Window';
 import { useDesktopMode } from '@/state/DesktopMode';
 import { useI18n } from '@/state/I18n';
 import { usePageTitle } from '@/state/usePageTitle';
+import { useScrollToTop } from '@/state/useScrollToTop';
 import './ServicesView.css';
 
 const INDEX_ITEMS = [
-	{ id: 'staff-augmentation', labelKey: 'services.index.1' },
-	{ id: 'desarrollo-web', labelKey: 'services.index.2' },
-	{ id: 'soluciones-digitales', labelKey: 'services.index.3' },
-];
+	{ id: 'staff-augmentation', labelKey: 'services.index.1', icon: 'handshake' },
+	{ id: 'desarrollo-web', labelKey: 'services.index.2', icon: 'code-block' },
+	{ id: 'soluciones-digitales', labelKey: 'services.index.3', icon: 'robot' },
+] as const;
 
 const TAB_ITEMS = [
-	{ id: 'staff-augmentation', labelKey: 'services.tab.1' },
-	{ id: 'desarrollo-web', labelKey: 'services.tab.2' },
-	{ id: 'soluciones-digitales', labelKey: 'services.tab.3' },
-];
+	{ id: 'staff-augmentation', labelKey: 'services.tab.1', icon: 'handshake' },
+	{ id: 'desarrollo-web', labelKey: 'services.tab.2', icon: 'code-block' },
+	{ id: 'soluciones-digitales', labelKey: 'services.tab.3', icon: 'robot' },
+] as const;
 
 interface Panel {
 	id: string;
@@ -82,8 +84,10 @@ export default function ServicesView() {
 	const { setScrollable } = useDesktopMode();
 	const { t } = useI18n();
 	const { hash } = useLocation();
+	const rootRef = useRef<HTMLDivElement>(null);
 
 	usePageTitle(t('services.title'));
+	useScrollToTop(rootRef);
 
 	useLayoutEffect(() => {
 		setScrollable(true);
@@ -99,26 +103,30 @@ export default function ServicesView() {
 	}, [hash]);
 
 	return (
-		<div className='ServicesView'>
-			<header className='ServicesView__header'>
-				<h1>{t('services.title')}</h1>
-				<p className='ServicesView__subtitle'>{t('services.subtitle')}</p>
-			</header>
-
+		<div ref={rootRef} className='ServicesView'>
+			<Window static>
+				<header className='ServicesView__header'>
+					<h1>{t('services.title')}</h1>
+					<p className='ServicesView__subtitle'>
+						{t('services.subtitle')}
+					</p>
+				</header>
+			</Window>
 			<nav
 				className='ServicesView__tabs'
 				aria-label={t('services.index.title')}
 			>
-				{TAB_ITEMS.map((item, index) => (
+				{TAB_ITEMS.map((item) => (
 					<a
 						key={item.id}
 						href={`#${item.id}`}
 						className='ServicesView__tab'
+						aria-label={t(item.labelKey)}
 					>
-						<span className='ServicesView__tab-number'>
-							{String(index + 1).padStart(2, '0')}.
-						</span>
-						{t(item.labelKey)}
+						<Icon
+							name={item.icon}
+							className='ServicesView__tab-icon'
+						/>
 					</a>
 				))}
 			</nav>
@@ -129,30 +137,19 @@ export default function ServicesView() {
 						static
 						title={t('services.index.title')}
 						className='ServicesView__index-window'
-						controls={[
-							{
-								label: '?',
-								title: t('services.help'),
-								action: () => console.log('help'),
-							},
-							{
-								label: '✖',
-								title: t('services.close'),
-								action: '/',
-							},
-						]}
 					>
 						<Content variant='sunken' overflowY='hidden'>
 							<nav className='ServicesView__index'>
-								{INDEX_ITEMS.map((item, index) => (
+								{INDEX_ITEMS.map((item) => (
 									<a
 										key={item.id}
 										href={`#${item.id}`}
 										className='ServicesView__index-link'
 									>
-										<span className='ServicesView__index-number'>
-											{String(index + 1).padStart(2, '0')}.
-										</span>
+										<Icon
+											name={item.icon}
+											className='ServicesView__index-icon'
+										/>
 										{t(item.labelKey)}
 									</a>
 								))}
@@ -164,24 +161,13 @@ export default function ServicesView() {
 						static
 						title={t('services.doubts.windowTitle')}
 						className='ServicesView__doubts-window'
-						controls={[
-							{
-								label: '?',
-								title: t('services.help'),
-								action: () => console.log('help'),
-							},
-							{
-								label: '✖',
-								title: t('services.close'),
-								action: '/',
-							},
-						]}
 					>
 						<Content variant='sunken' overflowY='hidden'>
 							<div className='ServicesView__doubts'>
 								<h2>{t('services.doubts.title')}</h2>
 								<p>{t('services.doubts.body')}</p>
 								<Button to='/contact'>
+									<Icon name='envelope' />
 									{t('services.doubts.cta')}
 								</Button>
 							</div>

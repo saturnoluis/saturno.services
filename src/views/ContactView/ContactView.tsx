@@ -147,14 +147,16 @@ export default function ContactView() {
 						/>
 						<div className='ContactView__ctas'>
 							<Button to={`mailto:${EMAIL}`}>
-								✉ {t('contact.email')}
+								<Icon name='email-me' />
+								{t('contact.email')}
 							</Button>
 							<Button
 								to={WHATSAPP_URL}
 								target='_blank'
 								rel='noreferrer'
 							>
-								💬 {t('contact.whatsapp')}
+								<Icon name='message-me' />
+								{t('contact.whatsapp')}
 							</Button>
 						</div>
 					</aside>

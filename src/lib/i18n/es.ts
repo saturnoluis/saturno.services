@@ -74,7 +74,7 @@ export const es: MessageCatalog = {
 		'Desarrollo web a medida, interfaces limpias y soluciones digitales sin complicaciones.',
 	'home.hero.body':
 		'Soy Desarrollador Frontend Senior e Ingeniero en Computación con base en Barcelona. Con más de 10 años de experiencia y formación en diseño gráfico, ayudo tanto a equipos tecnológicos como a pequeños negocios a construir software rápido, mantenible y bien diseñado.',
-	'home.hero.cta': 'Conoce más sobre mí -',
+	'home.hero.cta': 'Conoce más sobre mí',
 
 	'home.services.title': 'Cómo puedo ayudarte',
 	'home.services.body':
@@ -95,7 +95,7 @@ export const es: MessageCatalog = {
 		'No todo problema requiere una gran plataforma. Desarrollo scripts, extractores de datos (web scrapers), automatizaciones con o sin IA y pequeñas herramientas internas para eliminar tareas repetitivas, además de ofrecer asesoría técnica para ordenar tus procesos digitales.',
 	'home.services.card3.info':
 		'Negocios y profesionales que pierden tiempo en tareas manuales o necesitan criterio técnico honesto para tomar decisiones digitales.',
-	'home.services.details': 'Ver detalles de servicios →',
+	'home.services.details': 'Ver detalles de servicios',
 	'home.services.detailsShort': 'Ver detalles',
 
 	'home.sales.windowTitle': '¿Por qué contratarme?',
@@ -109,7 +109,7 @@ export const es: MessageCatalog = {
 		'¿Tienes un proyecto en mente o necesitas reforzar tu equipo?',
 	'home.contact.body':
 		'Cuéntame brevemente qué necesitas y revisamos cómo puedo ayudarte.',
-	'home.contact.cta': 'Hablemos →',
+	'home.contact.cta': 'Hablemos',
 
 	'home.experience.title': 'Experiencia probada en entornos reales',
 	'home.experience.1.title': 'Equipos Internacionales y Producto',
@@ -139,7 +139,7 @@ export const es: MessageCatalog = {
 	'services.doubts.title': '¿No tienes claro cuál encaja mejor con tu caso?',
 	'services.doubts.body':
 		'Escríbeme con lo que necesitas resolver y vemos juntos cuál es la opción más sencilla y directa.',
-	'services.doubts.cta': 'Ir a contacto →',
+	'services.doubts.cta': 'Ir a contacto',
 
 	'services.panel1.title': 'Desarrollo Frontend Senior (Staff Augmentation)',
 	'services.panel1.intro':

@@ -1,14 +1,17 @@
 .ServicesView {
 	display: flex;
 	flex-direction: column;
-	gap: var(--size-5);
+	gap: var(--size-4);
 	width: 100%;
 	max-width: var(--size-content-max);
 	margin: 0 auto;
 	padding: var(--size-5) var(--size-4) var(--size-7);
 
 	--services-sidebar-width: calc(var(--size-7) * 2.5);
-	--services-image-size: 170px;
+	--services-image-size: 180px;
+	--services-tabs-height: calc(
+		var(--size-4) * 1.4 + var(--size-3) * 2 + var(--size-1) * 2
+	);
 }
 
 /* ---- Floating header ---------------------------------------------------------- */
@@ -17,6 +20,7 @@
 	display: flex;
 	flex-direction: column;
 	gap: var(--size-3);
+	padding: var(--size-2) var(--size-4);
 }
 
 .ServicesView__header h1 {
@@ -66,9 +70,11 @@
 
 .ServicesView__index-link {
 	display: flex;
+	flex-direction: row;
 	align-items: center;
-	gap: var(--size-2);
-	padding: var(--size-2) var(--size-3);
+	justify-content: flex-start;
+	gap: var(--size-3);
+	padding: var(--size-3);
 	border-radius: var(--size-1);
 	text-decoration: none;
 	color: var(--color-text);
@@ -88,12 +94,11 @@
 	outline-offset: var(--size-1);
 }
 
-.ServicesView__index-number {
+.ServicesView__index-icon {
 	flex-shrink: 0;
-	color: var(--color-accent-muted);
 }
 
-.ServicesView__index-link:hover .ServicesView__index-number {
+.ServicesView__index-link:hover .ServicesView__index-icon {
 	color: var(--color-text-inverted);
 }
 
@@ -120,6 +125,7 @@
 }
 
 .ServicesView__doubts .Button {
+	gap: var(--size-2);
 	padding: var(--size-3);
 	font-size: var(--font-size-3);
 }
@@ -165,7 +171,7 @@
 .ServicesView__panel-content {
 	display: flex;
 	flex-direction: column;
-	gap: var(--size-3);
+	gap: var(--size-4);
 	flex: 1;
 	min-width: 0;
 }
@@ -184,6 +190,7 @@
 }
 
 .ServicesView__panel-list-title {
+	margin-top: var(--size-4);
 	font-family: var(--font-title);
 	font-size: var(--font-size-4);
 	font-weight: normal;
@@ -232,12 +239,23 @@
 	}
 
 	.ServicesView__subtitle {
+		font-size: var(--font-size-2);
+	}
+
+	.ServicesView__panel-intro {
+		font-size: var(--font-size-2);
+	}
+
+	.ServicesView__panel-list-title {
 		font-size: var(--font-size-3);
 	}
 
 	.ServicesView__tabs {
 		display: flex;
 		gap: var(--size-2);
+		position: sticky;
+		top: calc(var(--size-taskbar) + var(--size-2));
+		z-index: 1;
 	}
 
 	.ServicesView__tab {
@@ -260,8 +278,16 @@
 		font-size: var(--font-size-2);
 	}
 
-	.ServicesView__tab-number {
-		color: var(--color-accent-muted);
+	.ServicesView__tab-icon {
+		--tabs-icon-size: calc(var(--size-4) * 1.4);
+		width: var(--tabs-icon-size);
+		height: var(--tabs-icon-size);
+	}
+
+	.ServicesView__panel {
+		scroll-margin-top: calc(
+			var(--size-taskbar) + var(--size-2) + var(--services-tabs-height)
+		);
 	}
 
 	.ServicesView__layout {

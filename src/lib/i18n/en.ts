@@ -74,7 +74,7 @@ export const en: MessageCatalog = {
 		'Custom web development, clean interfaces, and digital solutions without complications.',
 	'home.hero.body':
 		"I'm a Senior Frontend Developer and Computer Engineer based in Barcelona. With over 10 years of experience and a background in graphic design, I help both technical teams and small businesses build fast, maintainable, well-designed software.",
-	'home.hero.cta': 'Learn more about me -',
+	'home.hero.cta': 'Learn more about me',
 
 	'home.services.title': 'How I can help you',
 	'home.services.body':
@@ -95,7 +95,7 @@ export const en: MessageCatalog = {
 		'Not every problem needs a large platform. I develop scripts, data extractors (web scrapers), automations with or without AI, and small internal tools to remove repetitive tasks, plus technical consulting to organize your digital processes.',
 	'home.services.card3.info':
 		'Businesses and professionals who waste time on manual tasks or need honest technical judgment for digital decisions.',
-	'home.services.details': 'See service details \u2192',
+	'home.services.details': 'See service details',
 	'home.services.detailsShort': 'View details',
 
 	'home.sales.windowTitle': 'Why hire me?',
@@ -109,7 +109,7 @@ export const en: MessageCatalog = {
 		'Do you have a project in mind or need to strengthen your team?',
 	'home.contact.body':
 		'Briefly tell me what you need and we\u2019ll review how I can help.',
-	'home.contact.cta': 'Let\u2019s talk \u2192',
+	'home.contact.cta': 'Let\u2019s talk',
 
 	'home.experience.title': 'Proven experience in real environments',
 	'home.experience.1.title': 'International Teams and Product',
@@ -139,7 +139,7 @@ export const en: MessageCatalog = {
 	'services.doubts.title': 'Not sure which one fits your case?',
 	'services.doubts.body':
 		"Write to me with what you need to solve and we'll figure out together the simplest, most direct option.",
-	'services.doubts.cta': 'Go to contact \u2192',
+	'services.doubts.cta': 'Go to contact',
 
 	'services.panel1.title': 'Senior Frontend Development (Staff Augmentation)',
 	'services.panel1.intro':
