@@ -167,10 +167,11 @@ derived from a seed via `oklch(from var(--color-seed-N) L C h)`, where `L` and
 `C` are absolute overrides and `h` inherits the seed's hue. The wallpaper state
 rewrites the seeds at runtime, so recoloring a seed re-themes the whole UI.
 
-**Theming.** Defaults live on `:root` (the light theme). The
-`[data-theme='dark']` block overrides only the color tokens that differ —
+**Theming.** Defaults live on `:root` (the dark theme). The
+`[data-theme='light']` block overrides only the color tokens that differ —
 spacing, typography, and strength tokens are theme-agnostic and stay in
-`:root`.
+`:root`. Light is applied only when the user selects it manually or the OS
+explicitly requests `prefers-color-scheme: light`.
 
 When adding a token that JS must read, prefer a dedicated indirection token
 (e.g. `--size-taskbar: var(--size-6)`) so JS never hardcodes a magic value.

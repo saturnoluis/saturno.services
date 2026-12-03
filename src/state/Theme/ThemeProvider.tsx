@@ -23,9 +23,9 @@ function readStoredTheme(): Theme | null {
 
 function readSystemTheme(): Theme {
 	if (typeof window === 'undefined') {
-		return 'light';
+		return 'dark';
 	}
-	return matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+	return matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
 }
 
 export function ThemeProvider({ children }: { children?: ReactNode }) {
@@ -42,8 +42,8 @@ export function ThemeProvider({ children }: { children?: ReactNode }) {
 		if (manual) {
 			return;
 		}
-		const media = matchMedia('(prefers-color-scheme: dark)');
-		const onChange = () => setTheme(media.matches ? 'dark' : 'light');
+		const media = matchMedia('(prefers-color-scheme: light)');
+		const onChange = () => setTheme(media.matches ? 'light' : 'dark');
 		media.addEventListener('change', onChange);
 		return () => media.removeEventListener('change', onChange);
 	}, [manual]);

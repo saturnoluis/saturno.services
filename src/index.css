@@ -36,13 +36,13 @@
 }
 
 :where(html) {
-	color-scheme: light;
+	color-scheme: dark;
 	-webkit-text-size-adjust: none;
 	text-size-adjust: none;
 }
 
-:where(html[data-theme='dark']) {
-	color-scheme: dark;
+:where(html[data-theme='light']) {
+	color-scheme: light;
 }
 
 :where(body) {
