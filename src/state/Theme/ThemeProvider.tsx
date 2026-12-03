@@ -5,6 +5,7 @@ import {
 	useState,
 	type ReactNode,
 } from 'react';
+import { readExpiring, writeExpiring } from '@/lib/expiringStorage.ts';
 import {
 	ThemeContext,
 	type Theme,
@@ -14,10 +15,7 @@ import {
 const STORAGE_KEY = 'ok-theme';
 
 function readStoredTheme(): Theme | null {
-	if (typeof localStorage === 'undefined') {
-		return null;
-	}
-	const stored = localStorage.getItem(STORAGE_KEY);
+	const stored = readExpiring<unknown>(STORAGE_KEY);
 	return stored === 'light' || stored === 'dark' ? stored : null;
 }
 
@@ -54,7 +52,7 @@ export function ThemeProvider({ children }: { children?: ReactNode }) {
 			toggleTheme: () => {
 				setTheme((previous) => {
 					const next = previous === 'light' ? 'dark' : 'light';
-					localStorage.setItem(STORAGE_KEY, next);
+					writeExpiring(STORAGE_KEY, next);
 					return next;
 				});
 				setManual(true);

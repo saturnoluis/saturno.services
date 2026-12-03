@@ -12,6 +12,7 @@ import {
 	srgbToOklchString,
 	type Srgb,
 } from '@/lib/color.ts';
+import { readExpiring, writeExpiring } from '@/lib/expiringStorage.ts';
 import {
 	AUTO_TARGET_ID,
 	DEFAULT_TARGET_ID,
@@ -104,46 +105,37 @@ export function writeSeedColorsToCss(rgb: Srgb[]): void {
 }
 
 export function loadStoredConfig(): WallpaperConfig | null {
-	if (typeof localStorage === 'undefined') {
-		return null;
-	}
-	const raw = localStorage.getItem(STORAGE_KEY);
-	if (!raw) {
+	const data = readExpiring<unknown>(STORAGE_KEY);
+	if (typeof data !== 'object' || data === null) {
 		return null;
 	}
 
-	try {
-		const data = JSON.parse(raw) as {
-			preset?: unknown;
-			uniforms?: unknown;
-			targetId?: unknown;
-		};
+	const { preset: presetValue, uniforms, targetId } = data as {
+		preset?: unknown;
+		uniforms?: unknown;
+		targetId?: unknown;
+	};
 
-		const preset = PRESETS.some((p) => p.id === data.preset)
-			? (data.preset as PresetId)
-			: null;
-		if (!preset) {
-			return null;
-		}
-
-		const uniforms = sanitizeUniforms(data.uniforms);
-		const targetId =
-			typeof data.targetId === 'string' &&
-			(data.targetId === AUTO_TARGET_ID || isProfileId(data.targetId))
-				? data.targetId
-				: DEFAULT_TARGET_ID;
-
-		return { preset, uniforms, targetId };
-	} catch {
+	const preset = PRESETS.some((p) => p.id === presetValue)
+		? (presetValue as PresetId)
+		: null;
+	if (!preset) {
 		return null;
 	}
+
+	return {
+		preset,
+		uniforms: sanitizeUniforms(uniforms),
+		targetId:
+			typeof targetId === 'string' &&
+			(targetId === AUTO_TARGET_ID || isProfileId(targetId))
+				? targetId
+				: DEFAULT_TARGET_ID,
+	};
 }
 
 export function saveConfig(config: WallpaperConfig): void {
-	if (typeof localStorage === 'undefined') {
-		return;
-	}
-	localStorage.setItem(STORAGE_KEY, JSON.stringify(config));
+	writeExpiring(STORAGE_KEY, config);
 }
 
 function sanitizeUniforms(value: unknown): ShaderUniforms {
