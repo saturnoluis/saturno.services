@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { Link } from 'react-router';
 import Content from '@/components/Content';
 import Window from '@/components/Window';
 import Button from '@/components/Button';
@@ -131,12 +132,24 @@ export default function ContactView() {
 
 					<div className='ContactView__before'>
 						<Content variant='sunken' overflowY='hidden'>
-							<h2>{t('contact.before.title')}</h2>
-							<p>{t('contact.before.body')}</p>
-							<ul>
-								<li>{t('contact.before.item1')}</li>
-								<li>{t('contact.before.item2')}</li>
-							</ul>
+							<div className='ContactView__before-inner'>
+								<h2>{t('contact.before.title')}</h2>
+								<p>{t('contact.before.body')}</p>
+								<ul>
+									<li>{t('contact.before.item1')}</li>
+									<li>{t('contact.before.item2')}</li>
+								</ul>
+								<p>
+									{t('contact.before.services')}
+									<Link
+										className='ContactView__services-link'
+										to='/services'
+									>
+										{t('contact.before.servicesLink')}
+									</Link>
+									.
+								</p>
+							</div>
 						</Content>
 					</div>
 

@@ -54,6 +54,9 @@ export const es: MessageCatalog = {
 		'Qué necesitas resolver o construir (una web nueva, soporte para tu equipo, una automatización o una consulta).',
 	'contact.before.item2':
 		'En qué punto estás y si tienes alguna fecha o plazo aproximado en mente.',
+	'contact.before.services':
+		'Si quieres conocer en detalle qué puedo hacer por ti, échale un vistazo a mis ',
+	'contact.before.servicesLink': 'servicios',
 	'contact.email': 'Enviar email',
 	'contact.whatsapp': 'WhatsApp',
 	'contact.commitment.title': 'Compromiso de respuesta',

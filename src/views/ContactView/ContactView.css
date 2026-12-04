@@ -36,19 +36,25 @@
 	grid-area: before;
 }
 
+.ContactView__before-inner {
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-3);
+}
+
 .ContactView__before h2 {
 	font-family: var(--font-title);
 	font-size: var(--font-size-5);
 	font-weight: normal;
 	text-shadow: var(--size-1) var(--size-1) var(--color-text-emboss);
-	margin: 0 0 var(--size-3);
+	margin: 0;
 }
 
 .ContactView__before p {
 	font-family: var(--font-body);
 	font-size: var(--font-size-2);
 	line-height: 1.4;
-	margin: 0 0 var(--size-3);
+	margin: 0;
 }
 
 .ContactView__before ul {
@@ -73,6 +79,16 @@
 	position: absolute;
 	left: 0;
 	color: var(--color-text);
+}
+
+.ContactView__services-link {
+	color: var(--color-text);
+	text-underline-offset: var(--size-1);
+}
+
+.ContactView__services-link:focus-visible {
+	outline: var(--size-1) solid var(--color-border-accent);
+	outline-offset: var(--size-1);
 }
 
 .ContactView__aside {
