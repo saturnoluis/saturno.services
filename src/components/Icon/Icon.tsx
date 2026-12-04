@@ -11,7 +11,11 @@ export type IconName =
 	| 'robot'
 	| 'cog'
 	| 'email-me'
-	| 'message-me';
+	| 'message-me'
+	| 'lights-off'
+	| 'lights-on'
+	| 'sparkles'
+	| 'star';
 
 const ICONS: Record<IconName, ReactNode> = {
 	envelope: (
@@ -68,8 +72,48 @@ const ICONS: Record<IconName, ReactNode> = {
 	'message-me': (
 		<>
 			<path d='m22,8v-2h-1v-1h-1v-1h-2v-1h-3v-1h-6v1h-3v1h-2v1h-1v1h-1v2h-1v6h1v2h1v2h-1v1h-1v2h5v-1h1v-1h2v1h6v-1h3v-1h2v-1h1v-1h1v-2h1v-6h-1Zm-2,6v2h-2v1h-3v1h-6v-1h-2v1h-1v1h-2v-1h1v-2h-1v-2h-1v-6h1v-2h2v-1h3v-1h6v1h3v1h2v2h1v6h-1Z' />
-			<polygon points='10,14 9,14 9,13 8,13 8,12 7,12 7,10 8,10 8,9 9,9 9,10 10,10 10,11 12,11 12,10 13,10 13,9 14,9 14,8 15,8 15,7 16,7 16,8 17,8 17,10 16,10 16,11 15,11 15,12 14,12 14,13 13,13 13,14 12,14 12,15 10,15' />
+			<polygon points='10 14 9 14 9 13 8 13 8 12 7 12 7 10 8 10 8 9 9 9 9 10 10 10 10 11 12 11 12 10 13 10 13 9 14 9 14 8 15 8 15 7 16 7 16 8 17 8 17 10 16 10 16 11 15 11 15 12 14 12 14 13 13 13 13 14 12 14 12 15 10 15' />
 		</>
+	),
+	'lights-off': (
+		<>
+			<polygon points='14 21 14 22 13 22 13 23 11 23 11 22 10 22 10 21 14 21' />
+			<rect x='11' y='4' width='2' height='1' />
+			<rect x='10' y='5' width='1' height='1' />
+			<path d='m19,7v-2h-1v-1h-1v-1h-1v-1h-2v-1h-4v1h-2v1h-1v1h-1v1h-1v2h-1v4h1v2h1v1h1v1h1v1h1v4h6v-4h1v-1h1v-1h1v-1h1v-2h1v-4h-1Zm-1,4h-1v2h-1v1h-1v1h-1v1h-4v-1h-1v-1h-1v-1h-1v-2h-1v-4h1v-2h1v-1h2v-1h4v1h2v1h1v2h1v4Z' />
+			<rect x='9' y='6' width='1' height='1' />
+			<rect x='8' y='7' width='1' height='2' />
+		</>
+	),
+	'lights-on': (
+		<>
+			<rect x='2' y='1' width='1' height='1' />
+			<rect x='3' y='2' width='1' height='1' />
+			<rect x='4' y='3' width='1' height='1' />
+			<rect x='1' y='16' width='1' height='1' />
+			<rect x='2' y='15' width='1' height='1' />
+			<rect x='3' y='14' width='1' height='1' />
+			<rect x='22' y='16' width='1' height='1' />
+			<rect x='21' y='15' width='1' height='1' />
+			<rect x='20' y='14' width='1' height='1' />
+			<rect x='21' y='1' width='1' height='1' />
+			<rect x='20' y='2' width='1' height='1' />
+			<rect x='19' y='3' width='1' height='1' />
+			<rect x='1' y='8' width='2' height='1' />
+			<polygon points='15 18 15 21 14 21 14 22 13 22 13 23 11 23 11 22 10 22 10 21 9 21 9 18 15 18' />
+			<path d='m19,5h-1v-1h-1v-1h-1v-1h-2v-1h-4v1h-2v1h-1v1h-1v1h-1v2h-1v4h1v2h1v1h1v1h1v1h1v1h6v-1h1v-1h1v-1h1v-1h1v-2h1v-4h-1v-2Zm-12,2h1v-1h1v-1h1v-1h3v1h-3v1h-1v1h-1v2h-1v-2Z' />
+			<rect x='21' y='8' width='2' height='1' />
+		</>
+	),
+	sparkles: (
+		<>
+			<polygon points='23 18 23 20 21 20 21 21 20 21 20 23 18 23 18 21 17 21 17 20 15 20 15 18 17 18 17 17 18 17 18 15 20 15 20 17 21 17 21 18 23 18' />
+			<polygon points='23 4 23 6 21 6 21 7 20 7 20 9 18 9 18 7 17 7 17 6 15 6 15 4 17 4 17 3 18 3 18 1 20 1 20 3 21 3 21 4 23 4' />
+			<polygon points='17 11 17 13 15 13 15 14 13 14 13 15 12 15 12 16 11 16 11 18 10 18 10 20 8 20 8 18 7 18 7 16 6 16 6 15 5 15 5 14 3 14 3 13 1 13 1 11 3 11 3 10 5 10 5 9 6 9 6 8 7 8 7 6 8 6 8 4 10 4 10 6 11 6 11 8 12 8 12 9 13 9 13 10 15 10 15 11 17 11' />
+		</>
+	),
+	star: (
+		<polygon points='23 8 23 10 22 10 22 11 21 11 21 12 20 12 20 13 19 13 19 14 18 14 18 19 19 19 19 23 17 23 17 22 15 22 15 21 13 21 13 20 11 20 11 21 9 21 9 22 7 22 7 23 5 23 5 19 6 19 6 14 5 14 5 13 4 13 4 12 3 12 3 11 2 11 2 10 1 10 1 8 8 8 8 6 9 6 9 4 10 4 10 2 11 2 11 1 13 1 13 2 14 2 14 4 15 4 15 6 16 6 16 8 23 8' />
 	),
 };
 
