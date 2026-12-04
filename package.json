@@ -7,6 +7,7 @@
 		"dev": "BROWSER=./scripts/open-chromium.js vite --open",
 		"build": "tsc -b && vite build",
 		"lint": "oxlint",
+		"prepare": "git config core.hooksPath scripts/git-hooks",
 		"format": "prettier --write .",
 		"format:check": "prettier --check .",
 		"preview": "vite preview",

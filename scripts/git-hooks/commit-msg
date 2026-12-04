@@ -1,0 +1,7 @@
+#!/bin/sh
+awk 'NR == 1 { next }
+	length($0) > 80 {
+		print "commit-msg: body line " NR " is " length($0) " chars (max 80)"
+		bad = 1
+	}
+	END { exit bad }' "$1"
