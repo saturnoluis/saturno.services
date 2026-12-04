@@ -50,6 +50,7 @@ export default function HomeView() {
 									<p>{t('home.hero.body')}</p>
 								</Content>
 								<Button to='/about-me'>
+									<Icon name='star' />
 									{t('home.hero.cta')}
 								</Button>
 							</div>
