@@ -4,7 +4,7 @@
 	gap: var(--size-2);
 	width: 100%;
 	padding: var(--size-2);
-	border-radius: var(--size-1);
+	border-radius: var(--radius-1);
 
 	color: var(--color-text);
 	cursor: pointer;
@@ -23,21 +23,15 @@
 	flex-shrink: 0;
 
 	background: var(--color-surface-secondary);
-	border-radius: var(--size-1);
-	box-shadow:
-		inset calc(var(--size-1) * -1) calc(var(--size-1) * -1)
-			var(--color-border-dark),
-		inset var(--size-1) var(--size-1) var(--color-border-bright);
+	border-radius: var(--radius-1);
+	box-shadow: var(--shadow-emboss);
 
 	cursor: pointer;
 }
 
 .Checkbox input[type='checkbox']:checked {
 	background: var(--color-accent);
-	box-shadow:
-		inset calc(var(--size-1) * -1) calc(var(--size-1) * -1)
-			var(--color-border-bright),
-		inset var(--size-1) var(--size-1) var(--color-border-dark);
+	box-shadow: var(--shadow-deboss);
 }
 
 .Checkbox input[type='checkbox']:checked::after {
@@ -47,13 +41,13 @@
 	left: 50%;
 	width: calc(var(--size-control) / 4);
 	height: calc(var(--size-control) / 2);
-	border-right: var(--size-1) solid var(--color-text);
-	border-bottom: var(--size-1) solid var(--color-text);
+	border-right: var(--border-width) solid var(--color-text);
+	border-bottom: var(--border-width) solid var(--color-text);
 	transform: translate(-50%, -60%) rotate(45deg);
 	box-sizing: content-box;
 }
 
 .Checkbox input[type='checkbox']:focus-visible {
-	outline: var(--size-1) solid var(--color-border-accent);
-	outline-offset: var(--size-1);
+	outline: var(--outline-focus);
+	outline-offset: var(--outline-focus-offset);
 }

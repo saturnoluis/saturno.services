@@ -2,11 +2,9 @@
 	margin: 0;
 	padding: var(--size-4);
 
-	border-radius: var(--size-1);
-	border: var(--size-1) solid var(--color-border-dark);
-	box-shadow:
-		inset calc(var(--size-1)) calc(var(--size-1)) var(--color-border-bright),
-		var(--size-1) var(--size-1) var(--color-border-bright);
+	border-radius: var(--radius-1);
+	border: var(--border-width) solid var(--color-border-dark);
+	box-shadow: var(--shadow-highlight), var(--shadow-drop-bright);
 }
 
 .Fieldset__legend {

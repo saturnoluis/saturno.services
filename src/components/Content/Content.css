@@ -1,23 +1,17 @@
 .Content {
 	background: var(--color-surface-secondary);
-	border-radius: var(--size-1);
+	border-radius: var(--radius-1);
 	height: 100%;
 	overflow: hidden;
 	padding: var(--size-2);
 }
 
 .Content--sunken {
-	box-shadow:
-		inset calc(var(--size-1) * -1) calc(var(--size-1) * -1)
-			var(--color-border-bright),
-		inset var(--size-1) var(--size-1) var(--color-border-dark);
+	box-shadow: var(--shadow-deboss);
 }
 
 .Content--raised {
-	box-shadow:
-		inset calc(var(--size-1) * -1) calc(var(--size-1) * -1)
-			var(--color-border-dark),
-		inset var(--size-1) var(--size-1) var(--color-border-bright);
+	box-shadow: var(--shadow-emboss);
 }
 
 .Content--flat {

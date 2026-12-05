@@ -18,8 +18,10 @@
  *   --color-*            palette (seed / accent / text / border / surface / reading / error)
  *   --gradient-*         title-bar background gradients
  *   --size-*             spacing scale + layout dimensions
+ *   --border-*           border width + radius (decoupled from spacing)
  *   --strength-*         reusable filter primitives (blur / saturate)
- *   --shadow-*           reusable drop shadows
+ *   --shadow-*           reusable bevel / drop shadows (composed from --border-width)
+ *   --outline-*          focus-ring style (border color + width)
  */
 
 :root {
@@ -108,11 +110,40 @@
 	--size-input-large: var(--size-6);
 	--size-control: 1.2rem;
 
+	/* Border width + radius */
+	--border-width: 2px;
+	--radius-1: 2px;
+	--radius-2: 4px;
+
 	/* Effects */
 	--strength-blur-normal: blur(16px);
 	--strength-blur-heavy: blur(32px);
 	--strength-saturation-normal: saturate(180%);
-	--shadow-window: 0 30px 60px -30px rgba(0, 0, 0, 0.65);
+
+	/* Bevel + drop shadows (composed from --border-width) */
+	--shadow-emboss:
+		inset var(--border-width) var(--border-width) var(--color-border-bright),
+		inset calc(-1 * var(--border-width)) calc(-1 * var(--border-width))
+			var(--color-border-dark);
+	--shadow-deboss:
+		inset calc(-1 * var(--border-width)) calc(-1 * var(--border-width))
+			var(--color-border-bright),
+		inset var(--border-width) var(--border-width) var(--color-border-dark);
+	--shadow-highlight: inset var(--border-width) var(--border-width)
+		var(--color-border-bright);
+	--shadow-drop: var(--border-width) var(--border-width)
+		var(--color-border-dark);
+	--shadow-drop-bright: var(--border-width) var(--border-width)
+		var(--color-border-bright);
+	--shadow-drop-strong: calc(var(--border-width) * 2)
+		calc(var(--border-width) * 2) var(--color-border-dark);
+	--shadow-window:
+		inset var(--border-width) var(--border-width) var(--color-border-bright),
+		0 30px 60px -30px rgba(0, 0, 0, 0.65);
+
+	/* Focus ring */
+	--outline-focus: var(--border-width) solid var(--color-border-accent);
+	--outline-focus-offset: var(--border-width);
 }
 
 /* Responsive overrides — keep near the layout tokens they adjust */

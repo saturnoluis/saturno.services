@@ -22,15 +22,15 @@
 	outline: none;
 
 	background: var(--color-surface-secondary);
-	border-radius: var(--size-1);
+	border-radius: var(--radius-1);
 
 	cursor: pointer;
 
-	border-top: var(--size-1) solid var(--color-border-dark);
-	border-left: var(--size-1) solid var(--color-border-dark);
+	border-top: var(--border-width) solid var(--color-border-dark);
+	border-left: var(--border-width) solid var(--color-border-dark);
 
-	border-bottom: var(--size-1) solid var(--color-border-bright);
-	border-right: var(--size-1) solid var(--color-border-bright);
+	border-bottom: var(--border-width) solid var(--color-border-bright);
+	border-right: var(--border-width) solid var(--color-border-bright);
 }
 
 .ColorInput input[type='color']::-webkit-color-swatch-wrapper {
@@ -39,10 +39,10 @@
 
 .ColorInput input[type='color']::-webkit-color-swatch {
 	border: none;
-	border-radius: var(--size-1);
+	border-radius: var(--radius-1);
 }
 
 .ColorInput input[type='color']::-moz-color-swatch {
 	border: none;
-	border-radius: var(--size-1);
+	border-radius: var(--radius-1);
 }

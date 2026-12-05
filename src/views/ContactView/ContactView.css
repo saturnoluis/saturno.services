@@ -89,8 +89,8 @@
 }
 
 .ContactView__services-link:focus-visible {
-	outline: var(--size-1) solid var(--color-border-accent);
-	outline-offset: var(--size-1);
+	outline: var(--outline-focus);
+	outline-offset: var(--outline-focus-offset);
 }
 
 .ContactView__aside {
@@ -107,10 +107,7 @@
 	aspect-ratio: 1 / 1;
 	object-fit: cover;
 	padding: var(--size-1);
-	box-shadow:
-		inset calc(var(--size-1) * -1) calc(var(--size-1) * -1)
-			var(--color-border-bright),
-		inset var(--size-1) var(--size-1) var(--color-border-dark);
+	box-shadow: var(--shadow-deboss);
 }
 
 .ContactView__ctas {

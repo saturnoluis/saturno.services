@@ -21,11 +21,11 @@
 	flex-shrink: 0;
 	overflow: hidden;
 
-	border-top: var(--size-1) outset var(--color-border-bright);
-	border-left: var(--size-1) outset var(--color-border-bright);
+	border-top: var(--border-width) outset var(--color-border-bright);
+	border-left: var(--border-width) outset var(--color-border-bright);
 
-	border-bottom: var(--size-1) outset var(--color-border-dark);
-	border-right: var(--size-1) outset var(--color-border-dark);
+	border-bottom: var(--border-width) outset var(--color-border-dark);
+	border-right: var(--border-width) outset var(--color-border-dark);
 
-	border-radius: var(--size-1);
+	border-radius: var(--radius-1);
 }

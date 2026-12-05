@@ -7,11 +7,9 @@
 
 	padding: var(--size-4);
 
-	border: var(--size-1) solid var(--color-border-dark);
-	border-radius: var(--size-1);
-	box-shadow:
-		inset var(--size-1) var(--size-1) var(--color-border-bright),
-		var(--shadow-window);
+	border: var(--border-width) solid var(--color-border-dark);
+	border-radius: var(--radius-1);
+	box-shadow: var(--shadow-window);
 
 	background: var(--color-surface-primary);
 	backdrop-filter: url(#glass-distortion);
@@ -82,7 +80,7 @@
 	font-family: var(--font-title);
 	font-size: var(--font-size-3);
 	text-shadow: var(--size-1) var(--size-1) var(--color-text-emboss);
-	border-radius: var(--size-1);
+	border-radius: var(--radius-1);
 }
 
 .Window__header-controls {

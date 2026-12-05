@@ -15,10 +15,7 @@
 	max-width: 35%;
 	padding: var(--size-1);
 	margin: 0 var(--size-4) var(--size-4);
-	box-shadow:
-		inset calc(var(--size-1) * -1) calc(var(--size-1) * -1)
-			var(--color-border-bright),
-		inset var(--size-1) var(--size-1) var(--color-border-dark);
+	box-shadow: var(--shadow-deboss);
 }
 
 .AboutMeView__body h1 {
@@ -72,8 +69,8 @@
 }
 
 .AboutMeView__contact-link:focus-visible {
-	outline: var(--size-1) solid var(--color-border-accent);
-	outline-offset: var(--size-1);
+	outline: var(--outline-focus);
+	outline-offset: var(--outline-focus-offset);
 }
 
 .AboutMeView__social-links ul {

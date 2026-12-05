@@ -34,15 +34,13 @@
 .HomeView__hero-image {
 	display: flex;
 	padding: var(--size-1);
-	box-shadow:
-		inset calc(var(--size-1) * -1) calc(var(--size-1) * -1)
-			var(--color-border-bright),
-		inset var(--size-1) var(--size-1) var(--color-border-dark);
+	box-shadow: var(--shadow-deboss);
 }
 
 .HomeView__hero-image img {
 	width: 100%;
 	display: block;
+	object-fit: cover;
 }
 
 .HomeView__hero-content {
@@ -225,10 +223,7 @@
 	object-fit: cover;
 	margin: 0 0 var(--size-2) var(--size-4);
 	padding: var(--size-1);
-	box-shadow:
-		inset calc(var(--size-1) * -1) calc(var(--size-1) * -1)
-			var(--color-border-bright),
-		inset var(--size-1) var(--size-1) var(--color-border-dark);
+	box-shadow: var(--shadow-deboss);
 }
 
 @media (max-width: 780px) {
@@ -294,7 +289,7 @@
 	font-weight: normal;
 	margin: 0;
 	padding: var(--size-3) 0;
-	border-radius: var(--size-1);
+	border-radius: var(--radius-1);
 	color: var(--color-text);
 	text-shadow: var(--size-1) var(--size-1) var(--color-text-emboss);
 }

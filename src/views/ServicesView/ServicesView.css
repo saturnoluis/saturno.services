@@ -75,7 +75,7 @@
 	justify-content: flex-start;
 	gap: var(--size-3);
 	padding: var(--size-3);
-	border-radius: var(--size-1);
+	border-radius: var(--radius-1);
 	text-decoration: none;
 	color: var(--color-text);
 	font-family: var(--font-title);
@@ -90,8 +90,8 @@
 }
 
 .ServicesView__index-link:focus-visible {
-	outline: var(--size-1) solid var(--color-border-accent);
-	outline-offset: var(--size-1);
+	outline: var(--outline-focus);
+	outline-offset: var(--outline-focus-offset);
 }
 
 .ServicesView__index-icon {
@@ -161,10 +161,7 @@
 	object-fit: cover;
 	display: block;
 	padding: var(--size-1);
-	box-shadow:
-		inset calc(var(--size-1) * -1) calc(var(--size-1) * -1)
-			var(--color-border-bright),
-		inset var(--size-1) var(--size-1) var(--color-border-dark);
+	box-shadow: var(--shadow-deboss);
 }
 
 .ServicesView__panel-content {
@@ -264,12 +261,9 @@
 		justify-content: center;
 		gap: var(--size-2);
 		padding: var(--size-3) var(--size-2);
-		border: var(--size-1) solid var(--color-border-dark);
-		border-radius: var(--size-1);
-		box-shadow:
-			inset var(--size-1) var(--size-1) var(--color-border-bright),
-			inset calc(-1 * var(--size-1)) calc(-1 * var(--size-1))
-				var(--color-border-dark);
+		border: var(--border-width) solid var(--color-border-dark);
+		border-radius: var(--radius-1);
+		box-shadow: var(--shadow-emboss);
 		background: var(--color-surface-secondary);
 		text-decoration: none;
 		color: var(--color-text);

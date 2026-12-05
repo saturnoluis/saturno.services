@@ -8,12 +8,9 @@
 	min-width: var(--size-input);
 
 	background: var(--color-surface-secondary);
-	border: var(--size-1) solid var(--color-border-dark);
-	border-radius: var(--size-1);
-	box-shadow:
-		inset var(--size-1) var(--size-1) var(--color-border-bright),
-		inset calc(-1 * var(--size-1)) calc(-1 * var(--size-1))
-			var(--color-border-dark);
+	border: var(--border-width) solid var(--color-border-dark);
+	border-radius: var(--radius-1);
+	box-shadow: var(--shadow-emboss);
 
 	color: var(--color-text);
 	font-family: var(--font-title);
@@ -39,14 +36,11 @@
 
 .Button:active,
 .Button--active {
-	box-shadow:
-		inset calc(var(--size-1) * -1) calc(var(--size-1) * -1)
-			var(--color-border-bright),
-		inset var(--size-1) var(--size-1) var(--color-border-dark);
+	box-shadow: var(--shadow-deboss);
 	background: oklch(from var(--color-border-dark) l c h / 0.2);
 }
 
 .Button:focus-visible {
-	outline: var(--size-1) solid var(--color-border-accent);
-	outline-offset: var(--size-1);
+	outline: var(--outline-focus);
+	outline-offset: var(--outline-focus-offset);
 }
