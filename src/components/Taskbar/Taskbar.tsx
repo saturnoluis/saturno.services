@@ -25,6 +25,7 @@ export default function Taskbar({ menuOpen, onMenuClick }: TaskbarProps) {
 				height='90%'
 				width='var(--size-7)'
 				active={menuOpen}
+				icon='saturn'
 				onClick={onMenuClick}
 				aria-haspopup='menu'
 				aria-expanded={menuOpen}
@@ -32,6 +33,7 @@ export default function Taskbar({ menuOpen, onMenuClick }: TaskbarProps) {
 			>
 				{t('taskbar.menu')}
 			</Button>
+			
 			<Button
 				className='Taskbar__theme-button'
 				height='90%'
