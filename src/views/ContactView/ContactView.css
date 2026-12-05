@@ -7,6 +7,8 @@
 		'commitment commitment';
 	gap: var(--size-4);
 	align-items: start;
+	max-width: var(--size-content-max);
+	margin: 0 auto;
 }
 
 .ContactView__hero {

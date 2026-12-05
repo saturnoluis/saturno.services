@@ -140,8 +140,10 @@
 }
 
 .HomeView__services-more {
+	position: relative;
 	display: flex;
 	justify-content: center;
+	z-index: 2;
 }
 
 .HomeView__services-more .Button {

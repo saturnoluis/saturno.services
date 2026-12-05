@@ -21,7 +21,6 @@
 	line-height: 1;
 
 	padding: 0;
-	padding-top: var(--size-2);
 	cursor: pointer;
 	text-decoration: none;
 }
