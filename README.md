@@ -73,7 +73,7 @@ src/
 │   ├── footer.ts            # readFooterHeight() (reads --size-footer)
 │   ├── length.ts            # Small length helpers
 │   ├── i18n/                # Message catalogs (en, es) + MessageCatalog type
-│   └── fonts/               # Bundled typefaces (Sysfont, Open Sans)
+│   └── fonts/               # Bundled typefaces (VT323, Atkinson Hyperlegible)
 └── views/                   # Page-level components rendered as windows
     ├── HomeView/
     ├── AboutMeView/

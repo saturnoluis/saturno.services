@@ -1,22 +1,22 @@
 @font-face {
-	font-family: 'Sysfont';
-	src: url('./lib/fonts/sysfont.otf') format('opentype');
+	font-family: 'VT323';
+	src: url('./lib/fonts/VT323-Regular.ttf') format('truetype');
 	font-weight: 400;
 	font-style: normal;
 	font-display: swap;
 }
 
 @font-face {
-	font-family: 'Open Sans';
-	src: url('./lib/fonts/OpenSans-Regular.ttf') format('truetype');
+	font-family: 'Atkinson Hyperlegible';
+	src: url('./lib/fonts/AtkinsonHyperlegible-Regular.ttf') format('truetype');
 	font-weight: 400;
 	font-style: normal;
 	font-display: swap;
 }
 
 @font-face {
-	font-family: 'Open Sans';
-	src: url('./lib/fonts/OpenSans-Bold.ttf') format('truetype');
+	font-family: 'Atkinson Hyperlegible';
+	src: url('./lib/fonts/AtkinsonHyperlegible-Bold.ttf') format('truetype');
 	font-weight: 700;
 	font-style: normal;
 	font-display: swap;
@@ -49,6 +49,7 @@
 	max-inline-size: 100%;
 	min-block-size: 100dvh;
 	color: var(--color-text);
+	font-synthesis: none;
 }
 
 :where(p) {

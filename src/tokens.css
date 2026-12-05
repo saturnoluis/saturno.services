@@ -27,8 +27,8 @@
 	font-size: 17px;
 
 	/* Typefaces */
-	--font-title: 'Sysfont', system-ui, sans-serif;
-	--font-body: 'Open Sans', system-ui, sans-serif;
+	--font-title: 'VT323', system-ui, sans-serif;
+	--font-body: 'Atkinson Hyperlegible', system-ui, sans-serif;
 
 	/* Type scale */
 	--font-size-1: 0.875rem;
