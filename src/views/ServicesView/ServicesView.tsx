@@ -166,8 +166,7 @@ export default function ServicesView() {
 							<div className='ServicesView__doubts'>
 								<h2>{t('services.doubts.title')}</h2>
 								<p>{t('services.doubts.body')}</p>
-								<Button to='/contact'>
-									<Icon name='envelope' />
+								<Button to='/contact' icon='envelope'>
 									{t('services.doubts.cta')}
 								</Button>
 							</div>

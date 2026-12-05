@@ -146,8 +146,6 @@
 
 .HomeView__services-more .Button {
 	width: auto;
-	height: var(--size-6);
-	gap: var(--size-2);
 	padding: 0 var(--size-5);
 	font-size: var(--font-size-4);
 }
@@ -339,8 +337,6 @@
 }
 
 .HomeView__contact-window-content .Button {
-	height: var(--size-6);
-	gap: var(--size-2);
 	font-size: var(--font-size-4);
 }
 

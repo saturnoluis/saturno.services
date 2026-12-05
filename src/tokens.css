@@ -103,6 +103,9 @@
 	--size-content-max: calc(var(--size-7) * 9);
 	--size-column-min: calc(var(--size-7) * 2);
 	--size-input: var(--size-5);
+	--size-input-small: calc(var(--size-input) * 0.75);
+	--size-input-medium: var(--size-input);
+	--size-input-large: var(--size-6);
 	--size-control: 1.2rem;
 
 	/* Effects */

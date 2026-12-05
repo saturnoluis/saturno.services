@@ -4,7 +4,6 @@ import Content from '@/components/Content';
 import Window from '@/components/Window';
 import Button from '@/components/Button';
 import Fieldset from '@/components/Fieldset';
-import Icon from '@/components/Icon';
 import { useI18n } from '@/state/I18n';
 import { usePageTitle } from '@/state/usePageTitle';
 import { useRandomWindowPosition } from '@/state/useRandomWindowPosition';
@@ -70,8 +69,8 @@ export default function ContactView() {
 								target='_blank'
 								rel='noreferrer'
 								aria-label='LinkedIn'
+								icon='linkedin'
 							>
-								<Icon name='linkedin' />
 								<span className='ContactView__social-link-label'>
 									LinkedIn
 								</span>
@@ -84,8 +83,8 @@ export default function ContactView() {
 								target='_blank'
 								rel='noreferrer'
 								aria-label='GitHub'
+								icon='github'
 							>
-								<Icon name='github' />
 								<span className='ContactView__social-link-label'>
 									GitHub
 								</span>
@@ -98,8 +97,8 @@ export default function ContactView() {
 								target='_blank'
 								rel='noreferrer'
 								aria-label='Instagram'
+								icon='instagram'
 							>
-								<Icon name='instagram' />
 								<span className='ContactView__social-link-label'>
 									Instagram
 								</span>
@@ -110,8 +109,8 @@ export default function ContactView() {
 								className='ContactView__social-link'
 								onClick={copyEmail}
 								aria-label={t('contact.copyEmail')}
+								icon='envelope'
 							>
-								<Icon name='envelope' />
 								<span className='ContactView__social-link-label'>
 									{copied
 										? t('contact.copied')
@@ -159,16 +158,15 @@ export default function ContactView() {
 							alt={t('contact.imageAlt')}
 						/>
 						<div className='ContactView__ctas'>
-							<Button to={`mailto:${EMAIL}`}>
-								<Icon name='email-me' />
+							<Button to={`mailto:${EMAIL}`} icon='email-me'>
 								{t('contact.email')}
 							</Button>
 							<Button
 								to={WHATSAPP_URL}
 								target='_blank'
 								rel='noreferrer'
+								icon='message-me'
 							>
-								<Icon name='message-me' />
 								{t('contact.whatsapp')}
 							</Button>
 						</div>

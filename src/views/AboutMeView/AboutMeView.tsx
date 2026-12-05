@@ -1,7 +1,6 @@
 import Content from '@/components/Content';
 import Window from '@/components/Window';
 import Button from '@/components/Button';
-import Icon from '@/components/Icon';
 import { Link } from 'react-router';
 import { useI18n } from '@/state/I18n';
 import { usePageTitle } from '@/state/usePageTitle';
@@ -39,8 +38,8 @@ export default function AboutMeView() {
 								className='AboutMeView__social-link'
 								to='/contact'
 								aria-label={t('about.social.contact')}
+								icon='envelope'
 							>
-								<Icon name='envelope' />
 								<span className='AboutMeView__social-link-label'>
 									{t('about.social.contact')}
 								</span>
@@ -53,8 +52,8 @@ export default function AboutMeView() {
 								target='_blank'
 								rel='noreferrer'
 								aria-label='LinkedIn'
+								icon='linkedin'
 							>
-								<Icon name='linkedin' />
 								<span className='AboutMeView__social-link-label'>
 									LinkedIn
 								</span>
@@ -67,8 +66,8 @@ export default function AboutMeView() {
 								target='_blank'
 								rel='noreferrer'
 								aria-label='GitHub'
+								icon='github'
 							>
-								<Icon name='github' />
 								<span className='AboutMeView__social-link-label'>
 									GitHub
 								</span>
@@ -81,8 +80,8 @@ export default function AboutMeView() {
 								target='_blank'
 								rel='noreferrer'
 								aria-label='Instagram'
+								icon='instagram'
 							>
-								<Icon name='instagram' />
 								<span className='AboutMeView__social-link-label'>
 									Instagram
 								</span>

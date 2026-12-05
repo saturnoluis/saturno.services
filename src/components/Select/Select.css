@@ -37,3 +37,11 @@
 	font-size: var(--font-size-1);
 	cursor: pointer;
 }
+
+.Select--size-small .Select__element-wrapper select {
+	min-height: var(--size-input-small);
+}
+
+.Select--size-large .Select__element-wrapper select {
+	min-height: var(--size-input-large);
+}

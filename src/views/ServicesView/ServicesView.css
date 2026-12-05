@@ -125,7 +125,6 @@
 }
 
 .ServicesView__doubts .Button {
-	gap: var(--size-2);
 	padding: var(--size-3);
 	font-size: var(--font-size-3);
 }

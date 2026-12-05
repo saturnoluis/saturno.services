@@ -26,6 +26,18 @@
 	text-decoration: none;
 }
 
+.Button--with-icon {
+	gap: var(--size-2);
+}
+
+.Button--size-small {
+	min-height: var(--size-input-small);
+}
+
+.Button--size-large {
+	min-height: var(--size-input-large);
+}
+
 .Button:active,
 .Button--active {
 	box-shadow:

@@ -3,7 +3,6 @@ import Window from '@/components/Window';
 import Button from '@/components/Button';
 import Content from '@/components/Content';
 import Columns from '@/components/Columns';
-import Icon from '@/components/Icon';
 import Information from '@/components/Information';
 import { useDesktopMode } from '@/state/DesktopMode';
 import { useI18n } from '@/state/I18n';
@@ -49,8 +48,7 @@ export default function HomeView() {
 									<h1>{t('home.hero.h1')}</h1>
 									<p>{t('home.hero.body')}</p>
 								</Content>
-								<Button to='/about-me'>
-									<Icon name='star' />
+								<Button to='/about-me' icon='star'>
 									{t('home.hero.cta')}
 								</Button>
 							</div>
@@ -119,8 +117,7 @@ export default function HomeView() {
 					</Columns>
 
 					<div className='HomeView__services-more'>
-						<Button to='/services'>
-							<Icon name='cog' />
+						<Button to='/services' icon='cog' size='large'>
 							{t('home.services.details')}
 						</Button>
 					</div>
@@ -177,8 +174,7 @@ export default function HomeView() {
 						<div className='HomeView__contact-window-content'>
 							<h1>{t('home.contact.h1')}</h1>
 							<p>{t('home.contact.body')}</p>
-							<Button to='/contact'>
-								<Icon name='envelope' />
+							<Button to='/contact' icon='envelope' size='large'>
 								{t('home.contact.cta')}
 							</Button>
 						</div>
