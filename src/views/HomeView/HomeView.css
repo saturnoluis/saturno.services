@@ -64,7 +64,7 @@
 .HomeView__hero-content p {
 	font-family: var(--font-body);
 	font-size: var(--font-size-3);
-	line-height: 1.25;
+	line-height: 1.5;
 }
 
 .HomeView__hero-content .Button {
@@ -83,14 +83,14 @@
 	}
 
 	.HomeView__hero-content h1 {
-		font-size: calc(var(--font-size-2) * 1.5);
+		font-size: var(--font-size-4);
 		line-height: 1.05;
 		overflow-wrap: break-word;
 	}
 
 	.HomeView__hero-content p {
 		font-size: var(--font-size-2);
-		line-height: 1.3;
+		line-height: 1.5;
 		overflow-wrap: break-word;
 	}
 
@@ -168,16 +168,16 @@
 .HomeView__services-container p {
 	font-family: var(--font-body);
 	font-size: var(--font-size-3);
-	line-height: 1.25;
+	line-height: 1.5;
 }
 
 .HomeView__services-container .HomeView__services-subtitle {
-	font-size: var(--font-size-4);
+	font-size: var(--font-size-3);
 }
 
 @media (max-width: 360px) {
 	.HomeView__services-container h1 {
-		font-size: calc(var(--font-size-7) * 1.3);
+		font-size: var(--font-size-7);
 	}
 	.HomeView__services-container .HomeView__services-subtitle {
 		font-size: var(--font-size-3);
@@ -213,7 +213,7 @@
 	display: flow-root;
 	font-family: var(--font-body);
 	font-size: var(--font-size-3);
-	line-height: 1.25;
+	line-height: 1.5;
 }
 
 .HomeView__sales p img {
@@ -299,7 +299,7 @@
 
 .HomeView__experience-card p {
 	font-family: var(--font-body);
-	line-height: 1.25;
+	line-height: 1.5;
 	margin: 0;
 }
 
@@ -324,14 +324,14 @@
 
 .HomeView__contact-window h1 {
 	padding: 0 var(--size-4);
-	font-size: calc(2 * var(--font-size-4));
+	font-size: var(--font-size-7);
 	line-height: 1;
 	text-align: center;
 }
 
 .HomeView__contact-window p {
 	padding: 0 var(--size-5);
-	font-size: var(--font-size-4);
+	font-size: var(--font-size-3);
 	line-height: 1.5;
 	text-align: center;
 }

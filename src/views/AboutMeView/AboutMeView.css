@@ -23,7 +23,7 @@
 
 .AboutMeView__body h1 {
 	font-family: var(--font-title);
-	font-size: calc(var(--font-size-7) * 1.4);
+	font-size: var(--font-size-7);
 	font-weight: normal;
 	text-shadow: var(--size-1) var(--size-1) var(--color-text-emboss);
 	line-height: 1.05;
@@ -33,14 +33,14 @@
 .AboutMeView__body strong {
 	font-family: var(--font-body);
 	font-size: var(--font-size-2);
-	line-height: 1.3;
+	line-height: 1.5;
 	margin: 0;
 }
 
 .AboutMeView__body p {
 	font-family: var(--font-body);
 	font-size: var(--font-size-2);
-	line-height: 1.4;
+	line-height: 1.5;
 	margin: calc(var(--size-4) * 1.2);
 }
 
@@ -62,7 +62,7 @@
 .AboutMeView__more p {
 	font-family: var(--font-body);
 	font-size: var(--font-size-2);
-	line-height: 1.4;
+	line-height: 1.5;
 	margin: 0;
 }
 

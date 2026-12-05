@@ -18,7 +18,7 @@
 
 .ContactView__hero h1 {
 	font-family: var(--font-title);
-	font-size: calc(var(--font-size-7) * 1.4);
+	font-size: var(--font-size-7);
 	font-weight: normal;
 	text-shadow: var(--size-1) var(--size-1) var(--color-text-emboss);
 	line-height: 1.05;
@@ -28,7 +28,7 @@
 .ContactView__hero p {
 	font-family: var(--font-body);
 	font-size: var(--font-size-2);
-	line-height: 1.4;
+	line-height: 1.5;
 	margin: 0;
 }
 
@@ -53,7 +53,7 @@
 .ContactView__before p {
 	font-family: var(--font-body);
 	font-size: var(--font-size-2);
-	line-height: 1.4;
+	line-height: 1.5;
 	margin: 0;
 }
 
@@ -69,7 +69,7 @@
 .ContactView__before li {
 	font-family: var(--font-body);
 	font-size: var(--font-size-2);
-	line-height: 1.4;
+	line-height: 1.5;
 	padding-left: var(--size-4);
 	position: relative;
 }
@@ -129,7 +129,7 @@
 .ContactView__commitment p {
 	font-family: var(--font-body);
 	font-size: var(--font-size-2);
-	line-height: 1.4;
+	line-height: 1.5;
 	margin: 0;
 }
 

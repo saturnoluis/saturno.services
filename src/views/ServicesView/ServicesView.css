@@ -33,8 +33,8 @@
 
 .ServicesView__subtitle {
 	font-family: var(--font-body);
-	font-size: var(--font-size-4);
-	line-height: 1.3;
+	font-size: var(--font-size-3);
+	line-height: 1.5;
 }
 
 /* ---- Mobile tabs -------------------------------------------------------------- */
@@ -121,7 +121,7 @@
 .ServicesView__doubts p {
 	font-family: var(--font-body);
 	font-size: var(--font-size-2);
-	line-height: 1.4;
+	line-height: 1.5;
 }
 
 .ServicesView__doubts .Button {
@@ -185,7 +185,7 @@
 .ServicesView__panel-intro {
 	font-family: var(--font-body);
 	font-size: var(--font-size-3);
-	line-height: 1.25;
+	line-height: 1.5;
 }
 
 .ServicesView__panel-list-title {
@@ -206,7 +206,7 @@
 .ServicesView__panel-list li {
 	font-family: var(--font-body);
 	font-size: var(--font-size-2);
-	line-height: 1.4;
+	line-height: 1.5;
 	padding-left: var(--size-4);
 	position: relative;
 }
@@ -221,7 +221,7 @@
 .ServicesView__panel-content .Fieldset p {
 	font-family: var(--font-body);
 	font-size: var(--font-size-2);
-	line-height: 1.4;
+	line-height: 1.5;
 	margin: 0;
 }
 
@@ -233,7 +233,7 @@
 	}
 
 	.ServicesView__header h1 {
-		font-size: calc(var(--font-size-7) * 1.3);
+		font-size: var(--font-size-7);
 		line-height: 1.05;
 	}
 
