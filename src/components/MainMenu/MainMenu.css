@@ -31,8 +31,8 @@
 	display: flex;
 	justify-content: flex-start;
 	align-items: center;
-	width: calc(var(--size-5) * 1.5);
-	padding: var(--size-3);
+	width: var(--size-5);
+	padding: var(--size-2);
 	writing-mode: sideways-lr;
 	background: var(--gradient-menu-title);
 	transform: translateY(calc(-1 * var(--size-1)));
@@ -51,6 +51,8 @@
 .MainMenu__nav {
 	display: flex;
 	flex-direction: column;
+	flex: 1;
+	min-width: 0;
 	gap: var(--size-3);
 
 	padding: var(--size-3);
@@ -62,11 +64,15 @@
 	justify-content: flex-start;
 	align-items: center;
 	gap: var(--size-3);
-	height: calc(var(--size-6) * 1.6);
+	height: calc(var(--size-6) * 1.375);
 
 	border-radius: var(--radius-2);
 	padding: var(--size-3) var(--size-2);
 	text-decoration: none;
+	transition:
+		background-color 150ms ease,
+		filter 150ms ease,
+		opacity 150ms ease;
 }
 
 .MainMenu__link:hover,
@@ -74,15 +80,23 @@
 	background: var(--color-accent);
 }
 
+.MainMenu__link:focus-visible {
+	outline: var(--outline-focus);
+	outline-offset: var(--outline-focus-offset);
+}
+
 .MainMenu__link-icon {
 	display: block;
 	width: auto;
 	height: 100%;
-	margin: var(--size-3);
+	margin: var(--size-2);
 	aspect-ratio: 1 / 1;
 	border-radius: var(--radius-2);
 	box-shadow: var(--shadow-drop-strong);
 	transform: translate(calc(-1 * var(--size-1)), calc(-1 * var(--size-1)));
+	transition:
+		filter 150ms ease,
+		opacity 150ms ease;
 }
 
 .MainMenu__link:active .MainMenu__link-icon {
@@ -109,4 +123,34 @@
 	font-family: var(--font-body);
 	font-size: var(--font-size-1);
 	line-height: var(--font-size-1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+	.MainMenu__link-icon {
+		filter: grayscale(1) contrast(1.08) brightness(1.05);
+		opacity: 0.85;
+	}
+
+	.MainMenu__link:hover .MainMenu__link-icon,
+	.MainMenu__link:focus-visible .MainMenu__link-icon,
+	.MainMenu__link:active .MainMenu__link-icon {
+		filter: none;
+		opacity: 1;
+	}
+}
+
+@media (max-width: 400px) {
+	.MainMenu__link {
+		height: calc(var(--size-6) * 0.85);
+	}
+
+	.MainMenu__link-description span {
+		font-size: var(--font-size-3);
+	}
+
+	.MainMenu__link-description p {
+		text-align: left;
+		hyphens: none;
+		line-height: 1.25;
+	}
 }
