@@ -3,11 +3,11 @@
 	flex-direction: column;
 	gap: var(--size-4);
 	width: 100%;
-	max-width: var(--size-content-max);
+	max-width: var(--size-page-max);
 	margin: 0 auto;
 	padding: var(--size-5) var(--size-4) var(--size-7);
 
-	--portfolio-sidebar-width: calc(var(--size-7) * 2.5);
+	--portfolio-sidebar-width: clamp(16rem, 26%, 22rem);
 	--portfolio-media-size: 180px;
 	--portfolio-tabs-height: calc(
 		var(--size-4) * 1.4 + var(--size-3) * 2 + var(--size-1) * 2

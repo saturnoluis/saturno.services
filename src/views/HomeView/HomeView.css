@@ -28,7 +28,7 @@
 
 .HomeView__hero-window {
 	width: 100%;
-	max-width: var(--size-content-max);
+	max-width: var(--size-page-max);
 }
 
 .HomeView__hero-image {
@@ -120,7 +120,7 @@
 	flex-direction: column;
 	gap: var(--size-4);
 	margin: 0 auto;
-	max-width: var(--size-content-max);
+	max-width: var(--size-page-max);
 }
 
 .HomeView__service-card-body {
@@ -197,7 +197,7 @@
 
 .HomeView__sales-window {
 	width: 100%;
-	max-width: var(--size-content-max);
+	max-width: var(--size-page-max);
 }
 
 .HomeView__sales h1 {
@@ -273,7 +273,7 @@
 	display: flex;
 	flex-direction: column;
 	gap: var(--size-5);
-	max-width: var(--size-content-max);
+	max-width: var(--size-page-max);
 }
 
 .HomeView__experience-card {
