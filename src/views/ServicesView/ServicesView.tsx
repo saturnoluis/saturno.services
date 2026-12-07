@@ -26,6 +26,7 @@ const TAB_ITEMS = [
 interface Panel {
 	id: string;
 	imageSide: 'left' | 'right';
+	image: string;
 	titleKey: string;
 	introKey: string;
 	listTitleKey: string;
@@ -38,6 +39,7 @@ const PANELS: Panel[] = [
 	{
 		id: 'staff-augmentation',
 		imageSide: 'left',
+		image: '/images/ss_team.jpg',
 		titleKey: 'services.panel1.title',
 		introKey: 'services.panel1.intro',
 		listTitleKey: 'services.panel1.listTitle',
@@ -52,6 +54,7 @@ const PANELS: Panel[] = [
 	{
 		id: 'desarrollo-web',
 		imageSide: 'right',
+		image: '/images/ss_internet.jpg',
 		titleKey: 'services.panel2.title',
 		introKey: 'services.panel2.intro',
 		listTitleKey: 'services.panel2.listTitle',
@@ -66,6 +69,7 @@ const PANELS: Panel[] = [
 	{
 		id: 'soluciones-digitales',
 		imageSide: 'left',
+		image: '/images/ss_robot.jpg',
 		titleKey: 'services.panel3.title',
 		introKey: 'services.panel3.intro',
 		listTitleKey: 'services.panel3.listTitle',
@@ -188,7 +192,7 @@ export default function ServicesView() {
 									>
 										<img
 											className='ServicesView__panel-image'
-											src='/images/me_selling_stuff.jpg'
+											src={panel.image}
 											alt={t('services.imageAlt')}
 										/>
 										<div className='ServicesView__panel-content'>

@@ -154,7 +154,7 @@ export default function ContactView() {
 
 					<aside className='ContactView__aside'>
 						<img
-							src='/images/me_selling_stuff.jpg'
+							src='/images/ss_napo_calling.jpg'
 							alt={t('contact.imageAlt')}
 						/>
 						<div className='ContactView__ctas'>

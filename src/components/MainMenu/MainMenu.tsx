@@ -104,7 +104,7 @@ export default function MainMenu({ open, onClose }: MainMenuProps) {
 				>
 					<img
 						className='MainMenu__link-icon'
-						src='/icons/about-me.opti.webp'
+						src='/images/ss_home.jpg'
 						alt=''
 					/>
 					<div className='MainMenu__link-description'>
@@ -120,7 +120,7 @@ export default function MainMenu({ open, onClose }: MainMenuProps) {
 				>
 					<img
 						className='MainMenu__link-icon'
-						src='/icons/about-me.opti.webp'
+						src='/images/ss_about_me.jpg'
 						alt=''
 					/>
 					<div className='MainMenu__link-description'>
@@ -136,7 +136,7 @@ export default function MainMenu({ open, onClose }: MainMenuProps) {
 				>
 					<img
 						className='MainMenu__link-icon'
-						src='/icons/about-me.opti.webp'
+						src='/images/ss_controls.jpg'
 						alt=''
 					/>
 					<div className='MainMenu__link-description'>
@@ -147,33 +147,33 @@ export default function MainMenu({ open, onClose }: MainMenuProps) {
 				<Link
 					className='MainMenu__link'
 					role='menuitem'
-					to='/wallpaper-editor'
-					onClick={onClose}
-				>
-					<img
-						className='MainMenu__link-icon'
-						src='/icons/about-me.opti.webp'
-						alt=''
-					/>
-					<div className='MainMenu__link-description'>
-						<span>{t('menu.editor.title')}</span>
-						<p>{t('menu.editor.description')}</p>
-					</div>
-				</Link>
-				<Link
-					className='MainMenu__link'
-					role='menuitem'
 					to='/contact'
 					onClick={onClose}
 				>
 					<img
 						className='MainMenu__link-icon'
-						src='/icons/about-me.opti.webp'
+						src='/images/ss_napo_calling.jpg'
 						alt=''
 					/>
 					<div className='MainMenu__link-description'>
 						<span>{t('menu.contact.title')}</span>
 						<p>{t('menu.contact.description')}</p>
+					</div>
+				</Link>
+				<Link
+					className='MainMenu__link'
+					role='menuitem'
+					to='/wallpaper-editor'
+					onClick={onClose}
+				>
+					<img
+						className='MainMenu__link-icon'
+						src='/images/ss_wallpaper.jpg'
+						alt=''
+					/>
+					<div className='MainMenu__link-description'>
+						<span>{t('menu.editor.title')}</span>
+						<p>{t('menu.editor.description')}</p>
 					</div>
 				</Link>
 			</nav>

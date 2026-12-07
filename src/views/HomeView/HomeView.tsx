@@ -135,7 +135,7 @@ export default function HomeView() {
 						<h1>{t('home.sales.title')}</h1>
 						<p>
 							<img
-								src='/images/me_selling_stuff.jpg'
+								src='/images/ss_goals.jpg'
 								alt={t('home.sales.imageAlt')}
 							/>
 							{t('home.sales.body')}
