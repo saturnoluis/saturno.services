@@ -33,7 +33,7 @@ export default function Taskbar({ menuOpen, onMenuClick }: TaskbarProps) {
 			>
 				{t('taskbar.menu')}
 			</Button>
-			
+
 			<Button
 				className='Taskbar__theme-button'
 				height='90%'
