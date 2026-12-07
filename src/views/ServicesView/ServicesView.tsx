@@ -1,5 +1,5 @@
 import { useLayoutEffect, useEffect, useRef } from 'react';
-import { useLocation } from 'react-router';
+import { Link, useLocation } from 'react-router';
 import Button from '@/components/Button';
 import Content from '@/components/Content';
 import Fieldset from '@/components/Fieldset';
@@ -33,6 +33,8 @@ interface Panel {
 	itemKeys: string[];
 	fieldsetLabelKey: string;
 	fieldsetBodyKey: string;
+	portfolioLinkKey?: string;
+	portfolioHref?: string;
 }
 
 const PANELS: Panel[] = [
@@ -50,6 +52,8 @@ const PANELS: Panel[] = [
 		],
 		fieldsetLabelKey: 'services.panel1.fieldsetLabel',
 		fieldsetBodyKey: 'services.panel1.fieldsetBody',
+		portfolioLinkKey: 'services.panel1.portfolioLink',
+		portfolioHref: '/portfolio#staff-augmentation',
 	},
 	{
 		id: 'desarrollo-web',
@@ -65,6 +69,8 @@ const PANELS: Panel[] = [
 		],
 		fieldsetLabelKey: 'services.panel2.fieldsetLabel',
 		fieldsetBodyKey: 'services.panel2.fieldsetBody',
+		portfolioLinkKey: 'services.panel2.portfolioLink',
+		portfolioHref: '/portfolio#desarrollo-web',
 	},
 	{
 		id: 'soluciones-digitales',
@@ -218,6 +224,17 @@ export default function ServicesView() {
 											>
 												<p>{t(panel.fieldsetBodyKey)}</p>
 											</Fieldset>
+											{panel.portfolioLinkKey &&
+												panel.portfolioHref && (
+													<Link
+														className='ServicesView__portfolio-link'
+														to={panel.portfolioHref}
+													>
+														{t(
+															panel.portfolioLinkKey,
+														)}
+													</Link>
+												)}
 										</div>
 									</article>
 								</Content>

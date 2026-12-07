@@ -147,6 +147,22 @@ export default function MainMenu({ open, onClose }: MainMenuProps) {
 				<Link
 					className='MainMenu__link'
 					role='menuitem'
+					to='/portfolio'
+					onClick={onClose}
+				>
+					<img
+						className='MainMenu__link-icon'
+						src='/images/ss_goals.jpg'
+						alt=''
+					/>
+					<div className='MainMenu__link-description'>
+						<span>{t('menu.portfolio.title')}</span>
+						<p>{t('menu.portfolio.description')}</p>
+					</div>
+				</Link>
+				<Link
+					className='MainMenu__link'
+					role='menuitem'
 					to='/contact'
 					onClick={onClose}
 				>

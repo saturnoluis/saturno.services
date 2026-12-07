@@ -222,6 +222,30 @@
 	margin: 0;
 }
 
+.ServicesView__portfolio-link {
+	align-self: flex-start;
+	padding: var(--size-2) var(--size-3);
+	border: var(--border-width) solid var(--color-border-dark);
+	border-radius: var(--radius-1);
+	box-shadow: var(--shadow-emboss);
+	background: var(--color-surface-secondary);
+	text-decoration: none;
+	color: var(--color-text);
+	font-family: var(--font-title);
+	font-size: var(--font-size-2);
+}
+
+.ServicesView__portfolio-link:hover {
+	background: var(--color-accent);
+	color: var(--color-text-inverted);
+	text-shadow: none;
+}
+
+.ServicesView__portfolio-link:focus-visible {
+	outline: var(--outline-focus);
+	outline-offset: var(--outline-focus-offset);
+}
+
 /* ---- Responsive --------------------------------------------------------------- */
 
 @media (max-width: 768px) {

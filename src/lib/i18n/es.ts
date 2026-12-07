@@ -19,6 +19,9 @@ export const es: MessageCatalog = {
 	'menu.contact.description': 'Hablemos de tu proyecto o de tu equipo',
 	'menu.services.title': 'Servicios',
 	'menu.services.description': 'Qué ofrezco y cómo puedo ayudarte',
+	'menu.portfolio.title': 'Portafolio',
+	'menu.portfolio.description':
+		'Proyectos reales y prueba de trabajo verificable',
 
 	'footer.copyright': '© 2026 Luis Saturno',
 
@@ -161,6 +164,7 @@ export const es: MessageCatalog = {
 	'services.panel1.fieldsetLabel': 'Modalidad',
 	'services.panel1.fieldsetBody':
 		'Colaboración remota por horas o dedicación mensual acordada, adaptándome a vuestras herramientas (Git, Jira, Notion, Slack) y dinámicas ágiles.',
+	'services.panel1.portfolioLink': 'Ver experiencia con equipos →',
 
 	'services.panel2.title': 'Diseño, Desarrollo y Despliegue Web',
 	'services.panel2.intro':
@@ -178,6 +182,7 @@ export const es: MessageCatalog = {
 	'services.panel2.fieldsetLabel': 'Ideal para',
 	'services.panel2.fieldsetBody':
 		'Autónomos, estudios creativos y pequeños negocios que quieren lanzar o renovar su web profesional de principio a fin.',
+	'services.panel2.portfolioLink': 'Ver webs desarrolladas →',
 
 	'services.panel3.title': 'Soluciones Digitales y Automatización',
 	'services.panel3.intro':
@@ -198,6 +203,92 @@ export const es: MessageCatalog = {
 	'services.panel3.fieldsetLabel': 'Ideal para',
 	'services.panel3.fieldsetBody':
 		'Pequeños comercios, profesionales independientes y equipos operativos que necesitan resolver un cuello de botella puntual.',
+
+	'portfolio.title': 'Portafolio',
+	'portfolio.subtitle':
+		'Proyectos reales, código en producción y prueba de trabajo verificable.',
+	'portfolio.index.title': 'Índice de proyectos',
+	'portfolio.index.1': '01. Staff Augmentation',
+	'portfolio.index.2': '02. Desarrollo Web',
+	'portfolio.tab.1': 'Equipos',
+	'portfolio.tab.2': 'Web',
+	'portfolio.cta.windowTitle': '¿Hablamos?',
+	'portfolio.cta.title': '¿Buscas algo similar para tu proyecto o equipo?',
+	'portfolio.cta.body':
+		'Cuéntame qué necesitas construir o resolver y vemos cómo enfocarlo.',
+	'portfolio.cta.button': 'Ir a contacto',
+	'portfolio.details.open': '+ Detalles técnicos',
+	'portfolio.details.close': '− Ocultar detalles técnicos',
+
+	'portfolio.section1.title': '01. Staff Augmentation',
+	'portfolio.section2.title': '02. Desarrollo Web',
+
+	'portfolio.p1.name': 'reverse.fashion',
+	'portfolio.p1.meta':
+		'Berlín, Alemania · Remoto · Cliente actual (desde jun. 2025)',
+	'portfolio.p1.summary':
+		'Desarrollo frontend senior para una plataforma de economía circular que integra visión artificial para automatizar la clasificación y el reciclaje textil.',
+	'portfolio.p1.item1.title': 'Interfaces operativas de alta precisión',
+	'portfolio.p1.item1.body':
+		'Construcción de vistas reactivas en Vue.js y TypeScript conectadas a flujos de clasificación automatizada por computer vision.',
+	'portfolio.p1.item2.title': 'Arquitectura escalable y mantenible',
+	'portfolio.p1.item2.body':
+		'Estandarización de componentes UI y estilos con Tailwind CSS para acelerar nuevas funcionalidades sin deuda técnica.',
+	'portfolio.p1.item3.title': 'Colaboración remota integrada',
+	'portfolio.p1.item3.body':
+		'Trabajo directo con el equipo de ingeniería y producto en Berlín bajo dinámicas ágiles y entregas continuas.',
+	'portfolio.p1.fieldsetLabel': 'Testimonio',
+	'portfolio.p1.quote':
+		'"Espacio reservado para testimonio de reverse.fashion"',
+	'portfolio.p1.author': '— Equipo de Ingeniería / Producto, reverse.fashion',
+
+	'portfolio.p2.name': 'The Latin Bros',
+	'portfolio.p2.meta': 'Londres, Reino Unido · Web comercial a medida',
+	'portfolio.p2.summary':
+		'Escaparate digital de carga instantánea para puestos de comida callejera latina en dos mercados de Londres (Maltby Street y Greenwich Market), diseñado para convertir visitas móviles en segundos.',
+	'portfolio.p2.item1.title': 'Velocidad máxima sin JavaScript',
+	'portfolio.p2.item1.body':
+		'Sitio estático ultra-ligero con animaciones 100% en CSS (@keyframes) para cargar al instante incluso con mala cobertura en mercados callejeros.',
+	'portfolio.p2.item2.title': 'Información accionable al momento',
+	'portfolio.p2.item2.body':
+		'Fichas claras para sus dos ubicaciones con horarios, mapas, cartas y enlaces directos a Instagram, TikTok y Too Good To Go.',
+	'portfolio.p2.item3.title': 'Entrega llave en mano',
+	'portfolio.p2.item3.body':
+		'Diseño alineado con su identidad visual, optimización de imágenes a WebP, configuración de dominio/DNS y despliegue estático.',
+	'portfolio.p2.detail1':
+		'Sistema completo de design tokens mediante CSS Custom Properties con escalado fluido (dvw).',
+	'portfolio.p2.detail2':
+		'Animaciones 3D (perspective + rotateY) en botones de menú y efectos visuales sin dependencias ni runtime JS.',
+	'portfolio.p2.detail3':
+		'Pipeline de automatización de build con minificación CSS (cssnano) y SEO/Open Graph completo.',
+	'portfolio.p2.visit': '↗ Visitar thelatinbros.com',
+	'portfolio.p2.fieldsetLabel': 'Testimonio',
+	'portfolio.p2.quote': '"Espacio reservado para testimonio de The Latin Bros"',
+	'portfolio.p2.author': '— Fundadores, The Latin Bros',
+
+	'portfolio.p3.name': 'Dulce Ilustra',
+	'portfolio.p3.meta': 'Barcelona, España · Portafolio galería bilingüe',
+	'portfolio.p3.summary':
+		'Portafolio tipo galería editorial y bilingüe (español/inglés) para exhibir 48 obras de ilustración, pintura al óleo y cómic, orientado a encargos y colaboraciones.',
+	'portfolio.p3.item1.title': 'Galería de 48 obras con navegación fluida',
+	'portfolio.p3.item1.body':
+		'Organización por categorías con visor modal nativo (<dialog>), navegación anterior/siguiente y URLs compartibles por obra.',
+	'portfolio.p3.item2.title': 'Sistema bilingüe limpio y legible',
+	'portfolio.p3.item2.body':
+		'Arquitectura dual español/inglés con jerarquía tipográfica y codificación visual por idioma sin sobrecargar la interfaz.',
+	'portfolio.p3.item3.title': 'Nota sobre el arte de esta web',
+	'portfolio.p3.item3.body':
+		'Dulce (@dulceilustra) es también la ilustradora detrás de todo el pixel art original que ves en este sitio.',
+	'portfolio.p3.detail1':
+		'Capa de link-prefetching en Vanilla JS que precarga la galería al iniciar y cada obra al pasar el cursor, enfocar o tocar.',
+	'portfolio.p3.detail2':
+		'Carrusel táctil y de arrastre para cómics + reproductor de vídeo con controles personalizados sin librerías externas.',
+	'portfolio.p3.detail3':
+		'Marcado semántico accesible (lang, sr-only, navegación por teclado) y pipeline estático optimizado.',
+	'portfolio.p3.visit': '↗ Visitar dulceilustra.com',
+	'portfolio.p3.fieldsetLabel': 'Testimonio',
+	'portfolio.p3.quote': '"Espacio reservado para testimonio de Dulce Ilustra"',
+	'portfolio.p3.author': '— Dulce Ilustra',
 
 	'editor.properties': 'Propiedades',
 	'editor.effects': 'Efectos',
