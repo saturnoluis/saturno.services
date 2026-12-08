@@ -9,6 +9,7 @@ import { useDesktopMode } from '@/state/DesktopMode';
 import { useI18n } from '@/state/I18n';
 import { usePageTitle } from '@/state/usePageTitle';
 import { useScrollToTop } from '@/state/useScrollToTop';
+import { useWallpaperHeadingColor } from '@/state/useWallpaperHeadingColor';
 import './ServicesView.css';
 
 const INDEX_ITEMS = [
@@ -95,6 +96,7 @@ export default function ServicesView() {
 	const { t } = useI18n();
 	const { hash } = useLocation();
 	const rootRef = useRef<HTMLDivElement>(null);
+	const ink = useWallpaperHeadingColor();
 
 	usePageTitle(t('services.title'));
 	useScrollToTop(rootRef);
@@ -114,14 +116,12 @@ export default function ServicesView() {
 
 	return (
 		<div ref={rootRef} className='ServicesView'>
-			<Window static>
-				<header className='ServicesView__header'>
-					<h1>{t('services.title')}</h1>
-					<p className='ServicesView__subtitle'>
-						{t('services.subtitle')}
-					</p>
-				</header>
-			</Window>
+			<header className='ServicesView__header'>
+				<h1 style={{ color: ink }}>{t('services.title')}</h1>
+				<p style={{ color: ink }} className='ServicesView__subtitle'>
+					{t('services.subtitle')}
+				</p>
+			</header>
 			<nav
 				className='ServicesView__tabs'
 				aria-label={t('services.index.title')}

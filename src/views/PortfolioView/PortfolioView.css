@@ -1,11 +1,12 @@
 .PortfolioView {
+	position: relative;
 	display: flex;
 	flex-direction: column;
 	gap: var(--size-4);
 	width: 100%;
 	max-width: var(--size-page-max);
 	margin: 0 auto;
-	padding: var(--size-5) var(--size-4) var(--size-7);
+	padding: var(--size-3) var(--size-4) var(--size-7);
 
 	--portfolio-sidebar-width: clamp(16rem, 26%, 22rem);
 	--portfolio-media-size: 250px;
@@ -20,12 +21,12 @@
 	display: flex;
 	flex-direction: column;
 	gap: var(--size-3);
-	padding: var(--size-2) var(--size-4);
+	padding: var(--size-6) var(--size-4);
 }
 
 .PortfolioView__header h1 {
 	font-family: var(--font-title);
-	font-size: var(--font-size-extra);
+	font-size: calc(var(--font-size-extra) * 2);
 	font-weight: normal;
 	line-height: 1;
 	text-shadow: var(--size-1) var(--size-1) var(--color-text-emboss);
@@ -33,8 +34,9 @@
 
 .PortfolioView__subtitle {
 	font-family: var(--font-body);
-	font-size: var(--font-size-3);
+	font-size: calc(var(--font-size-3) * 1.6);
 	line-height: 1.5;
+	max-width: 70%;
 }
 
 /* ---- Mobile tabs -------------------------------------------------------------- */
@@ -63,9 +65,11 @@
 /* ---- Index window ------------------------------------------------------------- */
 
 .PortfolioView__index {
+	position: relative;
 	display: flex;
 	flex-direction: column;
 	gap: var(--size-2);
+	z-index: 1;
 }
 
 .PortfolioView__index-link {
@@ -105,10 +109,12 @@
 /* ---- CTA window --------------------------------------------------------------- */
 
 .PortfolioView__cta {
+	position: relative;
 	display: flex;
 	flex-direction: column;
 	align-items: flex-start;
 	gap: var(--size-3);
+	z-index: 2;
 }
 
 .PortfolioView__cta h2 {

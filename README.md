@@ -8,7 +8,7 @@ The site is a desktop metaphor: a full-screen `Desktop` hosts a fixed `Taskbar`
 at the top, a wallpaper (a live WebGL2 shader) behind everything, and draggable,
 resizable `Window`s that wrap the routed pages.
 
-> **Last updated:** November 22, 2026 — keep this document updated on a regular
+> **Last updated:** December 8, 2026 — keep this document updated on a regular
 > basis as the project evolves.
 
 > Working instructions for AI agents (workflow, conventions, commit rules) live
@@ -64,11 +64,13 @@ src/
 │   ├── DesktopMode/         # DesktopModeContext + useDesktopMode(), DesktopModeProvider
 │   ├── Wallpaper/           # WallpaperContext + useWallpaper(), WallpaperProvider, seedColors
 │   ├── usePageTitle.ts      # Sets the document title from the active locale
-│   └── useRandomWindowPosition.ts # Shared hook for window positioning
+│   ├── useRandomWindowPosition.ts # Shared hook for window positioning
+│   └── useWallpaperHeadingColor.ts # Picks a legible heading ink token from the wallpaper
 ├── lib/                     # Pure utilities (no React)
 │   ├── color.ts             # oklch ↔ sRGB conversions, contrast helpers
 │   ├── resolution.ts        # Resolution profiles + auto-detection
 │   ├── downloadWallpaper.ts # Renders wallpaper to a canvas (WebGL2)
+│   ├── sampleWallpaper.ts   # Samples wallpaper luminance from a rendered region
 │   ├── taskbar.ts           # readTaskbarHeight() (reads --size-taskbar)
 │   ├── footer.ts            # readFooterHeight() (reads --size-footer)
 │   ├── length.ts            # Small length helpers
@@ -151,6 +153,24 @@ dimensions. It keeps windows clear of the taskbar and inside the viewport.
 - `ResolutionProfile`s (mobile / tablet / laptop) live in `src/lib/resolution.ts`
   with aspect-ratio auto-detection; `downloadWallpaper.ts` renders the wallpaper
   at a target resolution and downloads it.
+
+### Heading ink over the wallpaper
+
+Hero text drawn directly over the wallpaper can't use a fixed color, since the
+wallpaper's top-center brightness depends on the active preset and uniforms.
+`useWallpaperHeadingColor()` (in `src/state/`) samples that region — it renders
+one static frame via `sampleWallpaper.ts`, reads back the top-center pixels, and
+averages their WCAG relative luminance — then returns the safe token:
+
+```tsx
+const ink = useWallpaperHeadingColor(); // var(--color-heading-ink-light) | var(--color-heading-ink-dark)
+<h1 style={{ color: ink }}>…</h1>;
+```
+
+The two ink tokens (`--color-heading-ink-light` / `--color-heading-ink-dark`)
+are defined in `tokens.css` and derive their hue from `--color-seed-1`, so they
+stay on-palette. They are theme-independent because the wallpaper is identical
+in both themes.
 
 ## Design tokens & theming
 

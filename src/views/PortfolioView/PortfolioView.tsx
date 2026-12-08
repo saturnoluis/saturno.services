@@ -10,6 +10,7 @@ import { useDesktopMode } from '@/state/DesktopMode';
 import { useI18n } from '@/state/I18n';
 import { usePageTitle } from '@/state/usePageTitle';
 import { useScrollToTop } from '@/state/useScrollToTop';
+import { useWallpaperHeadingColor } from '@/state/useWallpaperHeadingColor';
 import './PortfolioView.css';
 
 const INDEX_ITEMS = [
@@ -133,6 +134,7 @@ export default function PortfolioView() {
 	const { t } = useI18n();
 	const { hash } = useLocation();
 	const rootRef = useRef<HTMLDivElement>(null);
+	const ink = useWallpaperHeadingColor();
 
 	usePageTitle(t('portfolio.title'));
 	useScrollToTop(rootRef);
@@ -152,14 +154,12 @@ export default function PortfolioView() {
 
 	return (
 		<div ref={rootRef} className='PortfolioView'>
-			<Window static>
-				<header className='PortfolioView__header'>
-					<h1>{t('portfolio.title')}</h1>
-					<p className='PortfolioView__subtitle'>
-						{t('portfolio.subtitle')}
-					</p>
-				</header>
-			</Window>
+			<header className='PortfolioView__header'>
+				<h1 style={{ color: ink }}>{t('portfolio.title')}</h1>
+				<p style={{ color: ink }} className='PortfolioView__subtitle'>
+					{t('portfolio.subtitle')}
+				</p>
+			</header>
 			<nav
 				className='PortfolioView__tabs'
 				aria-label={t('portfolio.index.title')}

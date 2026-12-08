@@ -155,6 +155,15 @@ export function contrastShadowFor(rgb: Srgb): Srgb {
 	);
 }
 
+/** WCAG relative luminance of an sRGB color in [0,1]. */
+export function relativeLuminance([r, g, b]: Srgb): number {
+	return (
+		0.2126 * srgbToLinear(r) +
+		0.7152 * srgbToLinear(g) +
+		0.0722 * srgbToLinear(b)
+	);
+}
+
 export function srgbToHex([r, g, b]: Srgb): string {
 	const to = (v: number) =>
 		Math.round(clampChannel(v) * 255)

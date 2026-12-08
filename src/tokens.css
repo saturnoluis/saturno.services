@@ -58,6 +58,12 @@
 	--color-text-inverted: oklch(from var(--color-seed-1) 0.95 0.03 h);
 	--color-text-emboss: oklch(from var(--color-seed-1) 0.15 0.03 h / 0.5);
 
+	/* Heading ink — text drawn directly over the wallpaper. JS samples the
+	   wallpaper's top-center luminance and picks the legible variant. These are
+	   theme-independent because the wallpaper is identical in both themes. */
+	--color-heading-ink-light: oklch(from var(--color-seed-1) 0.95 0.02 h);
+	--color-heading-ink-dark: oklch(from var(--color-seed-1) 0.15 0.03 h);
+
 	/* Borders */
 	--color-border-dark: oklch(from var(--color-seed-1) 0.08 0.02 h / 0.8);
 	--color-border-bright: oklch(from var(--color-seed-1) 0.6 0.02 h / 0.5);
