@@ -232,7 +232,7 @@
 
 .ServicesView__portfolio-link {
 	width: 100%;
-	padding: var(--size-2) var(--size-3);
+	padding: var(--size-3) var(--size-3);
 	border: var(--border-width) solid var(--color-border-dark);
 	border-radius: var(--radius-1);
 	box-shadow: var(--shadow-emboss);
@@ -245,7 +245,7 @@
 }
 
 .ServicesView__portfolio-link:hover {
-	background: var(--color-accent);
+	background: var(--color-accent-muted);
 	color: var(--color-text-inverted);
 	text-shadow: none;
 }
