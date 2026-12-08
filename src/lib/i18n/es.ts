@@ -208,8 +208,8 @@ export const es: MessageCatalog = {
 	'portfolio.subtitle':
 		'Proyectos reales, código en producción y prueba de trabajo verificable.',
 	'portfolio.index.title': 'Índice de proyectos',
-	'portfolio.index.1': '01. Staff Augmentation',
-	'portfolio.index.2': '02. Desarrollo Web',
+	'portfolio.index.1': 'Staff Augmentation',
+	'portfolio.index.2': 'Desarrollo Web',
 	'portfolio.tab.1': 'Equipos',
 	'portfolio.tab.2': 'Web',
 	'portfolio.cta.windowTitle': '¿Hablamos?',
@@ -220,8 +220,8 @@ export const es: MessageCatalog = {
 	'portfolio.details.open': '+ Detalles técnicos',
 	'portfolio.details.close': '− Ocultar detalles técnicos',
 
-	'portfolio.section1.title': '01. Staff Augmentation',
-	'portfolio.section2.title': '02. Desarrollo Web',
+	'portfolio.section1.title': 'Staff Augmentation',
+	'portfolio.section2.title': 'Desarrollo Web',
 
 	'portfolio.p1.name': 'reverse.fashion',
 	'portfolio.p1.meta':
