@@ -263,69 +263,6 @@
 	color: var(--color-text);
 }
 
-/* ---- Technical details accordion ---------------------------------------------- */
-
-.PortfolioView__details {
-	width: 100%;
-	border: var(--border-width) solid var(--color-border-dark);
-	border-radius: var(--radius-1);
-	box-shadow: var(--shadow-emboss);
-	background: var(--color-surface-secondary);
-}
-
-.PortfolioView__summary {
-	list-style: none;
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	padding: var(--size-2) var(--size-3);
-	cursor: pointer;
-	color: var(--color-text);
-	font-family: var(--font-title);
-	font-size: var(--font-size-2);
-	text-decoration: none;
-}
-
-.PortfolioView__summary::-webkit-details-marker {
-	display: none;
-}
-
-.PortfolioView__summary-open {
-	display: none;
-}
-
-.PortfolioView__details[open] .PortfolioView__summary-open {
-	display: inline;
-}
-
-.PortfolioView__details[open] .PortfolioView__summary-closed {
-	display: none;
-}
-
-.PortfolioView__details-list {
-	list-style: none;
-	display: flex;
-	flex-direction: column;
-	gap: var(--size-2);
-	padding: var(--size-3);
-	border-top: var(--border-width) solid var(--color-border-dark);
-}
-
-.PortfolioView__details-list li {
-	font-family: var(--font-body);
-	font-size: var(--font-size-2);
-	line-height: 1.5;
-	padding-left: var(--size-4);
-	position: relative;
-}
-
-.PortfolioView__details-list li::before {
-	content: '▪';
-	position: absolute;
-	left: 0;
-	color: var(--color-text);
-}
-
 /* ---- Visit button + testimonial ---------------------------------------------- */
 
 .PortfolioView__project-media .Button {

@@ -2,6 +2,7 @@ import { useLayoutEffect, useEffect, useRef } from 'react';
 import { useLocation } from 'react-router';
 import Button from '@/components/Button';
 import Content from '@/components/Content';
+import Details from '@/components/Details';
 import Fieldset from '@/components/Fieldset';
 import Icon from '@/components/Icon';
 import Window from '@/components/Window';
@@ -309,35 +310,18 @@ export default function PortfolioView() {
 															)}
 														</ul>
 														{project.detailsKeys && (
-															<details className='PortfolioView__details'>
-																<summary className='PortfolioView__summary'>
-																	<span className='PortfolioView__summary-open'>
-																		{t(
-																			'portfolio.details.close',
-																		)}
-																	</span>
-																	<span className='PortfolioView__summary-closed'>
-																		{t(
-																			'portfolio.details.open',
-																		)}
-																	</span>
-																</summary>
-																<ul className='PortfolioView__details-list'>
-																	{project.detailsKeys.map(
-																		(key) => (
-																			<li
-																				key={
-																					key
-																				}
-																			>
-																				{t(
-																					key,
-																				)}
-																			</li>
-																		),
-																	)}
-																</ul>
-															</details>
+															<Details
+																expandedLabel={t(
+																	'portfolio.details.close',
+																)}
+																collapsedLabel={t(
+																	'portfolio.details.open',
+																)}
+																items={project.detailsKeys.map(
+																	(key) =>
+																		t(key),
+																)}
+															/>
 														)}
 														<Fieldset
 															title={t(
