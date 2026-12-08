@@ -196,11 +196,24 @@ export default function ServicesView() {
 									<article
 										className={`ServicesView__panel-card ServicesView__panel-card--image-${panel.imageSide}`}
 									>
-										<img
-											className='ServicesView__panel-image'
-											src={panel.image}
-											alt={t('services.imageAlt')}
-										/>
+										<div className='ServicesView__panel-media'>
+											<img
+												className='ServicesView__panel-image'
+												src={panel.image}
+												alt={t('services.imageAlt')}
+											/>
+											{panel.portfolioLinkKey &&
+												panel.portfolioHref && (
+													<Link
+														className='ServicesView__portfolio-link'
+														to={panel.portfolioHref}
+													>
+														{t(
+															panel.portfolioLinkKey,
+														)}
+													</Link>
+												)}
+										</div>
 										<div className='ServicesView__panel-content'>
 											<h2>{t(panel.titleKey)}</h2>
 											<p className='ServicesView__panel-intro'>
@@ -224,17 +237,6 @@ export default function ServicesView() {
 											>
 												<p>{t(panel.fieldsetBodyKey)}</p>
 											</Fieldset>
-											{panel.portfolioLinkKey &&
-												panel.portfolioHref && (
-													<Link
-														className='ServicesView__portfolio-link'
-														to={panel.portfolioHref}
-													>
-														{t(
-															panel.portfolioLinkKey,
-														)}
-													</Link>
-												)}
 										</div>
 									</article>
 								</Content>

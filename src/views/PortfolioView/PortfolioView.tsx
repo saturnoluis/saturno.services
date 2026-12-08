@@ -251,16 +251,34 @@ export default function PortfolioView() {
 											<article
 												className={`PortfolioView__project PortfolioView__project--media-${section.mediaSide}`}
 											>
-												<div
-													className={`PortfolioView__media${project.mediaWide ? ' PortfolioView__media--wide' : ''}`}
-												>
-													<Icon
-														name={project.mediaIcon}
-														className='PortfolioView__media-icon'
-													/>
-													<span className='PortfolioView__media-label'>
-														{project.mediaLabel}
-													</span>
+												<div className='PortfolioView__project-media'>
+													<div
+														className={`PortfolioView__media${project.mediaWide ? ' PortfolioView__media--wide' : ''}`}
+													>
+														<Icon
+															name={
+																project.mediaIcon
+															}
+															className='PortfolioView__media-icon'
+														/>
+														<span className='PortfolioView__media-label'>
+															{project.mediaLabel}
+														</span>
+													</div>
+													{project.visitKey &&
+														project.visitHref && (
+															<Button
+																to={
+																	project.visitHref
+																}
+																target='_blank'
+																rel='noopener noreferrer'
+															>
+																{t(
+																	project.visitKey,
+																)}
+															</Button>
+														)}
 												</div>
 												<div className='PortfolioView__project-content'>
 													<h3>{t(project.nameKey)}</h3>
@@ -330,20 +348,6 @@ export default function PortfolioView() {
 															</ul>
 														</details>
 													)}
-													{project.visitKey &&
-														project.visitHref && (
-															<Button
-																to={
-																	project.visitHref
-																}
-																target='_blank'
-																rel='noopener noreferrer'
-															>
-																{t(
-																	project.visitKey,
-																)}
-															</Button>
-														)}
 													<Fieldset
 														title={t(
 															project.fieldsetLabelKey,
