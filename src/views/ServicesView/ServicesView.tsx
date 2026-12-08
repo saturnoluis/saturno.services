@@ -185,64 +185,77 @@ export default function ServicesView() {
 				</aside>
 
 				<main className='ServicesView__feed'>
-					{PANELS.map((panel) => (
-						<section
-							key={panel.id}
-							id={panel.id}
-							className='ServicesView__panel'
-						>
-							<Window static className='ServicesView__panel-window'>
-								<Content variant='sunken' overflowY='auto'>
-									<article
-										className={`ServicesView__panel-card ServicesView__panel-card--image-${panel.imageSide}`}
-									>
-										<div className='ServicesView__panel-media'>
-											<img
-												className='ServicesView__panel-image'
-												src={panel.image}
-												alt={t('services.imageAlt')}
-											/>
-											{panel.portfolioLinkKey &&
-												panel.portfolioHref && (
-													<Link
-														className='ServicesView__portfolio-link'
-														to={panel.portfolioHref}
-													>
-														{t(
-															panel.portfolioLinkKey,
-														)}
-													</Link>
-												)}
-										</div>
-										<div className='ServicesView__panel-content'>
-											<h2>{t(panel.titleKey)}</h2>
-											<p className='ServicesView__panel-intro'>
-												{t(panel.introKey)}
-											</p>
-											<h3 className='ServicesView__panel-list-title'>
-												{t(panel.listTitleKey)}
-											</h3>
-											<ul className='ServicesView__panel-list'>
-												{panel.itemKeys.map((key) => (
-													<li key={key}>
-														<strong>
-															{t(`${key}.title`)}:
-														</strong>{' '}
-														{t(`${key}.body`)}
-													</li>
-												))}
-											</ul>
-											<Fieldset
-												title={t(panel.fieldsetLabelKey)}
-											>
-												<p>{t(panel.fieldsetBodyKey)}</p>
-											</Fieldset>
-										</div>
-									</article>
-								</Content>
-							</Window>
-						</section>
-					))}
+					{PANELS.map((panel) => {
+						const portfolioLink =
+							panel.portfolioLinkKey && panel.portfolioHref ? (
+								<Link
+									className='ServicesView__portfolio-link'
+									to={panel.portfolioHref}
+								>
+									{t(panel.portfolioLinkKey)}
+								</Link>
+							) : null;
+
+						return (
+							<section
+								key={panel.id}
+								id={panel.id}
+								className='ServicesView__panel'
+							>
+								<Window
+									static
+									className='ServicesView__panel-window'
+								>
+									<Content variant='sunken' overflowY='auto'>
+										<article
+											className={`ServicesView__panel-card ServicesView__panel-card--image-${panel.imageSide}`}
+										>
+											<div className='ServicesView__panel-media'>
+												<img
+													className='ServicesView__panel-image'
+													src={panel.image}
+													alt={t('services.imageAlt')}
+												/>
+												{portfolioLink}
+											</div>
+											<div className='ServicesView__panel-content'>
+												<h2>{t(panel.titleKey)}</h2>
+												<p className='ServicesView__panel-intro'>
+													{t(panel.introKey)}
+												</p>
+												<h3 className='ServicesView__panel-list-title'>
+													{t(panel.listTitleKey)}
+												</h3>
+												<ul className='ServicesView__panel-list'>
+													{panel.itemKeys.map((key) => (
+														<li key={key}>
+															<strong>
+																{t(
+																	`${key}.title`,
+																)}
+																:
+															</strong>{' '}
+															{t(`${key}.body`)}
+														</li>
+													))}
+												</ul>
+												<Fieldset
+													title={t(
+														panel.fieldsetLabelKey,
+													)}
+												>
+													<p>
+														{t(panel.fieldsetBodyKey)}
+													</p>
+												</Fieldset>
+												{portfolioLink}
+											</div>
+										</article>
+									</Content>
+								</Window>
+							</section>
+						);
+					})}
 				</main>
 			</div>
 		</div>

@@ -348,15 +348,13 @@
 
 /* ---- Visit button + testimonial ---------------------------------------------- */
 
-.PortfolioView__project-content .Button {
-	width: auto;
+.PortfolioView__project-media .Button {
 	padding: var(--size-2) var(--size-3);
 	font-size: var(--font-size-2);
 }
 
-.PortfolioView__project-media .Button {
-	padding: var(--size-2) var(--size-3);
-	font-size: var(--font-size-2);
+.PortfolioView__project-content .Button {
+	display: none;
 }
 
 .PortfolioView__project-content .Fieldset {
@@ -456,5 +454,14 @@
 		width: 100%;
 		max-width: var(--portfolio-media-size);
 		align-self: center;
+	}
+
+	.PortfolioView__project-media .Button {
+		display: none;
+	}
+
+	.PortfolioView__project-content .Button {
+		display: flex;
+		padding: var(--size-2) var(--size-3);
 	}
 }

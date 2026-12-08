@@ -238,133 +238,144 @@ export default function PortfolioView() {
 								{t(section.titleKey)}
 							</h2>
 							<div className='PortfolioView__projects'>
-								{section.projects.map((project) => (
-									<Window
-										key={project.id}
-										static
-										className='PortfolioView__project-window'
-									>
-										<Content
-											variant='sunken'
-											overflowY='auto'
-										>
-											<article
-												className={`PortfolioView__project PortfolioView__project--media-${section.mediaSide}`}
+								{section.projects.map((project) => {
+									const visit =
+										project.visitKey && project.visitHref ? (
+											<Button
+												to={project.visitHref}
+												target='_blank'
+												rel='noopener noreferrer'
 											>
-												<div className='PortfolioView__project-media'>
-													<div
-														className={`PortfolioView__media${project.mediaWide ? ' PortfolioView__media--wide' : ''}`}
-													>
-														<Icon
-															name={
-																project.mediaIcon
-															}
-															className='PortfolioView__media-icon'
-														/>
-														<span className='PortfolioView__media-label'>
-															{project.mediaLabel}
-														</span>
-													</div>
-													{project.visitKey &&
-														project.visitHref && (
-															<Button
-																to={
-																	project.visitHref
+												{t(project.visitKey)}
+											</Button>
+										) : null;
+
+									return (
+										<Window
+											key={project.id}
+											static
+											className='PortfolioView__project-window'
+										>
+											<Content
+												variant='sunken'
+												overflowY='auto'
+											>
+												<article
+													className={`PortfolioView__project PortfolioView__project--media-${section.mediaSide}`}
+												>
+													<div className='PortfolioView__project-media'>
+														<div
+															className={`PortfolioView__media${project.mediaWide ? ' PortfolioView__media--wide' : ''}`}
+														>
+															<Icon
+																name={
+																	project.mediaIcon
 																}
-																target='_blank'
-																rel='noopener noreferrer'
-															>
-																{t(
-																	project.visitKey,
-																)}
-															</Button>
-														)}
-												</div>
-												<div className='PortfolioView__project-content'>
-													<h3>{t(project.nameKey)}</h3>
-													<p className='PortfolioView__project-meta'>
-														{t(project.metaKey)}
-													</p>
-													<ul className='PortfolioView__tags'>
-														{project.stack.map(
-															(tag) => (
-																<li
-																	key={tag}
-																	className='PortfolioView__tag'
-																>
-																	{tag}
-																</li>
-															),
-														)}
-													</ul>
-													<p className='PortfolioView__project-summary'>
-														{t(project.summaryKey)}
-													</p>
-													<ul className='PortfolioView__project-list'>
-														{project.itemKeys.map(
-															(key) => (
-																<li key={key}>
-																	<strong>
-																		{t(
-																			`${key}.title`,
-																		)}
-																		:
-																	</strong>{' '}
-																	{t(
-																		`${key}.body`,
-																	)}
-																</li>
-															),
-														)}
-													</ul>
-													{project.detailsKeys && (
-														<details className='PortfolioView__details'>
-															<summary className='PortfolioView__summary'>
-																<span className='PortfolioView__summary-open'>
-																	{t(
-																		'portfolio.details.close',
-																	)}
-																</span>
-																<span className='PortfolioView__summary-closed'>
-																	{t(
-																		'portfolio.details.open',
-																	)}
-																</span>
-															</summary>
-															<ul className='PortfolioView__details-list'>
-																{project.detailsKeys.map(
-																	(key) => (
-																		<li
-																			key={
-																				key
-																			}
-																		>
+																className='PortfolioView__media-icon'
+															/>
+															<span className='PortfolioView__media-label'>
+																{
+																	project.mediaLabel
+																}
+															</span>
+														</div>
+														{visit}
+													</div>
+													<div className='PortfolioView__project-content'>
+														<h3>
+															{t(project.nameKey)}
+														</h3>
+														<p className='PortfolioView__project-meta'>
+															{t(project.metaKey)}
+														</p>
+														<ul className='PortfolioView__tags'>
+															{project.stack.map(
+																(tag) => (
+																	<li
+																		key={tag}
+																		className='PortfolioView__tag'
+																	>
+																		{tag}
+																	</li>
+																),
+															)}
+														</ul>
+														<p className='PortfolioView__project-summary'>
+															{t(
+																project.summaryKey,
+															)}
+														</p>
+														<ul className='PortfolioView__project-list'>
+															{project.itemKeys.map(
+																(key) => (
+																	<li key={key}>
+																		<strong>
 																			{t(
-																				key,
+																				`${key}.title`,
 																			)}
-																		</li>
-																	),
-																)}
-															</ul>
-														</details>
-													)}
-													<Fieldset
-														title={t(
-															project.fieldsetLabelKey,
+																			:
+																		</strong>{' '}
+																		{t(
+																			`${key}.body`,
+																		)}
+																	</li>
+																),
+															)}
+														</ul>
+														{project.detailsKeys && (
+															<details className='PortfolioView__details'>
+																<summary className='PortfolioView__summary'>
+																	<span className='PortfolioView__summary-open'>
+																		{t(
+																			'portfolio.details.close',
+																		)}
+																	</span>
+																	<span className='PortfolioView__summary-closed'>
+																		{t(
+																			'portfolio.details.open',
+																		)}
+																	</span>
+																</summary>
+																<ul className='PortfolioView__details-list'>
+																	{project.detailsKeys.map(
+																		(key) => (
+																			<li
+																				key={
+																					key
+																				}
+																			>
+																				{t(
+																					key,
+																				)}
+																			</li>
+																		),
+																	)}
+																</ul>
+															</details>
 														)}
-													>
-														<p className='PortfolioView__project-quote'>
-															{t(project.quoteKey)}
-														</p>
-														<p className='PortfolioView__project-author'>
-															{t(project.authorKey)}
-														</p>
-													</Fieldset>
-												</div>
-											</article>
-										</Content>
-									</Window>
-								))}
+														<Fieldset
+															title={t(
+																project.fieldsetLabelKey,
+															)}
+														>
+															<p className='PortfolioView__project-quote'>
+																{t(
+																	project.quoteKey,
+																)}
+															</p>
+															<p className='PortfolioView__project-author'>
+																{t(
+																	project.authorKey,
+																)}
+															</p>
+														</Fieldset>
+														{visit}
+													</div>
+												</article>
+											</Content>
+										</Window>
+									);
+								})}
 							</div>
 						</section>
 					))}

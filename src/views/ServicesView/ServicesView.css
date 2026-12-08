@@ -255,6 +255,10 @@
 	outline-offset: var(--outline-focus-offset);
 }
 
+.ServicesView__panel-content .ServicesView__portfolio-link {
+	display: none;
+}
+
 /* ---- Responsive --------------------------------------------------------------- */
 
 @media (max-width: 768px) {
@@ -341,5 +345,13 @@
 		width: 100%;
 		max-width: var(--services-image-size);
 		align-self: center;
+	}
+
+	.ServicesView__panel-media .ServicesView__portfolio-link {
+		display: none;
+	}
+
+	.ServicesView__panel-content .ServicesView__portfolio-link {
+		display: block;
 	}
 }
