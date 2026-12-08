@@ -219,8 +219,7 @@
 .PortfolioView__project-content {
 	display: flex;
 	flex-direction: column;
-	align-items: flex-start;
-	gap: var(--size-3);
+	gap: var(--size-4);
 	flex: 1;
 	min-width: 0;
 }
