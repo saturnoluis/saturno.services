@@ -81,9 +81,10 @@
 		oklch(from var(--color-seed-3) 0.25 0.04 h / 0.3)
 	);
 	--gradient-surface-title: linear-gradient(
-		to left,
-		oklch(from var(--color-seed-1) 0.48 0.15 h / 0.4),
-		oklch(from var(--color-seed-4) 0.22 0.04 h / 0)
+		to right,
+		oklch(from var(--color-accent-muted) 0.45 0.15 h / 0.5),
+		oklch(from var(--color-seed-1) 0.15 0.1 h / 0.5),
+		oklch(from var(--color-seed-1) 0.25 0.04 h / 0)
 	);
 
 	/* Spacing scale */
@@ -179,7 +180,7 @@
 	/* Title gradients */
 	--gradient-menu-title: linear-gradient(
 		to top,
-		oklch(from var(--color-seed-1) 0.5 0.16 h / 0.9),
+		oklch(from var(--color-seed-1) 0.5 0.16 h / 0.8),
 		oklch(from var(--color-seed-3) 0.62 0.12 h / 0.7),
 		oklch(from var(--color-seed-3) 0.85 0.05 h / 0.3)
 	);

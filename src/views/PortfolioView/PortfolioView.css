@@ -145,16 +145,16 @@
 }
 
 .PortfolioView__section-header {
-	padding: var(--size-2) var(--size-4);
+	position: relative;
+	padding: var(--size-4) var(--size-4);
 	background: var(--gradient-surface-title);
-	border: var(--border-width) solid var(--color-border-dark);
 	border-radius: var(--radius-1);
-	box-shadow: var(--shadow-emboss);
 	color: var(--color-text);
 	font-family: var(--font-title);
-	font-size: var(--font-size-4);
+	font-size: var(--font-size-6);
 	font-weight: normal;
 	text-shadow: var(--size-1) var(--size-1) var(--color-text-emboss);
+	z-index: 2;
 }
 
 .PortfolioView__projects {
