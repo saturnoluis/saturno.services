@@ -3,7 +3,7 @@ import { useLocation } from 'react-router';
 import Button from '@/components/Button';
 import Content from '@/components/Content';
 import Fieldset from '@/components/Fieldset';
-import Icon, { type IconName } from '@/components/Icon';
+import Icon from '@/components/Icon';
 import Window from '@/components/Window';
 import { useDesktopMode } from '@/state/DesktopMode';
 import { useI18n } from '@/state/I18n';
@@ -27,9 +27,7 @@ const TAB_ITEMS = [
 
 interface Project {
 	id: string;
-	mediaIcon: IconName;
-	mediaLabel: string;
-	mediaWide?: boolean;
+	image: string;
 	nameKey: string;
 	metaKey: string;
 	stack: string[];
@@ -58,9 +56,7 @@ const SECTIONS: Section[] = [
 		projects: [
 			{
 				id: 'reverse-fashion',
-				mediaIcon: 'robot',
-				mediaLabel: '16:10 Preview',
-				mediaWide: true,
+				image: '/images/portfolio/reverse.fashion.jpg',
 				nameKey: 'portfolio.p1.name',
 				metaKey: 'portfolio.p1.meta',
 				stack: ['Vue.js', 'TypeScript', 'Tailwind CSS'],
@@ -83,8 +79,7 @@ const SECTIONS: Section[] = [
 		projects: [
 			{
 				id: 'the-latin-bros',
-				mediaIcon: 'code-block',
-				mediaLabel: 'Screenshot',
+				image: '/images/portfolio/thelatinbros.com.jpg',
 				nameKey: 'portfolio.p2.name',
 				metaKey: 'portfolio.p2.meta',
 				stack: ['Eleventy (11ty)', 'HTML/CSS', 'Zero-JS', 'WebP'],
@@ -107,8 +102,7 @@ const SECTIONS: Section[] = [
 			},
 			{
 				id: 'dulce-ilustra',
-				mediaIcon: 'sparkles',
-				mediaLabel: 'Screenshot',
+				image: '/images/portfolio/dulceilustra.com.jpg',
 				nameKey: 'portfolio.p3.name',
 				metaKey: 'portfolio.p3.meta',
 				stack: ['Eleventy (11ty)', 'Vanilla JS', 'CSS', 'Bilingüe ES/EN'],
@@ -264,21 +258,13 @@ export default function PortfolioView() {
 													className={`PortfolioView__project PortfolioView__project--media-${section.mediaSide}`}
 												>
 													<div className='PortfolioView__project-media'>
-														<div
-															className={`PortfolioView__media${project.mediaWide ? ' PortfolioView__media--wide' : ''}`}
-														>
-															<Icon
-																name={
-																	project.mediaIcon
-																}
-																className='PortfolioView__media-icon'
-															/>
-															<span className='PortfolioView__media-label'>
-																{
-																	project.mediaLabel
-																}
-															</span>
-														</div>
+														<img
+															className='PortfolioView__media'
+															src={project.image}
+															alt={t(
+																project.nameKey,
+															)}
+														/>
 														{visit}
 													</div>
 													<div className='PortfolioView__project-content'>

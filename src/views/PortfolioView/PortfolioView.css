@@ -8,7 +8,7 @@
 	padding: var(--size-5) var(--size-4) var(--size-7);
 
 	--portfolio-sidebar-width: clamp(16rem, 26%, 22rem);
-	--portfolio-media-size: 180px;
+	--portfolio-media-size: 250px;
 	--portfolio-tabs-height: calc(
 		var(--size-4) * 1.4 + var(--size-3) * 2 + var(--size-1) * 2
 	);
@@ -167,7 +167,7 @@
 
 .PortfolioView__project {
 	display: flex;
-	gap: var(--size-4);
+	gap: var(--size-5);
 	align-items: flex-start;
 }
 
@@ -190,30 +190,11 @@
 .PortfolioView__media {
 	width: 100%;
 	aspect-ratio: 4 / 3;
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	justify-content: center;
-	gap: var(--size-3);
-	border-radius: var(--radius-1);
+	object-fit: cover;
+	display: block;
+	padding: var(--size-1);
 	box-shadow: var(--shadow-deboss);
 	background: var(--color-reading-surface);
-	color: var(--color-text);
-}
-
-.PortfolioView__media--wide {
-	aspect-ratio: 16 / 10;
-}
-
-.PortfolioView__media-icon {
-	width: calc(var(--size-4) * 2);
-	height: calc(var(--size-4) * 2);
-	color: var(--color-accent-text);
-}
-
-.PortfolioView__media-label {
-	font-family: var(--font-title);
-	font-size: var(--font-size-2);
 }
 
 .PortfolioView__project-content {
