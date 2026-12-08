@@ -172,11 +172,6 @@
 		justify-self: center;
 	}
 
-	.ContactView__social-links ul {
-		display: grid;
-		grid-template-columns: 1fr 1fr;
-	}
-
 	.ContactView__social-link-label {
 		display: none;
 	}
@@ -196,11 +191,6 @@
 		width: 100%;
 		max-width: 240px;
 		justify-self: center;
-	}
-
-	.ContactView__social-links ul {
-		display: grid;
-		grid-template-columns: 1fr 1fr;
 	}
 
 	.ContactView__social-link-label {
