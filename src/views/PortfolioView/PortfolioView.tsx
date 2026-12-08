@@ -27,7 +27,6 @@ const TAB_ITEMS = [
 
 interface Project {
 	id: string;
-	mediaSide: 'left' | 'right';
 	mediaIcon: IconName;
 	mediaLabel: string;
 	mediaWide?: boolean;
@@ -47,6 +46,7 @@ interface Project {
 interface Section {
 	id: string;
 	titleKey: string;
+	mediaSide: 'left' | 'right';
 	projects: Project[];
 }
 
@@ -54,10 +54,10 @@ const SECTIONS: Section[] = [
 	{
 		id: 'staff-augmentation',
 		titleKey: 'portfolio.section1.title',
+		mediaSide: 'right',
 		projects: [
 			{
 				id: 'reverse-fashion',
-				mediaSide: 'left',
 				mediaIcon: 'robot',
 				mediaLabel: '16:10 Preview',
 				mediaWide: true,
@@ -79,10 +79,10 @@ const SECTIONS: Section[] = [
 	{
 		id: 'desarrollo-web',
 		titleKey: 'portfolio.section2.title',
+		mediaSide: 'left',
 		projects: [
 			{
 				id: 'the-latin-bros',
-				mediaSide: 'left',
 				mediaIcon: 'code-block',
 				mediaLabel: 'Screenshot',
 				nameKey: 'portfolio.p2.name',
@@ -107,7 +107,6 @@ const SECTIONS: Section[] = [
 			},
 			{
 				id: 'dulce-ilustra',
-				mediaSide: 'right',
 				mediaIcon: 'sparkles',
 				mediaLabel: 'Screenshot',
 				nameKey: 'portfolio.p3.name',
@@ -250,7 +249,7 @@ export default function PortfolioView() {
 											overflowY='auto'
 										>
 											<article
-												className={`PortfolioView__project PortfolioView__project--media-${project.mediaSide}`}
+												className={`PortfolioView__project PortfolioView__project--media-${section.mediaSide}`}
 											>
 												<div
 													className={`PortfolioView__media${project.mediaWide ? ' PortfolioView__media--wide' : ''}`}
