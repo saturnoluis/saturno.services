@@ -269,7 +269,7 @@
 	color: var(--color-text);
 }
 
-/* ---- Visit button + testimonial ---------------------------------------------- */
+/* ---- Visit button + notes ----------------------------------------------------- */
 
 .PortfolioView__project-media .Button {
 	padding: var(--size-2) var(--size-3);
@@ -293,6 +293,13 @@
 }
 
 .PortfolioView__project-author {
+	font-family: var(--font-body);
+	font-size: var(--font-size-2);
+	line-height: 1.5;
+	margin: 0;
+}
+
+.PortfolioView__project-credit {
 	font-family: var(--font-body);
 	font-size: var(--font-size-2);
 	line-height: 1.5;

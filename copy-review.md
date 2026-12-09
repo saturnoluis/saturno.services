@@ -790,14 +790,6 @@ ES: Diseño bilingüe lado a lado
 EN: Instead of hiding translations behind a language toggle, both languages stay visible simultaneously—keeping the site lightweight and faithful to a real exhibition catalog.
 ES: En lugar de esconder las traducciones tras un selector de idioma, ambos textos conviven a la vista, logrando una web ligera y fiel a un catálogo de exposición real.
 
-### portfolio.p3.item3.title
-EN: The artist behind this site
-ES: La artista detrás de esta web
-
-### portfolio.p3.item3.body
-EN: Dulce (@dulceilustra) is also the illustrator who created all the custom pixel art featured across this website.
-ES: Dulce (@dulceilustra) es también la ilustradora que creó todo el pixel art original que ves en este sitio.
-
 ### portfolio.p3.detail1
 EN: Smart link prefetching that preloads the gallery on startup and individual artworks on hover or touch for instant transitions.
 ES: Precarga inteligente de enlaces que anticipa la galería al abrir el sitio y cada obra al pasar el cursor o tocarla, logrando transiciones instantáneas.
@@ -814,17 +806,13 @@ ES: HTML semántico limpio con navegación completa por teclado, soporte para le
 EN: ↗ Visit dulceilustra.com
 ES: ↗ Visitar dulceilustra.com
 
-### portfolio.p3.fieldsetLabel
-EN: Testimonial
-ES: Testimonio
+### portfolio.p3.creditLabel
+EN: Illustrations
+ES: Ilustraciones
 
-### portfolio.p3.quote
-EN: "Space reserved for Dulce Ilustra testimonial"
-ES: "Espacio reservado para testimonio de Dulce Ilustra"
-
-### portfolio.p3.author
-EN: — Dulce Ilustra
-ES: — Dulce Ilustra
+### portfolio.p3.creditBody
+EN: Custom pixel art by Dulce Camacho (@dulceilustra · dulceilustra.com).
+ES: Pixel art original de Dulce Camacho (@dulceilustra · dulceilustra.com).
 
 ### editor.properties
 EN: Properties

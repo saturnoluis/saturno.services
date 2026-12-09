@@ -14,6 +14,21 @@ resizable `Window`s that wrap the routed pages.
 > Working instructions for AI agents (workflow, conventions, commit rules) live
 > in [`AGENTS.md`](AGENTS.md).
 
+## Project context
+
+A personal freelance consulting and engineering portfolio for Luis Saturno,
+based in Barcelona and launching ahead of January 2027. The site presents three
+service areas—staff augmentation, custom web development, and digital
+solutions/automation—and funnels visitors toward the portfolio and contact
+pages.
+
+The business follows an open-book model: clients work directly with the person
+writing the code, and domains, servers, and third-party tools are registered in
+their name at cost, without markups.
+
+Custom pixel-art illustrations are by Dulce Camacho (`@dulceilustra` ·
+`dulceilustra.com`).
+
 ## Tech stack
 
 | Layer       | Choice                                     |

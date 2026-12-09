@@ -9,6 +9,15 @@ draggable windows over a WebGL2 wallpaper. To build a mental model, start with
 `README.md`, then explore `src/App.tsx` -> `src/components/Desktop` ->
 `src/components/Window` -> `src/state/`.
 
+## Content guidelines
+
+- Contact and Portfolio are core business pages; keep them clean and
+  professional.
+- WallpaperEditorView is a playful customization tool and easter egg.
+- Custom illustrations are by Dulce Camacho (`@dulceilustra`,
+  `dulceilustra.com`). Credit her as the illustrator; never present her as a
+  client testimonial.
+
 ## Workflow
 
 Plan, then develop, then test, and only then ask for permission to commit.

@@ -282,9 +282,6 @@ export const es: MessageCatalog = {
 	'portfolio.p3.item2.title': 'Diseño bilingüe lado a lado',
 	'portfolio.p3.item2.body':
 		'En lugar de esconder las traducciones tras un selector de idioma, ambos textos conviven a la vista, logrando una web ligera y fiel a un catálogo de exposición real.',
-	'portfolio.p3.item3.title': 'La artista detrás de esta web',
-	'portfolio.p3.item3.body':
-		'Dulce (@dulceilustra) es también la ilustradora que creó todo el pixel art original que ves en este sitio.',
 	'portfolio.p3.detail1':
 		'Precarga inteligente de enlaces que anticipa la galería al abrir el sitio y cada obra al pasar el cursor o tocarla, logrando transiciones instantáneas.',
 	'portfolio.p3.detail2':
@@ -292,9 +289,9 @@ export const es: MessageCatalog = {
 	'portfolio.p3.detail3':
 		'HTML semántico limpio con navegación completa por teclado, soporte para lectores de pantalla y compilación estática optimizada.',
 	'portfolio.p3.visit': '↗ Visitar dulceilustra.com',
-	'portfolio.p3.fieldsetLabel': 'Testimonio',
-	'portfolio.p3.quote': '"Espacio reservado para testimonio de Dulce Ilustra"',
-	'portfolio.p3.author': '— Dulce Ilustra',
+	'portfolio.p3.creditLabel': 'Ilustraciones',
+	'portfolio.p3.creditBody':
+		'Pixel art original de Dulce Camacho (@dulceilustra · dulceilustra.com).',
 
 	'editor.properties': 'Propiedades',
 	'editor.effects': 'Efectos',

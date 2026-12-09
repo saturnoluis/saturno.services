@@ -27,6 +27,15 @@ const TAB_ITEMS = [
 	{ id: 'desarrollo-web', labelKey: 'portfolio.tab.2', icon: 'code-block' },
 ] as const;
 
+type ProjectNote =
+	| {
+			kind: 'testimonial';
+			labelKey: string;
+			quoteKey: string;
+			authorKey: string;
+	  }
+	| { kind: 'credit'; labelKey: string; bodyKey: string };
+
 interface Project {
 	id: string;
 	image: string;
@@ -38,9 +47,7 @@ interface Project {
 	detailsKeys?: string[];
 	visitKey?: string;
 	visitHref?: string;
-	fieldsetLabelKey: string;
-	quoteKey: string;
-	authorKey: string;
+	note?: ProjectNote;
 }
 
 interface Section {
@@ -68,9 +75,12 @@ const SECTIONS: Section[] = [
 					'portfolio.p1.item2',
 					'portfolio.p1.item3',
 				],
-				fieldsetLabelKey: 'portfolio.p1.fieldsetLabel',
-				quoteKey: 'portfolio.p1.quote',
-				authorKey: 'portfolio.p1.author',
+				note: {
+					kind: 'testimonial',
+					labelKey: 'portfolio.p1.fieldsetLabel',
+					quoteKey: 'portfolio.p1.quote',
+					authorKey: 'portfolio.p1.author',
+				},
 			},
 		],
 	},
@@ -98,9 +108,12 @@ const SECTIONS: Section[] = [
 				],
 				visitKey: 'portfolio.p2.visit',
 				visitHref: 'https://thelatinbros.com',
-				fieldsetLabelKey: 'portfolio.p2.fieldsetLabel',
-				quoteKey: 'portfolio.p2.quote',
-				authorKey: 'portfolio.p2.author',
+				note: {
+					kind: 'testimonial',
+					labelKey: 'portfolio.p2.fieldsetLabel',
+					quoteKey: 'portfolio.p2.quote',
+					authorKey: 'portfolio.p2.author',
+				},
 			},
 			{
 				id: 'dulce-ilustra',
@@ -109,11 +122,7 @@ const SECTIONS: Section[] = [
 				metaKey: 'portfolio.p3.meta',
 				stack: ['Eleventy (11ty)', 'Vanilla JS', 'CSS', 'Bilingüe ES/EN'],
 				summaryKey: 'portfolio.p3.summary',
-				itemKeys: [
-					'portfolio.p3.item1',
-					'portfolio.p3.item2',
-					'portfolio.p3.item3',
-				],
+				itemKeys: ['portfolio.p3.item1', 'portfolio.p3.item2'],
 				detailsKeys: [
 					'portfolio.p3.detail1',
 					'portfolio.p3.detail2',
@@ -121,9 +130,11 @@ const SECTIONS: Section[] = [
 				],
 				visitKey: 'portfolio.p3.visit',
 				visitHref: 'https://dulceilustra.com',
-				fieldsetLabelKey: 'portfolio.p3.fieldsetLabel',
-				quoteKey: 'portfolio.p3.quote',
-				authorKey: 'portfolio.p3.author',
+				note: {
+					kind: 'credit',
+					labelKey: 'portfolio.p3.creditLabel',
+					bodyKey: 'portfolio.p3.creditBody',
+				},
 			},
 		],
 	},
@@ -245,6 +256,8 @@ export default function PortfolioView() {
 											</Button>
 										) : null;
 
+									const note = project.note;
+
 									return (
 										<Window
 											key={project.id}
@@ -323,22 +336,35 @@ export default function PortfolioView() {
 																)}
 															/>
 														)}
-														<Fieldset
-															title={t(
-																project.fieldsetLabelKey,
-															)}
-														>
-															<p className='PortfolioView__project-quote'>
-																{t(
-																	project.quoteKey,
+														{note && (
+															<Fieldset
+																title={t(
+																	note.labelKey,
 																)}
-															</p>
-															<p className='PortfolioView__project-author'>
-																{t(
-																	project.authorKey,
+															>
+																{note.kind ===
+																'testimonial' ? (
+																	<>
+																		<p className='PortfolioView__project-quote'>
+																			{t(
+																				note.quoteKey,
+																			)}
+																		</p>
+																		<p className='PortfolioView__project-author'>
+																			{t(
+																				note.authorKey,
+																			)}
+																		</p>
+																	</>
+																) : (
+																	<p className='PortfolioView__project-credit'>
+																		{t(
+																			note.bodyKey,
+																		)}
+																	</p>
 																)}
-															</p>
-														</Fieldset>
+															</Fieldset>
+														)}
 														{visit}
 													</div>
 												</article>

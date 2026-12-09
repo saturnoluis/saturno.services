@@ -17,8 +17,8 @@ professional.
 - Scrollable website mode.
 - Header with wallpaper-aware heading ink.
 - Project index, CTA window, and section feed with project cards.
-- Project cards include summaries, stack tags, technical details, testimonials,
-  and optional visit links.
+- Project cards include summaries, stack tags, technical details, testimonials
+  or illustration credits, and optional visit links.
 - Uses `Window`, `Content`, `Details`, `Fieldset`, `Icon`, `Button`,
   `useWallpaperHeadingColor`, and `useScrollToTop`.
 
@@ -33,4 +33,6 @@ professional.
 - Project and section data lives in the `SECTIONS` constant in the view.
 - Section ids (`staff-augmentation`, `desarrollo-web`) are linked from
   `ServicesView` and the main menu flow.
+- Dulce Camacho is credited as the site's illustrator, not as a testimonial
+  source.
 - Prefer real outcomes and verifiable details over decorative copy.

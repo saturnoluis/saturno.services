@@ -278,9 +278,6 @@ export const en: MessageCatalog = {
 	'portfolio.p3.item2.title': 'Side-by-side bilingual layout',
 	'portfolio.p3.item2.body':
 		'Instead of hiding translations behind a language toggle, both languages stay visible simultaneously—keeping the site lightweight and faithful to a real exhibition catalog.',
-	'portfolio.p3.item3.title': 'The artist behind this site',
-	'portfolio.p3.item3.body':
-		'Dulce (@dulceilustra) is also the illustrator who created all the custom pixel art featured across this website.',
 	'portfolio.p3.detail1':
 		'Smart link prefetching that preloads the gallery on startup and individual artworks on hover or touch for instant transitions.',
 	'portfolio.p3.detail2':
@@ -288,9 +285,9 @@ export const en: MessageCatalog = {
 	'portfolio.p3.detail3':
 		'Clean semantic HTML with full keyboard accessibility, screen-reader support, and a fast static build pipeline.',
 	'portfolio.p3.visit': '↗ Visit dulceilustra.com',
-	'portfolio.p3.fieldsetLabel': 'Testimonial',
-	'portfolio.p3.quote': '"Space reserved for Dulce Ilustra testimonial"',
-	'portfolio.p3.author': '— Dulce Ilustra',
+	'portfolio.p3.creditLabel': 'Illustrations',
+	'portfolio.p3.creditBody':
+		'Custom pixel art by Dulce Camacho (@dulceilustra · dulceilustra.com).',
 
 	'editor.properties': 'Properties',
 	'editor.effects': 'Effects',

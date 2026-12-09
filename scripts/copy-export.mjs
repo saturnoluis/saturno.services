@@ -100,5 +100,5 @@ for (const { key, value } of indexMeta) {
 	lines.push('');
 }
 
-writeFileSync(PATHS.markdown, `${lines.join('\n')}\n`);
+writeFileSync(PATHS.markdown, `${lines.join('\n').trimEnd()}\n`);
 console.log(`Wrote ${PATHS.markdown}`);
