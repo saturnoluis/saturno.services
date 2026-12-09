@@ -23,7 +23,7 @@
 	width: 100%;
 	min-height: var(--homeview-section-height);
 	padding: var(--size-3);
-	backdrop-filter: var(--backdrop-filter);
+	backdrop-filter: var(--strength-blur-normal);
 }
 
 .HomeView__hero-window {

@@ -30,6 +30,7 @@ resizable `Window`s that wrap the routed pages.
 
 ```bash
 npm install
+npm run prepare   # installs the commit-msg hook (skipped by ignore-scripts)
 npm run dev       # starts Vite on http://localhost:2727
 ```
 
@@ -46,6 +47,9 @@ Other scripts (see `package.json`):
 | `npm run screenshots`         | Regenerate the full-page screenshots locally                                     |
 | `npm run screenshots:install` | Download the Playwright Chromium build needed by screenshots (once)              |
 | `npm run create`              | Scaffold a new component (see below)                                             |
+| `npm run copy:export`         | Regenerate `copy-review.md` from the source catalogs                             |
+| `npm run copy:import`         | Apply edits from `copy-review.md` back to the source                             |
+| `npm run prepare`             | Point Git at the commit-msg hook in `scripts/git-hooks`                          |
 
 ### Screenshot archive
 
@@ -71,6 +75,14 @@ See [`docs/screenshots/README.md`](docs/screenshots/README.md) for the gallery
 and the published image links. The images are not included in the production
 build.
 
+### Copy review
+
+`copy-review.md` is a generated worksheet containing every user-facing string.
+Regenerate it with `npm run copy:export`, edit only the text after the `EN:`,
+`ES:`, `Label:`, or `Value:` prefixes, then run `npm run copy:import` to write
+the changes back into the source catalogs, theme labels, palette labels, preset
+labels, and `index.html` metadata. Keep the `###` ids and prefixes untouched.
+
 ## Project structure
 
 ```
@@ -80,9 +92,9 @@ src/
 ├── index.css                # Reset, font-face, base styles
 ├── tokens.css               # Design tokens (CSS custom properties) — single source of truth
 ├── components/              # Reusable UI primitives (one folder per component)
-│   ├── Button/  Checkbox/  ColorInput/  Columns/  Content/  Fieldset/  Heading/
-│   ├── Information/
-│   ├── Range/  Select/  Stack/  Window/  Taskbar/  MainMenu/  Desktop/
+│   ├── Button/  Checkbox/  ColorInput/  Columns/  Content/  Details/
+│   ├── Fieldset/  Footer/  Heading/  Icon/  Information/  MainMenu/
+│   ├── Range/  Select/  Stack/  Taskbar/  Window/  Desktop/
 │   └── ShaderRenderer/      # WebGL2 wallpaper renderer (presets, shaders, uniforms)
 ├── state/                   # App state: contexts, providers, hooks
 │   ├── Theme/               # ThemeContext + useTheme(), ThemeProvider
@@ -91,23 +103,36 @@ src/
 │   ├── Wallpaper/           # WallpaperContext + useWallpaper(), WallpaperProvider, seedColors
 │   ├── usePageTitle.ts      # Sets the document title from the active locale
 │   ├── useRandomWindowPosition.ts # Shared hook for window positioning
+│   ├── useScrollProgress.ts # Tracks HomeView scroll progress
+│   ├── useScrollToTop.ts    # Scrolls a scrollable view to the top on mount
 │   └── useWallpaperHeadingColor.ts # Picks a legible heading ink token from the wallpaper
 ├── lib/                     # Pure utilities (no React)
 │   ├── color.ts             # oklch ↔ sRGB conversions, contrast helpers
+│   ├── controlSize.ts       # Shared control-size type
 │   ├── resolution.ts        # Resolution profiles + auto-detection
 │   ├── downloadWallpaper.ts # Renders wallpaper to a canvas (WebGL2)
 │   ├── sampleWallpaper.ts   # Samples wallpaper luminance from a rendered region
+│   ├── expiringStorage.ts   # localStorage helpers with a TTL
 │   ├── taskbar.ts           # readTaskbarHeight() (reads --size-taskbar)
 │   ├── footer.ts            # readFooterHeight() (reads --size-footer)
 │   ├── length.ts            # Small length helpers
 │   ├── i18n/                # Message catalogs (en, es) + MessageCatalog type
 │   └── fonts/               # Bundled typefaces (VT323, Atkinson Hyperlegible)
-└── views/                   # Page-level components rendered as windows
+└── views/                   # Page-level components
     ├── HomeView/
     ├── AboutMeView/
+    ├── ContactView/
+    ├── ServicesView/
+    ├── PortfolioView/
     └── WallpaperEditorView/ # The main wallpaper editor (has its own components/)
+
+.github/
+└── workflows/               # CI workflows (screenshot archive)
+
 docs/
 └── screenshots/             # Gallery + published screenshot links; JPEGs ignored
+
+scripts/                     # Component scaffold, copy review, screenshots
 ```
 
 ## Architecture
@@ -122,26 +147,27 @@ docs/
    `z-index: 10`.
 
 Routing is nested: `DesktopLayout` renders `<Taskbar />` and `<Outlet />`, so
-every route below it (`/`, `/about-me`, `/wallpaper-editor`) is rendered _inside_
-the desktop as a window.
+every route below it (`/`, `/about-me`, `/contact`, `/services`, `/portfolio`,
+`/wallpaper-editor`) renders inside the desktop.
 
 ### Scrollable (website) mode
 
 `Desktop` has two modes controlled by `DesktopModeProvider` (in `src/state/DesktopMode/`).
 The default is the OS desktop: a fixed viewport with `overflow: hidden`. A view
 can opt into the "website" mode by setting `scrollable` on mount (see
-`HomeView`), which makes the desktop's content layer the scroll container
-(`overflow-y: auto` + `scrollbar-gutter: stable`) and switches the taskbar to
-`position: sticky`. The `--size-scrollbar` token pins the scrollbar width so the
-taskbar and scrollbar never overlap.
+`HomeView`, `ServicesView`, and `PortfolioView`), which makes the desktop's
+content layer the scroll container (`overflow-y: auto` + `scrollbar-gutter:
+stable`) and switches the taskbar to `position: sticky`. The `--size-scrollbar`
+token pins the scrollbar width so the taskbar and scrollbar never overlap.
 
 ### Taskbar
 
-`Taskbar` is fixed at the top with a height of `var(--size-taskbar)` (currently
-`var(--size-6)` = 64px). It uses `position: relative; z-index: 100` so it always
-sits **above** windows, even when a window is dragged over it. In the
-scrollable ("website") mode it switches to `position: sticky`
-(`.Taskbar--fixed`) so it stays pinned while the content scrolls underneath.
+`Taskbar` sits at the top with a height of `var(--size-taskbar)` (currently
+`calc(var(--size-6) * 0.8)` ≈ 51.2px, with a 48px override below 640px). It
+uses `position: relative; z-index: 100` so it always sits **above** windows,
+even when a window is dragged over it. In the scrollable ("website") mode it
+switches to `position: sticky` (`.Taskbar--fixed`) so it stays pinned while the
+content scrolls underneath.
 
 > **Important:** the taskbar height is the single source of truth in
 > `tokens.css` (`--size-taskbar`). Any JS that needs the height must read it via
@@ -154,8 +180,8 @@ container with:
 
 - **Move** via dragging the window body/header; **resize** via edge/corner handles.
 - A **compact ("maximized") mode** when the viewport is too small for the
-  requested size (`computeCompact`). The compact inset is taskbar-aware (top
-  offset = taskbar height + gap).
+  requested size (`computeCompact`). The compact inset is taskbar- and
+  footer-aware.
 - Window `controls` (e.g. help, close) rendered as `Button`s; a string `action`
   is treated as a `Link` route.
 - Accepts a `className` prop (merged with `Window` and its modifier classes) so
@@ -165,8 +191,9 @@ container with:
 
 `useRandomWindowPosition(width, height)` (in `src/state/useRandomWindowPosition.ts`) computes a
 pseudo-random, taskbar-safe starting position for a window, once per mount.
-Both `AboutMeView` and `WallpaperEditorView` use it, passing their own window
-dimensions. It keeps windows clear of the taskbar and inside the viewport.
+`AboutMeView`, `ContactView`, and `WallpaperEditorView` use it, passing their own
+window dimensions. It keeps windows clear of the taskbar and inside the
+viewport.
 
 ### Wallpaper state & the wallpaper editor
 
@@ -203,12 +230,12 @@ in both themes.
 ## Design tokens & theming
 
 `src/tokens.css` is the single source of truth for spacing, color, and
-typography. It uses seven prefixes: `--font-*` (typefaces + the type scale),
+typography. It uses eight prefixes: `--font-*` (typefaces + the type scale),
 `--color-*` (palette), `--gradient-*` (title-bar background gradients),
 `--size-*` (spacing scale + layout dimensions), `--border-*` (border width and
-radius), `--strength-*` / `--backdrop-filter-*` (effects), and `--shadow-*`
-(bevel and drop shadows, composed from `--border-width`). See the header
-comment in `tokens.css` for the full taxonomy.
+radius), `--strength-*` (reusable filter primitives), `--shadow-*` (bevel and
+drop shadows, composed from `--border-width`), and `--outline-*` (focus-ring
+style). See the header comment in `tokens.css` for the full taxonomy.
 
 **Seeds and derivation.** `--color-seed-1..4` are the only colors authored from
 scratch — they carry the hue and chroma. Every other `--color-*` token is
@@ -279,6 +306,7 @@ Add an entry to `WALLPAPER_THEMES` in
 ## Verification before committing
 
 ```bash
+npm run format:check
 npm run lint
 npm run build   # includes tsc -b type-check
 ```
