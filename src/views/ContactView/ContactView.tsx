@@ -145,6 +145,14 @@ export default function ContactView() {
 								</p>
 							</div>
 						</Content>
+						<div className='ContactView__commitment'>
+							<Fieldset title={t('contact.commitment.title')}>
+								<p className='ContactView__commitment-lead'>
+									{t('contact.commitment.lead')}
+								</p>
+								<p>{t('contact.commitment.body')}</p>
+							</Fieldset>
+						</div>
 					</div>
 
 					<aside className='ContactView__aside'>
@@ -168,15 +176,6 @@ export default function ContactView() {
 							</Button>
 						</div>
 					</aside>
-
-					<div className='ContactView__commitment'>
-						<Fieldset title={t('contact.commitment.title')}>
-							<p className='ContactView__commitment-lead'>
-								{t('contact.commitment.lead')}
-							</p>
-							<p>{t('contact.commitment.body')}</p>
-						</Fieldset>
-					</div>
 				</div>
 				<span
 					className='ContactView__sr-status'
