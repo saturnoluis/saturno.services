@@ -226,6 +226,13 @@
 	box-shadow: var(--shadow-deboss);
 }
 
+.HomeView__sales .Button {
+	width: auto;
+	margin: var(--size-4) auto 0;
+	padding: 0 var(--size-5);
+	font-size: var(--font-size-4);
+}
+
 @media (max-width: 780px) {
 	.HomeView__sales {
 		padding: var(--size-4);

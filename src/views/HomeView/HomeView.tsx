@@ -140,6 +140,9 @@ export default function HomeView() {
 							/>
 							{t('home.sales.body')}
 						</p>
+						<Button to='/portfolio' icon='sparkles' size='large'>
+							{t('home.sales.cta')}
+						</Button>
 					</Content>
 				</Window>
 			</section>

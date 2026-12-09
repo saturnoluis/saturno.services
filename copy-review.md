@@ -19,8 +19,8 @@ EN: Luis Saturno
 ES: Luis Saturno
 
 ### site.title
-EN: Luis Saturno — Web Development
-ES: Luis Saturno — Desarrollo Web
+EN: Luis Saturno — Web Solutions
+ES: Luis Saturno — Soluciones Web
 
 ### taskbar.aria
 EN: Site navigation
@@ -43,52 +43,52 @@ EN: Home
 ES: Inicio
 
 ### menu.home.description
-EN: The site's main page
-ES: Página principal del sitio
+EN: Back to the start 🏠
+ES: Volver al inicio 🏠
 
 ### menu.about.title
 EN: About me
 ES: Sobre mí
 
 ### menu.about.description
-EN: Who I am, my experience and background
-ES: Quién soy, mi experiencia y mi formación
+EN: My story, stack, and a dog named Napo 🐾
+ES: Mi historia, mi stack y un perro llamado Napo 🐾
 
 ### menu.editor.title
 EN: Wallpaper editor
 ES: Editor de wallpaper
 
 ### menu.editor.description
-EN: Create and download your own abstract wallpaper
-ES: Crea y descarga tu propio wallpaper abstracto
+EN: Design and download your own wallpaper 🎨
+ES: Crea y descarga tu propio wallpaper 🎨
 
 ### menu.contact.title
 EN: Contact
 ES: Contacto
 
 ### menu.contact.description
-EN: Let's talk about your project or your team
-ES: Hablemos de tu proyecto o de tu equipo
+EN: Let's get in touch 👋
+ES: Pongámonos en contacto 👋
 
 ### menu.services.title
 EN: Services
 ES: Servicios
 
 ### menu.services.description
-EN: What I offer and how I can help you
-ES: Qué ofrezco y cómo puedo ayudarte
+EN: How we can work together 🛠️
+ES: Cómo podemos trabajar juntos 🛠️
 
 ### menu.portfolio.title
 EN: Portfolio
 ES: Portafolio
 
 ### menu.portfolio.description
-EN: Real projects and verifiable proof of work
-ES: Proyectos reales y prueba de trabajo verificable
+EN: Real projects and production work 🚀
+ES: Proyectos reales y trabajo en producción 🚀
 
 ### footer.copyright
-EN: © 2026 Luis Saturno
-ES: © 2026 Luis Saturno
+EN: © 2026 Luis Saturno · Handcrafted in Barcelona
+ES: © 2026 Luis Saturno · Hecho a mano en Barcelona
 
 ### about.title
 EN: About me
@@ -103,28 +103,28 @@ EN: Close
 ES: Cerrar
 
 ### about.imageAlt
-EN: Pixel-art representation of me and my dog
-ES: Representación en pixel-art de mí y de mi perro
+EN: Pixel-art illustration of Luis Saturno and his dog Napo
+ES: Ilustración en pixel-art de Luis Saturno y su perro Napo
 
 ### about.greeting
-EN: Hi, I’m Luis Saturno.
-ES: Hola, soy Luis Saturno.
+EN: Hi, I’m Luis Saturno
+ES: Hola, soy Luis Saturno
 
 ### about.subtitle
-EN: Senior Frontend Developer, Computer Engineer, and Graphic Designer based in Barcelona.
-ES: Desarrollador Frontend Senior, Ingeniero en Computación y Diseñador Gráfico afincado en Barcelona.
+EN: Senior Frontend Developer, Computer Engineer, and Graphic Designer in Barcelona.
+ES: Desarrollador Frontend Senior, Ingeniero en Computación y Diseñador Gráfico en Barcelona.
 
 ### about.body.1
-EN: For over 10 years I’ve been building digital products remotely for companies and startups in Latin America, Europe, and the United States, spanning everything from e-commerce and finance platforms to automation tools powered by artificial intelligence.
-ES: Llevo más de 10 años construyendo productos digitales en remoto para empresas y Startups en Latinoamérica, Europa y Estados Unidos, abarcando desde plataformas de comercio electrónico y finanzas hasta herramientas de automatización con inteligencia artificial.
+EN: For over 10 years, I’ve built digital products remotely for startups and tech companies across Latin America, Europe, and the US—from e-commerce and finance platforms to AI-powered automation tools.
+ES: Llevo más de 10 años construyendo productos digitales en remoto para startups y empresas tecnológicas de Latinoamérica, Europa y EE. UU., desde plataformas de comercio electrónico y finanzas hasta herramientas con inteligencia artificial.
 
 ### about.body.2
-EN: My background unites two worlds that go hand in hand in how I work: Computer Engineering and Graphic Design. That’s why I care as much about an application being solid on the inside as I do about it feeling clear, fast, and pleasant to use on the outside.
-ES: Mi formación une dos mundos que van de la mano en mi forma de trabajar: la Ingeniería en Computación y el Diseño Gráfico. Por eso me importa tanto que una aplicación sea sólida por dentro como que resulte clara, rápida y agradable de usar por fuera.
+EN: My background combines Computer Engineering and Graphic Design. That’s why I care just as much about clean architecture under the hood as I do about an interface feeling fast, intuitive, and pleasant to use.
+ES: Mi formación une Ingeniería en Computación y Diseño Gráfico. Por eso me importa tanto que una aplicación sea sólida por dentro como que se sienta rápida, intuitiva y agradable por fuera.
 
 ### about.body.3
-EN: I enjoy pairing the foundations of classic web standards (well-written HTML, CSS, JavaScript, and TypeScript) with modern AI tools to iterate nimbly and avoid unnecessary complexity. Today I put all of that experience at the service of both technical teams and small businesses and freelancers looking for a trusted digital ally.
-ES: Disfruto combinando la base de los estándares web clásicos (HTML, CSS, JavaScript y TypeScript bien escritos) con herramientas modernas de IA para iterar con agilidad y evitar complejidad innecesaria. Hoy pongo toda esa experiencia al servicio tanto de equipos técnicos como de pequeños negocios y autónomos que buscan un aliado digital de confianza.
+EN: I pair solid web fundamentals (HTML, CSS, JavaScript, and TypeScript) with an AI-integrated workflow to ship faster without sacrificing code quality or maintainability. Today, I bring that approach to both engineering teams and independent businesses looking for a reliable technical partner.
+ES: Combino fundamentos web sólidos (HTML, CSS, JavaScript y TypeScript) con un flujo de trabajo integrado con IA para iterar rápido sin comprometer la calidad ni el mantenimiento del código. Hoy aplico ese enfoque tanto en equipos de ingeniería como en negocios independientes que buscan un socio técnico confiable.
 
 ### about.social.contact
 EN: Contact
@@ -147,12 +147,12 @@ EN: A little more personal
 ES: Un poco más personal
 
 ### about.more.body
-EN: Originally from Venezuela, I lived for almost nine years in Argentina, where I learned to drink mate, work with ceramics, and the importance of having friendships. In 2024 I moved to Barcelona, where I live with my wife and our dog Napo (who is also Argentine and is known as the best dog in the world). Away from the code editor, I usually explore the Linux ecosystem and free software, read science fiction, or discover some new place to eat around the city. If you think my profile or my way of working fits what you are looking for, I will be happy to hear from you. I invite you to␠
-ES: Originario de Venezuela, viví casi nueve años en Argentina, donde aprendí a tomar mate, a trabajar con cerámica, y la importancia de tener amistades. En el 2024 me mudé a Barcelona, donde vivo con mi esposa y nuestro perro Napo (que también es Argentino y es conocido como el mejor perro del mundo). Fuera de mi trabajo, suelo explorar el ecosistema Linux y el software libre, leer ciencia ficción o descubrir algún sitio nuevo donde comer por la ciudad. Si crees que mi perfil o mi forma de trabajar encaja con lo que buscas, estaré encantado de leerte. Te invito a␠
+EN: Originally from Venezuela, I lived in Argentina for almost nine years, where I picked up drinking mate, working with ceramics, and the value of good friendships. In 2024 I moved to Barcelona, where I live with my wife and our dog Napo (also Argentine, and widely recognized as the best dog in the world 🐶). Away from the code editor, you’ll find me tinkering with Linux and free software, reading sci-fi, or hunting for great places to eat around the city. Think we’d work well together? Feel free to␠
+ES: Originario de Venezuela, viví casi nueve años en Argentina, donde aprendí a tomar mate, trabajar con cerámica y valorar las buenas amistades. En 2024 me mudé a Barcelona, donde vivo con mi esposa y nuestro perro Napo (también argentino y reconocido mundialmente como el mejor perro del mundo 🐶). Lejos del editor de código, suelo explorar Linux y el software libre, leer ciencia ficción o descubrir buenos lugares para comer por la ciudad. ¿Crees que haríamos buen equipo? Te invito a␠
 
 ### about.more.contact
-EN: contact me
-ES: contactarme
+EN: reach out
+ES: escribirme
 
 ### contact.title
 EN: Contact
@@ -167,28 +167,28 @@ EN: Close
 ES: Cerrar
 
 ### contact.hero.body
-EN: If you have an idea, a web project, or you're looking for technical support for your team, write to me directly.
-ES: Si tienes una idea, un proyecto web o buscas apoyo técnico para tu equipo, escríbeme directamente.
+EN: Have a project in mind or looking to reinforce your engineering team? Drop me a line directly.
+ES: ¿Tienes un proyecto en mente o buscas reforzar tu equipo técnico? Escríbeme directamente.
 
 ### contact.before.title
-EN: Before writing to me
-ES: Antes de escribirme
+EN: To get started faster
+ES: Para arrancar más rápido
 
 ### contact.before.body
-EN: So I can give you a useful answer from the very first moment, you don't need a closed technical specification; just tell me in a few lines:
-ES: Para poder darte una respuesta útil desde el primer momento, no hace falta que tengas una especificación técnica cerrada; basta con que me cuentes en pocas líneas:
+EN: No need for a formal spec sheet—just send a few lines covering:
+ES: No hace falta un documento técnico cerrado; con unas pocas líneas me basta:
 
 ### contact.before.item1
-EN: What you need to solve or build (a new website, support for your team, an automation, or a consultation).
-ES: Qué necesitas resolver o construir (una web nueva, soporte para tu equipo, una automatización o una consulta).
+EN: What you want to build or solve (a website, team support, an automation, or consulting).
+ES: Qué necesitas construir o resolver (una web, apoyo para tu equipo, una automatización o una consultoría).
 
 ### contact.before.item2
-EN: Where you're at and whether you have any approximate date or deadline in mind.
-ES: En qué punto estás y si tienes alguna fecha o plazo aproximado en mente.
+EN: Where things stand right now and any target timeline you have in mind.
+ES: En qué punto estás ahora mismo y si tienes alguna fecha o plazo en mente.
 
 ### contact.before.services
-EN: If you'd like to see in detail what I can do for you, take a look at my␠
-ES: Si quieres conocer en detalle qué puedo hacer por ti, échale un vistazo a mis␠
+EN: Want a closer look at how we can work together? Check out my␠
+ES: ¿Quieres ver en detalle cómo podemos trabajar juntos? Échale un vistazo a mis␠
 
 ### contact.before.servicesLink
 EN: services
@@ -203,16 +203,16 @@ EN: WhatsApp
 ES: WhatsApp
 
 ### contact.commitment.title
-EN: Response commitment
-ES: Compromiso de respuesta
+EN: What happens next?
+ES: ¿Qué pasa después?
 
 ### contact.commitment.lead
-EN: Typical response: 24–48 business hours
-ES: Respuesta habitual: 24–48h laborables
+EN: Typical reply time: 24–48 business hours
+ES: Tiempo habitual de respuesta: 24–48h laborables
 
 ### contact.commitment.body
-EN: I read every message personally and usually reply within 24 to 48 business hours to tell you honestly whether I can help you and to propose a short call or exchange to define the next steps.
-ES: Leo todos los mensajes personalmente y suelo responder en un plazo de 24 a 48 horas laborables para decirte con honestidad si puedo ayudarte y proponer una breve llamada o intercambio para definir los siguientes pasos.
+EN: I read every message myself and reply within 24 to 48 business hours. I’ll give you an honest take on whether I’m the right fit and, if so, suggest a quick call to map out next steps.
+ES: Leo todos los mensajes personalmente y respondo en un plazo de 24 a 48 horas laborables. Te diré con total honestidad si soy la persona adecuada para el proyecto y, si encaja, proponemos una llamada breve para definir los siguientes pasos.
 
 ### contact.copyEmail
 EN: Copy email
@@ -223,8 +223,8 @@ EN: Copied!
 ES: ¡Copiado!
 
 ### contact.imageAlt
-EN: Pixel-art representation of me selling something
-ES: Representación en pixel-art de mí vendiendo algo
+EN: Pixel-art illustration of my dog Napo trying to answer a phone call
+ES: Ilustración en pixel-art de mi perro Napo intentando atender una llamada
 
 ### editor.title
 EN: Wallpaper Editor
@@ -243,144 +243,148 @@ EN: Luis Saturno - Home
 ES: Luis Saturno - Inicio
 
 ### home.hero.imageAlt
-EN: Pixel-art representation of me and my dog
-ES: Representación en pixel-art de mí y de mi perro
+EN: Pixel-art illustration of Luis Saturno and his dog Napo
+ES: Ilustración en pixel-art de Luis Saturno y su perro Napo
 
 ### home.hero.h1
-EN: Custom web development, clean interfaces, and digital solutions without complications.
+EN: Custom web development, clean interfaces, and digital solutions without the bloat.
 ES: Desarrollo web a medida, interfaces limpias y soluciones digitales sin complicaciones.
 
 ### home.hero.body
-EN: I'm a Senior Frontend Developer and Computer Engineer based in Barcelona. With over 10 years of experience and a background in graphic design, I help both technical teams and small businesses build fast, maintainable, well-designed software.
-ES: Soy Desarrollador Frontend Senior e Ingeniero en Computación con base en Barcelona. Con más de 10 años de experiencia y formación en diseño gráfico, ayudo tanto a equipos tecnológicos como a pequeños negocios a construir software rápido, mantenible y bien diseñado.
+EN: I’m a Senior Frontend Developer and Computer Engineer in Barcelona. With 10+ years of experience and a background in graphic design, I partner with tech teams and small businesses to ship fast, maintainable, well-crafted software.
+ES: Soy Desarrollador Frontend Senior e Ingeniero en Computación en Barcelona. Con más de 10 años de experiencia y formación en diseño gráfico, trabajo con equipos técnicos y pequeños negocios para crear software rápido, mantenible y bien diseñado.
 
 ### home.hero.cta
-EN: Learn more about me
-ES: Conoce más sobre mí
+EN: More about me
+ES: Más sobre mí
 
 ### home.services.title
-EN: How I can help you
-ES: Cómo puedo ayudarte
+EN: What I do
+ES: Lo que hago
 
 ### home.services.body
-EN: I work directly, with no middlemen or unnecessary structures. Whether joining your technical team to accelerate a product or building from scratch the digital tool your business needs, I focus on delivering clear results, documentation, and code that lasts.
-ES: Trabajo de forma directa, sin intermediarios ni estructuras innecesarias. Ya sea integrándome en tu equipo técnico para acelerar un producto o creando desde cero la herramienta digital que tu negocio necesita, me enfoco en entregar resultados claros, documentación, y código que perdura.
+EN: Direct collaboration—no middlemen, no agency overhead. Whether joining your engineering team or building a custom tool from scratch, I deliver clean code and clear results.
+ES: Colaboración directa, sin intermediarios ni estructuras innecesarias. Ya sea sumándome a tu equipo técnico o construyendo una herramienta desde cero, entrego código limpio y resultados claros.
 
 ### home.services.infoTitle
-EN: Ideal for...
+EN: Best for...
 ES: Ideal para...
 
 ### home.services.card1.title
-EN: Senior Frontend Development for Teams
-ES: Desarrollo Frontend Senior para Equipos
+EN: Frontend for Teams
+ES: Frontend para Equipos
 
 ### home.services.card1.body
-EN: I integrate directly into your workflow to strengthen product development, lead frontend architectures, or scale component systems. With over a decade of experience in TypeScript, SvelteKit, Vue.js, React, and web standards, I lean on AI tooling to speed up delivery while keeping code clean, tested, and maintainable.
-ES: Me integro directamente en tu flujo de trabajo para reforzar el desarrollo de producto, liderar arquitecturas frontend o escalar sistemas de componentes. Con más de una década de experiencia en TypeScript, SvelteKit, Vue.js, React y estándares web, apoyo mi flujo en herramientas de IA para acelerar entregas manteniendo código limpio, testeado y mantenible.
+EN: I plug directly into your workflow to build product features, shape frontend architecture, and scale component systems with an AI-accelerated cadence.
+ES: Me integro directo en tu flujo de trabajo para desarrollar producto, liderar arquitectura frontend y escalar sistemas de componentes con un ritmo ágil potenciado por IA.
 
 ### home.services.card1.info
-EN: Startups and product companies that need immediate technical execution, UI judgment, and clean code without a learning curve.
-ES: Startups y empresas de producto que necesitan ejecución técnica inmediata, criterio de UI y código limpio sin curva de aprendizaje.
+EN: Startups and product teams needing immediate senior execution and strong UI judgment.
+ES: Startups y equipos de producto que necesitan ejecución senior inmediata y buen criterio visual.
 
 ### home.services.card2.title
-EN: Custom Websites (From Zero to Production)
-ES: Páginas Web a Medida (De Cero a Producción)
+EN: Custom Websites
+ES: Webs a Medida
 
 ### home.services.card2.body
-EN: I design, build, and ship fast, accessible websites adapted to any device. Combining a graphic design background with modern web standards, I create everything from corporate pages to full web applications, including deployment and setup.
-ES: Diseño, construyo y pongo en marcha sitios web rápidos, accesibles y adaptados a cualquier dispositivo. Combinando base de diseño gráfico con estándares web modernos, creo desde páginas corporativas hasta aplicaciones web completas, encargándome también de su despliegue y puesta a punto.
+EN: End-to-end design, development, and deployment of fast, responsive websites built on modern web standards—no heavy templates.
+ES: Diseño, desarrollo y despliegue completo de sitios rápidos y adaptables con estándares modernos, sin plantillas pesadas.
 
 ### home.services.card2.info
-EN: Freelancers, studios, and small businesses looking for their own professional presence without heavy templates or endless agencies.
-ES: Autónomos, estudios y pequeños comercios que buscan una presencia profesional propia sin depender de plantillas pesadas ni agencias interminables.
+EN: Freelancers, studios, and small businesses wanting a sharp, ownable online presence.
+ES: Autónomos, estudios y pequeños negocios que buscan una presencia web profesional y propia.
 
 ### home.services.card3.title
-EN: Custom Tools and Automation
-ES: Herramientas a Medida y Automatización
+EN: Tools & Automation
+ES: Herramientas y Automatización
 
 ### home.services.card3.body
-EN: Not every problem needs a large platform. I develop scripts, data extractors (web scrapers), automations with or without AI, and small internal tools to remove repetitive tasks, plus technical consulting to organize your digital processes.
-ES: No todo problema requiere una gran plataforma. Desarrollo scripts, extractores de datos (web scrapers), automatizaciones con o sin IA y pequeñas herramientas internas para eliminar tareas repetitivas, además de ofrecer asesoría técnica para ordenar tus procesos digitales.
+EN: Lightweight scripts, data scrapers, AI automations, and internal tools that eliminate repetitive work without enterprise bloat.
+ES: Scripts ligeros, extractores de datos, automatizaciones con IA y herramientas internas para eliminar tareas repetitivas sin software innecesario.
 
 ### home.services.card3.info
-EN: Businesses and professionals who waste time on manual tasks or need honest technical judgment for digital decisions.
-ES: Negocios y profesionales que pierden tiempo en tareas manuales o necesitan criterio técnico honesto para tomar decisiones digitales.
+EN: Teams and professionals tired of manual bottlenecks or looking for honest technical advice.
+ES: Negocios y profesionales cansados de tareas manuales o que buscan criterio técnico honesto.
 
 ### home.services.details
-EN: See service details
-ES: Ver detalles de servicios
+EN: Explore services
+ES: Explorar servicios
 
 ### home.services.detailsShort
-EN: View details
-ES: Ver detalles
+EN: Details
+ES: Detalles
 
 ### home.sales.windowTitle
-EN: Why hire me?
-ES: ¿Por qué contratarme?
+EN: How I work
+ES: Cómo trabajo
 
 ### home.sales.title
-EN: Total transparency and control over your project
-ES: Transparencia total y control sobre tu proyecto
+EN: Open-book process, real-world results
+ES: Trabajo transparente, resultados reales
 
 ### home.sales.body
-EN: I work under an open-book model as a self-employed professional registered in Spain. You talk directly with the person who designs and builds your solution, with no middlemen or hidden costs: if your project requires a domain, server, or external service, I advise you to contract it directly in your name and at the provider’s real price. No opaque commissions or lock-in; the code and infrastructure are yours from day one.
-ES: Trabajo bajo un modelo abierto (open-book) como profesional autónomo registrado en España. Hablas directamente con la persona que diseña y programa tu solución, sin intermediarios ni costes ocultos: si tu proyecto requiere contratar un dominio, servidor o servicio externo, te asesoro para que lo contrates directamente a tu nombre y al precio real del proveedor. Sin comisiones opacas ni ataduras; el código y la infraestructura son tuyos desde el primer día.
+EN: As a registered freelancer in Spain, I work under a strict open-book model: you deal directly with the person writing the code, and every domain, server, or external tool is registered in your name at cost—no markups, no lock-in. Want to see how that looks in practice?
+ES: Como profesional autónomo registrado en España, trabajo bajo un modelo transparente (open-book): tratas directo con quien escribe el código y cada dominio, servidor o servicio se contrata a tu nombre y al precio real, sin comisiones ni ataduras. ¿Quieres ver cómo se traduce esto en proyectos reales?
+
+### home.sales.cta
+EN: See my portfolio
+ES: Ver portafolio
 
 ### home.sales.imageAlt
-EN: Pixel-art representation of me selling something
-ES: Representación en pixel-art de mí vendiendo algo
+EN: Pixel-art illustration representing my portfolio
+ES: Ilustración en pixel-art que representa mi portafolio
 
 ### home.contact.windowTitle
 EN: Contact
 ES: Contacto
 
 ### home.contact.h1
-EN: Do you have a project in mind or need to strengthen your team?
-ES: ¿Tienes un proyecto en mente o necesitas reforzar tu equipo?
+EN: Have a project in mind or need to reinforce your team?
+ES: ¿Tienes un proyecto en mente o buscas reforzar tu equipo?
 
 ### home.contact.body
-EN: Briefly tell me what you need and we’ll review how I can help.
-ES: Cuéntame brevemente qué necesitas y revisamos cómo puedo ayudarte.
+EN: Tell me briefly what you’re building and let’s figure out the best way forward.
+ES: Cuéntame brevemente qué quieres construir y vemos juntos la mejor forma de encararlo.
 
 ### home.contact.cta
 EN: Let’s talk
 ES: Hablemos
 
 ### home.experience.title
-EN: Proven experience in real environments
-ES: Experiencia probada en entornos reales
+EN: Track record
+ES: Trayectoria
 
 ### home.experience.1.title
-EN: International Teams and Product
-ES: Equipos Internacionales y Producto
+EN: Distributed Teams
+ES: Equipos Distribuidos
 
 ### home.experience.1.body
-EN: Over 10 years developing software remotely for tech companies and consultancies in the US, Germany, and Latin America, used to integrating quickly into distributed teams and production systems.
-ES: Más de 10 años desarrollando software en remoto para empresas tecnológicas y consultoras de EE. UU., Alemania y Latinoamérica, acostumbrado a integrarme rápido en equipos distribuidos y sistemas en producción.
+EN: 10+ years shipping production software remotely for companies in the US, Germany, and Latin America.
+ES: Más de 10 años desarrollando software en remoto para empresas de EE. UU., Alemania y Latinoamérica.
 
 ### home.experience.2.title
-EN: Complex Interfaces, AI, and Data
-ES: Interfaces Complejas, IA y Datos
+EN: Complex UI & AI
+ES: Interfaces Complejas e IA
 
 ### home.experience.2.body
-EN: Experience building web applications with AI integrations, computer vision, and real-time data flows, turning complex logic into clear tools for the user.
-ES: Experiencia construyendo aplicaciones web con integraciones de inteligencia artificial, visión por computador y flujos de datos en tiempo real, transformando lógica compleja en herramientas claras para el usuario.
+EN: Hands-on experience with AI integrations, computer vision, and real-time data turned into clear user workflows.
+ES: Experiencia real integrando IA, visión artificial y datos en tiempo real en flujos claros para el usuario.
 
 ### home.experience.3.title
-EN: Engineering + Graphic Design
-ES: Ingeniería + Diseño Gráfico
+EN: Code + Visual Craft
+ES: Código + Diseño Visual
 
 ### home.experience.3.body
-EN: A dual background combining solid frontend architecture (TypeScript, Vue.js, SvelteKit, React) with visual judgment, accessibility, and web performance from the first line of code.
-ES: Doble formación que une arquitectura frontend sólida (TypeScript, Vue.js, SvelteKit, React) con criterio visual, accesibilidad y rendimiento web desde la primera línea de código.
+EN: Dual training in Computer Engineering and Graphic Design—performance, accessibility, and visual polish from day one.
+ES: Doble formación en Ingeniería y Diseño Gráfico: rendimiento, accesibilidad y cuidado visual desde el primer día.
 
 ### services.title
 EN: Services
 ES: Servicios
 
 ### services.subtitle
-EN: Three concrete ways I can help you, always with direct communication, clean code, and full transparency.
-ES: Tres formas concretas en las que puedo ayudarte, siempre con trato directo, código limpio y total transparencia.
+EN: Three ways we can work together—always with direct communication, clean code, and zero hidden agendas.
+ES: Tres formas en las que podemos trabajar juntos, siempre con trato directo, código limpio y total transparencia.
 
 ### services.help
 EN: Help
@@ -391,8 +395,8 @@ EN: Close
 ES: Cerrar
 
 ### services.imageAlt
-EN: Representative image of the service
-ES: Imagen representativa del servicio
+EN: Pixel-art illustration for this service
+ES: Ilustración en pixel-art del servicio
 
 ### services.index.title
 EN: Index
@@ -427,12 +431,12 @@ EN: Questions?
 ES: ¿Dudas?
 
 ### services.doubts.title
-EN: Not sure which one fits your case?
-ES: ¿No tienes claro cuál encaja mejor con tu caso?
+EN: Not sure which option fits best?
+ES: ¿No tienes claro qué opción encaja mejor?
 
 ### services.doubts.body
-EN: Write to me with what you need to solve and we'll figure out together the simplest, most direct option.
-ES: Escríbeme con lo que necesitas resolver y vemos juntos cuál es la opción más sencilla y directa.
+EN: Send me a quick note about what you’re trying to solve and we’ll pick the simplest path together.
+ES: Escríbeme con lo que necesitas resolver y definimos juntos el camino más simple y directo.
 
 ### services.doubts.cta
 EN: Go to contact
@@ -443,44 +447,44 @@ EN: Senior Frontend Development (Staff Augmentation)
 ES: Desarrollo Frontend Senior (Staff Augmentation)
 
 ### services.panel1.intro
-EN: I join your product or engineering team as one more senior developer, bringing immediate execution and technical judgment without the friction of a traditional hiring process.
-ES: Me integro en tu equipo de producto o ingeniería como un desarrollador senior más, aportando ejecución inmediata y criterio técnico sin la fricción de un proceso de contratación tradicional.
+EN: I join your product or engineering team as another senior developer—bringing immediate execution and architectural judgment without traditional hiring friction.
+ES: Me sumo a tu equipo de producto o ingeniería como un desarrollador senior más, aportando ejecución inmediata y criterio técnico sin la fricción de un proceso de selección tradicional.
 
 ### services.panel1.listTitle
-EN: Where I can add value:
-ES: En qué puedo aportar valor:
+EN: Where I contribute:
+ES: Dónde aporto valor:
 
 ### services.panel1.item1.title
-EN: Product development and complex interfaces
-ES: Desarrollo de producto e interfaces complejas
+EN: Product engineering & complex UIs
+ES: Ingeniería de producto e interfaces complejas
 
 ### services.panel1.item1.body
-EN: Building reactive, fast, and accessible web applications with TypeScript, SvelteKit, Vue.js, and React.
-ES: Construcción de aplicaciones web reactivas, rápidas y accesibles con TypeScript, SvelteKit, Vue.js y React.
+EN: Building fast, accessible, reactive web applications across modern JavaScript frameworks, adapting quickly to your existing stack.
+ES: Desarrollo de aplicaciones web reactivas, rápidas y accesibles en ecosistemas JavaScript modernos, adaptándome rápido a tu stack actual.
 
 ### services.panel1.item2.title
-EN: Architecture and design systems
+EN: Architecture & design systems
 ES: Arquitectura y sistemas de diseño
 
 ### services.panel1.item2.body
-EN: Creating or migrating reusable component libraries from scratch or across frameworks, prioritizing web standards and maintainability.
-ES: Creación o migración de librerías de componentes reutilizables desde cero o entre frameworks, priorizando estándares web y mantenibilidad.
+EN: Creating, maintaining, or migrating reusable component libraries with a focus on web standards, scalability, and long-term maintainability.
+ES: Creación, mantenimiento o migración de librerías de componentes reutilizables priorizando estándares web, escalabilidad y mantenibilidad.
 
 ### services.panel1.item3.title
-EN: Quality and delivery cadence
-ES: Calidad y ritmo de entrega
+EN: Quality & delivery velocity
+ES: Calidad y velocidad de entrega
 
 ### services.panel1.item3.body
-EN: Documented code, automated tests (unit and E2E), and workflows supported by AI tools to speed up iterations without neglecting architecture.
-ES: Código documentado, pruebas automatizadas (unitarias y E2E) y flujos de trabajo apoyados en herramientas de IA para acelerar iteraciones sin descuidar la arquitectura.
+EN: Clear documentation, automated testing, and AI-assisted development workflows that speed up delivery without cutting architectural corners.
+ES: Documentación clara, pruebas automatizadas y flujos de trabajo potenciados con IA para acelerar entregas sin descuidar la arquitectura.
 
 ### services.panel1.fieldsetLabel
 EN: Engagement model
 ES: Modalidad
 
 ### services.panel1.fieldsetBody
-EN: Remote collaboration by the hour or an agreed monthly dedication, adapting to your tools (Git, Jira, Notion, Slack) and agile dynamics.
-ES: Colaboración remota por horas o dedicación mensual acordada, adaptándome a vuestras herramientas (Git, Jira, Notion, Slack) y dinámicas ágiles.
+EN: Remote collaboration by the hour or on a monthly retainer, plugging right into your tools (Git, Jira, Notion, Slack) and agile rituals.
+ES: Colaboración remota por horas o dedicación mensual acordada, integrándome directo a tus herramientas (Git, Jira, Notion, Slack) y dinámicas ágiles.
 
 ### services.panel1.portfolioLink
 EN: See team experience →
@@ -491,43 +495,43 @@ EN: Web Design, Development, and Deployment
 ES: Diseño, Desarrollo y Despliegue Web
 
 ### services.panel2.intro
-EN: I handle the full lifecycle of your web presence, combining graphic design judgment with custom development so you get a fast, ownable, easy-to-maintain site.
-ES: Me encargo del ciclo completo de tu presencia web, combinando criterio de diseño gráfico con desarrollo a medida para que tengas un sitio rápido, propio y fácil de mantener.
+EN: I handle the full lifecycle of your web presence—combining visual and interface design with custom code so you get a fast, ownable site.
+ES: Me encargo del ciclo completo de tu presencia web, combinando diseño visual y de interfaces con desarrollo a medida para que tengas un sitio rápido y 100% tuyo.
 
 ### services.panel2.listTitle
 EN: What's included:
 ES: Qué incluye el servicio:
 
 ### services.panel2.item1.title
-EN: Functional UI/UX design
-ES: Diseño UI/UX funcional
+EN: Clear, functional UI/UX
+ES: Diseño UI/UX claro y funcional
 
 ### services.panel2.item1.body
-EN: Clear interfaces, designed so your visitors understand what you offer and how to contact you in seconds, adapted to mobile and desktop.
-ES: Interfaces claras, pensadas para que tus visitantes entiendan qué ofreces y cómo contactarte en segundos, adaptadas a móvil y escritorio.
+EN: Clean layouts built so visitors immediately understand what you offer and how to reach you, across mobile and desktop.
+ES: Interfaces limpias diseñadas para que quien entra entienda al instante qué ofreces y cómo contactarte, tanto en móvil como en escritorio.
 
 ### services.panel2.item2.title
-EN: Development without baggage
-ES: Desarrollo sin lastres
+EN: Lean, dependency-free code
+ES: Código ligero y sin ataduras
 
 ### services.panel2.item2.body
-EN: Sites built on modern web standards, lightweight and optimized to load fast and rank well, avoiding unnecessary heavy templates.
-ES: Sitios construidos sobre estándares web modernos, ligeros y optimizados para cargar rápido y posicionar bien en buscadores, evitando plantillas pesadas innecesarias.
+EN: Sites built on modern web standards that load fast and rank well—free from bloated templates or third-party platform lock-in.
+ES: Sitios construidos sobre estándares web modernos que cargan rápido y posicionan bien, sin plantillas pesadas ni ataduras a plataformas de terceros.
 
 ### services.panel2.item3.title
-EN: Open-book deployment and infrastructure
+EN: Open-book deployment & hosting
 ES: Despliegue e infraestructura open-book
 
 ### services.panel2.item3.body
-EN: I set up your domain, SSL certificates, and server directly in your name and with the provider best suited to your budget, with no hidden costs or lock-in.
-ES: Configuro tu dominio, certificados SSL y servidor directamente a tu nombre y con el proveedor más adecuado para tu presupuesto, sin sobrecostes ocultos ni dependencias.
+EN: I configure your domain, SSL certificates, and server directly in your name with the provider that best fits your budget—zero hidden markups.
+ES: Configuro tu dominio, certificados SSL y servidor directamente a tu nombre con el proveedor que mejor se ajuste a tu presupuesto, sin sobrecostes ocultos.
 
 ### services.panel2.fieldsetLabel
 EN: Ideal for
 ES: Ideal para
 
 ### services.panel2.fieldsetBody
-EN: Freelancers, creative studios, and small businesses that want to launch or renovate their professional website end to end.
+EN: Freelancers, creative studios, and small businesses looking to launch or overhaul their website end to end.
 ES: Autónomos, estudios creativos y pequeños negocios que quieren lanzar o renovar su web profesional de principio a fin.
 
 ### services.panel2.portfolioLink
@@ -539,8 +543,8 @@ EN: Digital Solutions and Automation
 ES: Soluciones Digitales y Automatización
 
 ### services.panel3.intro
-EN: Many businesses lose hours every week on manual tasks or struggle with disconnected tools. I design lightweight, pragmatic technical solutions to solve concrete operational problems.
-ES: Muchos negocios pierden horas cada semana en tareas manuales o lidian con herramientas desconectadas. Diseño soluciones técnicas ligeras y pragmáticas para resolver problemas operativos concretos.
+EN: Many businesses lose hours every week to manual tasks or disconnected tools. I build lightweight, pragmatic solutions to fix concrete operational bottlenecks.
+ES: Muchos negocios pierden horas cada semana en tareas manuales o lidiando con herramientas desconectadas. Diseño soluciones ligeras y pragmáticas para resolver problemas operativos concretos.
 
 ### services.panel3.listTitle
 EN: Examples of what I build:
@@ -551,15 +555,15 @@ EN: Process automation
 ES: Automatización de procesos
 
 ### services.panel3.item1.body
-EN: Scripts and flows that connect tools, process files, or remove repetitive day-to-day tasks.
-ES: Scripts y flujos que conectan herramientas, procesan archivos o eliminan tareas repetitivas del día a día.
+EN: Scripts and workflows that connect tools, process files, and eliminate repetitive day-to-day tasks.
+ES: Scripts y flujos que conectan herramientas, procesan archivos y eliminan tareas repetitivas del día a día.
 
 ### services.panel3.item2.title
 EN: Data extraction and cleaning
 ES: Extracción y limpieza de datos
 
 ### services.panel3.item2.body
-EN: Web scrapers and custom utilities to gather structured public information and turn it into useful data for your business.
+EN: Custom scrapers and utilities to gather structured public data and turn it into usable information for your business.
 ES: Web scrapers y utilidades a medida para recopilar información pública estructurada y convertirla en datos útiles para tu negocio.
 
 ### services.panel3.item3.title
@@ -567,23 +571,23 @@ EN: Internal tools and prototypes
 ES: Herramientas internas y prototipos
 
 ### services.panel3.item3.body
-EN: Small custom web apps or practical AI integrations to streamline specific tasks without paying for expensive corporate licenses.
-ES: Pequeñas aplicaciones web a medida o integraciones prácticas con IA para agilizar gestiones específicas sin tener que pagar licencias corporativas costosas.
+EN: Focused internal web apps or practical AI integrations that streamline operations without expensive enterprise licenses.
+ES: Pequeñas aplicaciones web internas o integraciones prácticas con IA para agilizar gestiones sin pagar licencias corporativas costosas.
 
 ### services.panel3.item4.title
 EN: Honest technical consulting
 ES: Asesoría técnica honesta
 
 ### services.panel3.item4.body
-EN: A review of your current stack or guidance to make technology decisions with good judgment before investing time or money.
-ES: Revisión de tu stack actual o acompañamiento para tomar decisiones tecnológicas con criterio antes de invertir tiempo o dinero.
+EN: An objective review of your current stack or clear guidance before you invest time and money into new tools.
+ES: Revisión objetiva de tu stack actual o acompañamiento para tomar buenas decisiones tecnológicas antes de invertir tiempo y dinero.
 
 ### services.panel3.fieldsetLabel
 EN: Ideal for
 ES: Ideal para
 
 ### services.panel3.fieldsetBody
-EN: Small shops, independent professionals, and operations teams that need to solve a specific bottleneck.
+EN: Small businesses, independent professionals, and operations teams looking to clear a specific bottleneck.
 ES: Pequeños comercios, profesionales independientes y equipos operativos que necesitan resolver un cuello de botella puntual.
 
 ### portfolio.title
@@ -591,8 +595,8 @@ EN: Portfolio
 ES: Portafolio
 
 ### portfolio.subtitle
-EN: Real projects, production code, and verifiable proof of work.
-ES: Proyectos reales, código en producción y prueba de trabajo verificable.
+EN: Real projects, production code, and shipped work.
+ES: Proyectos reales, código en producción y trabajo entregado.
 
 ### portfolio.index.title
 EN: Project index
@@ -619,11 +623,11 @@ EN: Let’s talk?
 ES: ¿Hablamos?
 
 ### portfolio.cta.title
-EN: Looking for something similar for your project or team?
+EN: Building something similar or looking to strengthen your team?
 ES: ¿Buscas algo similar para tu proyecto o equipo?
 
 ### portfolio.cta.body
-EN: Tell me what you need to build or solve and we’ll figure out how to approach it.
+EN: Tell me what you’re working on and we’ll figure out how to approach it.
 ES: Cuéntame qué necesitas construir o resolver y vemos cómo enfocarlo.
 
 ### portfolio.cta.button
@@ -655,7 +659,7 @@ EN: Berlin, Germany · Remote · Current client (since Jun 2025)
 ES: Berlín, Alemania · Remoto · Cliente actual (desde jun. 2025)
 
 ### portfolio.p1.summary
-EN: Senior frontend development for a circular-economy platform that integrates computer vision to automate textile sorting and recycling.
+EN: Senior frontend development for a circular-economy platform integrating computer vision to automate textile sorting and recycling.
 ES: Desarrollo frontend senior para una plataforma de economía circular que integra visión artificial para automatizar la clasificación y el reciclaje textil.
 
 ### portfolio.p1.item1.title
@@ -664,7 +668,7 @@ ES: Interfaces operativas de alta precisión
 
 ### portfolio.p1.item1.body
 EN: Building reactive Vue.js and TypeScript views connected to automated computer-vision sorting flows.
-ES: Construcción de vistas reactivas en Vue.js y TypeScript conectadas a flujos de clasificación automatizada por computer vision.
+ES: Construcción de vistas reactivas en Vue.js y TypeScript conectadas a flujos de clasificación automatizada por visión artificial.
 
 ### portfolio.p1.item2.title
 EN: Scalable, maintainable architecture
@@ -672,14 +676,14 @@ ES: Arquitectura escalable y mantenible
 
 ### portfolio.p1.item2.body
 EN: Standardizing UI components and styles with Tailwind CSS to ship new features faster without technical debt.
-ES: Estandarización de componentes UI y estilos con Tailwind CSS para acelerar nuevas funcionalidades sin deuda técnica.
+ES: Estandarización de componentes UI y estilos con Tailwind CSS para lanzar nuevas funcionalidades más rápido y sin deuda técnica.
 
 ### portfolio.p1.item3.title
 EN: Integrated remote collaboration
 ES: Colaboración remota integrada
 
 ### portfolio.p1.item3.body
-EN: Working directly with the engineering and product team in Berlin under agile dynamics and continuous delivery.
+EN: Working directly with the engineering and product team in Berlin under agile workflows and continuous delivery.
 ES: Trabajo directo con el equipo de ingeniería y producto en Berlín bajo dinámicas ágiles y entregas continuas.
 
 ### portfolio.p1.fieldsetLabel
@@ -703,23 +707,23 @@ EN: London, UK · Custom commercial website
 ES: Londres, Reino Unido · Web comercial a medida
 
 ### portfolio.p2.summary
-EN: An instant-loading digital showcase for Latin street-food stalls at two London markets (Maltby Street and Greenwich Market), designed to convert mobile visits in seconds.
-ES: Escaparate digital de carga instantánea para puestos de comida callejera latina en dos mercados de Londres (Maltby Street y Greenwich Market), diseñado para convertir visitas móviles en segundos.
+EN: An instant-loading website for Latin street-food stalls at two London markets (Maltby Street and Greenwich Market), built to turn hungry mobile visitors into customers in seconds.
+ES: Sitio web de carga instantánea para puestos de comida callejera latina en dos mercados de Londres (Maltby Street y Greenwich Market), diseñado para convertir visitas móviles en clientes en segundos.
 
 ### portfolio.p2.item1.title
-EN: Maximum speed without JavaScript
+EN: Instant speed without JavaScript
 ES: Velocidad máxima sin JavaScript
 
 ### portfolio.p2.item1.body
-EN: An ultra-light static site with 100% CSS animations (@keyframes) that loads instantly even with poor coverage at street markets.
-ES: Sitio estático ultra-ligero con animaciones 100% en CSS (@keyframes) para cargar al instante incluso con mala cobertura en mercados callejeros.
+EN: An ultra-light static site with 100% CSS animations that loads immediately even with spotty reception at outdoor street markets.
+ES: Sitio estático ultraligero con animaciones 100% en CSS que carga al instante incluso con mala cobertura en mercados al aire libre.
 
 ### portfolio.p2.item2.title
-EN: Actionable information at a glance
-ES: Información accionable al momento
+EN: Key info at a glance
+ES: Información clave al instante
 
 ### portfolio.p2.item2.body
-EN: Clear cards for both locations with hours, maps, menus, and direct links to Instagram, TikTok, and Too Good To Go.
+EN: Clear location cards with opening hours, maps, menus, and direct links to Instagram, TikTok, and Too Good To Go.
 ES: Fichas claras para sus dos ubicaciones con horarios, mapas, cartas y enlaces directos a Instagram, TikTok y Too Good To Go.
 
 ### portfolio.p2.item3.title
@@ -727,20 +731,20 @@ EN: Turnkey delivery
 ES: Entrega llave en mano
 
 ### portfolio.p2.item3.body
-EN: Design aligned with their visual identity, WebP image optimization, domain/DNS setup, and static deployment.
+EN: Visual design aligned with their brand, WebP image optimization, domain/DNS setup, and static deployment.
 ES: Diseño alineado con su identidad visual, optimización de imágenes a WebP, configuración de dominio/DNS y despliegue estático.
 
 ### portfolio.p2.detail1
-EN: A complete design-token system via CSS Custom Properties with fluid scaling (dvw).
-ES: Sistema completo de design tokens mediante CSS Custom Properties con escalado fluido (dvw).
+EN: Design-token system built with CSS Custom Properties and fluid viewport scaling (dvw).
+ES: Sistema de design tokens mediante CSS Custom Properties con escalado fluido (dvw).
 
 ### portfolio.p2.detail2
-EN: 3D animations (perspective + rotateY) on menu buttons and visual effects with no dependencies or runtime JS.
-ES: Animaciones 3D (perspective + rotateY) en botones de menú y efectos visuales sin dependencias ni runtime JS.
+EN: Hardware-accelerated 3D CSS button animations and visual effects with zero runtime dependencies.
+ES: Animaciones 3D en CSS puro para botones y efectos visuales sin dependencias ni JavaScript en ejecución.
 
 ### portfolio.p2.detail3
-EN: An automated build pipeline with CSS minification (cssnano) and full SEO/Open Graph.
-ES: Pipeline de automatización de build con minificación CSS (cssnano) y SEO/Open Graph completo.
+EN: Automated static build pipeline with minified CSS and full SEO/Open Graph metadata.
+ES: Pipeline de compilación estática automatizado con CSS minificado y metadatos completos de SEO y Open Graph.
 
 ### portfolio.p2.visit
 EN: ↗ Visit thelatinbros.com
@@ -763,48 +767,48 @@ EN: Dulce Ilustra
 ES: Dulce Ilustra
 
 ### portfolio.p3.meta
-EN: Barcelona, Spain · Bilingual gallery portfolio
-ES: Barcelona, España · Portafolio galería bilingüe
+EN: Barcelona, Spain · Editorial art catalog
+ES: Barcelona, España · Catálogo editorial de arte
 
 ### portfolio.p3.summary
-EN: An editorial, bilingual (Spanish/English) gallery portfolio showcasing 48 works of illustration, oil painting, and comics, oriented toward commissions and collaborations.
-ES: Portafolio tipo galería editorial y bilingüe (español/inglés) para exhibir 48 obras de ilustración, pintura al óleo y cómic, orientado a encargos y colaboraciones.
+EN: An editorial online catalog showcasing illustration, oil painting, and comics—designed like a printed art book where English and Spanish sit side by side.
+ES: Catálogo editorial en línea que reúne ilustración, pintura al óleo y cómic, diseñado como un libro de arte donde el español y el inglés conviven lado a lado.
 
 ### portfolio.p3.item1.title
-EN: Gallery of 48 works with smooth navigation
-ES: Galería de 48 obras con navegación fluida
+EN: Curated gallery with fluid navigation
+ES: Galería curada con navegación fluida
 
 ### portfolio.p3.item1.body
-EN: Category organization with a native modal viewer (<dialog>), previous/next navigation, and shareable URLs per work.
-ES: Organización por categorías con visor modal nativo (<dialog>), navegación anterior/siguiente y URLs compartibles por obra.
+EN: Organized by discipline with a native modal lightbox, keyboard/swipe next-previous controls, and shareable direct links for every piece.
+ES: Organizada por categorías con visor modal nativo, navegación anterior/siguiente y enlaces directos compartibles para cada obra.
 
 ### portfolio.p3.item2.title
-EN: Clean, readable bilingual system
-ES: Sistema bilingüe limpio y legible
+EN: Side-by-side bilingual layout
+ES: Diseño bilingüe lado a lado
 
 ### portfolio.p3.item2.body
-EN: A dual Spanish/English architecture with typographic hierarchy and per-language visual coding without overloading the interface.
-ES: Arquitectura dual español/inglés con jerarquía tipográfica y codificación visual por idioma sin sobrecargar la interfaz.
+EN: Instead of hiding translations behind a language toggle, both languages stay visible simultaneously—keeping the site lightweight and faithful to a real exhibition catalog.
+ES: En lugar de esconder las traducciones tras un selector de idioma, ambos textos conviven a la vista, logrando una web ligera y fiel a un catálogo de exposición real.
 
 ### portfolio.p3.item3.title
-EN: A note on this site’s art
-ES: Nota sobre el arte de esta web
+EN: The artist behind this site
+ES: La artista detrás de esta web
 
 ### portfolio.p3.item3.body
-EN: Dulce (@dulceilustra) is also the illustrator behind all the original pixel art you see on this site.
-ES: Dulce (@dulceilustra) es también la ilustradora detrás de todo el pixel art original que ves en este sitio.
+EN: Dulce (@dulceilustra) is also the illustrator who created all the custom pixel art featured across this website.
+ES: Dulce (@dulceilustra) es también la ilustradora que creó todo el pixel art original que ves en este sitio.
 
 ### portfolio.p3.detail1
-EN: A Vanilla JS link-prefetching layer that preloads the gallery on load and each work on hover, focus, or touch.
-ES: Capa de link-prefetching en Vanilla JS que precarga la galería al iniciar y cada obra al pasar el cursor, enfocar o tocar.
+EN: Smart link prefetching that preloads the gallery on startup and individual artworks on hover or touch for instant transitions.
+ES: Precarga inteligente de enlaces que anticipa la galería al abrir el sitio y cada obra al pasar el cursor o tocarla, logrando transiciones instantáneas.
 
 ### portfolio.p3.detail2
-EN: A touch and drag carousel for comics plus a video player with custom controls and no external libraries.
-ES: Carrusel táctil y de arrastre para cómics + reproductor de vídeo con controles personalizados sin librerías externas.
+EN: Custom touch-and-drag comics carousel and bespoke video player built from scratch without heavy external libraries.
+ES: Carrusel táctil para cómics y reproductor de video con controles propios hechos a medida, sin librerías externas pesadas.
 
 ### portfolio.p3.detail3
-EN: Accessible semantic markup (lang, sr-only, keyboard navigation) and an optimized static pipeline.
-ES: Marcado semántico accesible (lang, sr-only, navegación por teclado) y pipeline estático optimizado.
+EN: Clean semantic HTML with full keyboard accessibility, screen-reader support, and a fast static build pipeline.
+ES: HTML semántico limpio con navegación completa por teclado, soporte para lectores de pantalla y compilación estática optimizada.
 
 ### portfolio.p3.visit
 EN: ↗ Visit dulceilustra.com
@@ -1045,14 +1049,13 @@ Static metadata in index.html. Currently Spanish only (the live page
 title is set at runtime from the i18n `site.title`).
 
 ### index.title
-Value: Luis Saturno — Desarrollo Web
+Value: Luis Saturno — Soluciones Web
 
 ### index.metaDescription
-Value: Desarrollo web a medida, interfaces limpias y soluciones digitales. Desarrollador Frontend Senior en Barcelona.
+Value: Desarrollo web a medida, interfaces limpias y soluciones digitales sin complicaciones. Desarrollador Frontend Senior en Barcelona.
 
 ### index.ogTitle
-Value: Luis Saturno — Desarrollo Web
+Value: Luis Saturno — Soluciones Web
 
 ### index.ogDescription
-Value: Desarrollo web a medida, interfaces limpias y soluciones digitales.
-
+Value: Desarrollo web a medida, interfaces limpias y soluciones digitales sin complicaciones.
