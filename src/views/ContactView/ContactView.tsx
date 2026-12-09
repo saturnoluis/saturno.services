@@ -68,11 +68,11 @@ export default function ContactView() {
 								to='https://www.linkedin.com/in/saturnoluis'
 								target='_blank'
 								rel='noreferrer'
-								aria-label='LinkedIn'
+								aria-label={t('social.linkedin')}
 								icon='linkedin'
 							>
 								<span className='ContactView__social-link-label'>
-									LinkedIn
+									{t('social.linkedin')}
 								</span>
 							</Button>
 						</li>
@@ -82,11 +82,11 @@ export default function ContactView() {
 								to='https://github.com/saturnoluis'
 								target='_blank'
 								rel='noreferrer'
-								aria-label='GitHub'
+								aria-label={t('social.github')}
 								icon='github'
 							>
 								<span className='ContactView__social-link-label'>
-									GitHub
+									{t('social.github')}
 								</span>
 							</Button>
 						</li>
@@ -96,11 +96,11 @@ export default function ContactView() {
 								to='https://www.instagram.com/saturnoluis'
 								target='_blank'
 								rel='noreferrer'
-								aria-label='Instagram'
+								aria-label={t('social.instagram')}
 								icon='instagram'
 							>
 								<span className='ContactView__social-link-label'>
-									Instagram
+									{t('social.instagram')}
 								</span>
 							</Button>
 						</li>

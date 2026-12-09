@@ -28,16 +28,19 @@ export const en: MessageCatalog = {
 	'about.help': 'Help',
 	'about.close': 'Close',
 	'about.imageAlt': 'Pixel-art representation of me and my dog',
-	'about.greeting': 'Hi, I\u2019m Luis Saturno.',
+	'about.greeting': 'Hi, I’m Luis Saturno.',
 	'about.subtitle':
 		'Senior Frontend Developer, Computer Engineer, and Graphic Designer based in Barcelona.',
 	'about.body.1':
-		'For over 10 years I\u2019ve been building digital products remotely for companies and startups in Latin America, Europe, and the United States, spanning everything from e-commerce and finance platforms to automation tools powered by artificial intelligence.',
+		'For over 10 years I’ve been building digital products remotely for companies and startups in Latin America, Europe, and the United States, spanning everything from e-commerce and finance platforms to automation tools powered by artificial intelligence.',
 	'about.body.2':
-		'My background unites two worlds that go hand in hand in how I work: Computer Engineering and Graphic Design. That\u2019s why I care as much about an application being solid on the inside as I do about it feeling clear, fast, and pleasant to use on the outside.',
+		'My background unites two worlds that go hand in hand in how I work: Computer Engineering and Graphic Design. That’s why I care as much about an application being solid on the inside as I do about it feeling clear, fast, and pleasant to use on the outside.',
 	'about.body.3':
 		'I enjoy pairing the foundations of classic web standards (well-written HTML, CSS, JavaScript, and TypeScript) with modern AI tools to iterate nimbly and avoid unnecessary complexity. Today I put all of that experience at the service of both technical teams and small businesses and freelancers looking for a trusted digital ally.',
 	'about.social.contact': 'Contact',
+	'social.linkedin': 'LinkedIn',
+	'social.github': 'GitHub',
+	'social.instagram': 'Instagram',
 
 	'about.more.title': 'A little more personal',
 	'about.more.body':
@@ -106,15 +109,15 @@ export const en: MessageCatalog = {
 	'home.sales.windowTitle': 'Why hire me?',
 	'home.sales.title': 'Total transparency and control over your project',
 	'home.sales.body':
-		'I work under an open-book model as a self-employed professional registered in Spain. You talk directly with the person who designs and builds your solution, with no middlemen or hidden costs: if your project requires a domain, server, or external service, I advise you to contract it directly in your name and at the provider\u2019s real price. No opaque commissions or lock-in; the code and infrastructure are yours from day one.',
+		'I work under an open-book model as a self-employed professional registered in Spain. You talk directly with the person who designs and builds your solution, with no middlemen or hidden costs: if your project requires a domain, server, or external service, I advise you to contract it directly in your name and at the provider’s real price. No opaque commissions or lock-in; the code and infrastructure are yours from day one.',
 	'home.sales.imageAlt': 'Pixel-art representation of me selling something',
 
 	'home.contact.windowTitle': 'Contact',
 	'home.contact.h1':
 		'Do you have a project in mind or need to strengthen your team?',
 	'home.contact.body':
-		'Briefly tell me what you need and we\u2019ll review how I can help.',
-	'home.contact.cta': 'Let\u2019s talk',
+		'Briefly tell me what you need and we’ll review how I can help.',
+	'home.contact.cta': 'Let’s talk',
 
 	'home.experience.title': 'Proven experience in real environments',
 	'home.experience.1.title': 'International Teams and Product',
@@ -210,11 +213,11 @@ export const en: MessageCatalog = {
 	'portfolio.index.2': 'Web Development',
 	'portfolio.tab.1': 'Teams',
 	'portfolio.tab.2': 'Web',
-	'portfolio.cta.windowTitle': 'Let\u2019s talk?',
+	'portfolio.cta.windowTitle': 'Let’s talk?',
 	'portfolio.cta.title':
 		'Looking for something similar for your project or team?',
 	'portfolio.cta.body':
-		'Tell me what you need to build or solve and we\u2019ll figure out how to approach it.',
+		'Tell me what you need to build or solve and we’ll figure out how to approach it.',
 	'portfolio.cta.button': 'Go to contact',
 	'portfolio.details.open': '+ Technical details',
 	'portfolio.details.close': '− Hide technical details',
@@ -274,7 +277,7 @@ export const en: MessageCatalog = {
 	'portfolio.p3.item2.title': 'Clean, readable bilingual system',
 	'portfolio.p3.item2.body':
 		'A dual Spanish/English architecture with typographic hierarchy and per-language visual coding without overloading the interface.',
-	'portfolio.p3.item3.title': 'A note on this site\u2019s art',
+	'portfolio.p3.item3.title': 'A note on this site’s art',
 	'portfolio.p3.item3.body':
 		'Dulce (@dulceilustra) is also the illustrator behind all the original pixel art you see on this site.',
 	'portfolio.p3.detail1':

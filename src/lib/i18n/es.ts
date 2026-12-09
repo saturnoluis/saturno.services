@@ -39,6 +39,9 @@ export const es: MessageCatalog = {
 	'about.body.3':
 		'Disfruto combinando la base de los estándares web clásicos (HTML, CSS, JavaScript y TypeScript bien escritos) con herramientas modernas de IA para iterar con agilidad y evitar complejidad innecesaria. Hoy pongo toda esa experiencia al servicio tanto de equipos técnicos como de pequeños negocios y autónomos que buscan un aliado digital de confianza.',
 	'about.social.contact': 'Contacto',
+	'social.linkedin': 'LinkedIn',
+	'social.github': 'GitHub',
+	'social.instagram': 'Instagram',
 
 	'about.more.title': 'Un poco más personal',
 	'about.more.body':

@@ -42,14 +42,22 @@ export type Preset = {
 	source: string;
 };
 
-function capitalize(s: string): string {
-	return s.charAt(0).toUpperCase() + s.slice(1);
-}
+export const PRESET_LABELS: Record<PresetId, string> = {
+	bars: 'Bars',
+	circle: 'Circle',
+	diamond: 'Diamond',
+	dunes: 'Dunes',
+	hexagon: 'Hexagon',
+	plasma: 'Plasma',
+	spark: 'Spark',
+	terrain: 'Terrain',
+	waves: 'Waves',
+};
 
 export const PRESETS: Preset[] = (
 	Object.entries(PRESET_SOURCES) as [PresetId, string][]
 )
-	.map(([id, source]) => ({ id, label: capitalize(id), source }))
+	.map(([id, source]) => ({ id, label: PRESET_LABELS[id], source }))
 	.sort((a, b) => a.id.localeCompare(b.id));
 
 export function assembleFragment(id: PresetId): string {
