@@ -15,9 +15,9 @@ professional presentation over playful effects.
 ## Composition
 
 - Single `Window` with a randomly positioned starting point.
-- Intro copy, "before we start" checklist, email/WhatsApp actions, and response
-  expectations.
-- Footer with LinkedIn, GitHub, Instagram, and copy-email actions.
+- Intro copy with a `mailto:` link, "before we start" checklist, copy-email and
+  WhatsApp actions, and response expectations.
+- Footer with LinkedIn, GitHub, and Instagram actions.
 - Uses `Window`, `Content`, `Fieldset`, `Button`, `useRandomWindowPosition`, and
   `usePageTitle`.
 
@@ -31,5 +31,8 @@ professional presentation over playful effects.
 
 - The email and WhatsApp values are constants at the top of the view; update
   them in one place if they change.
-- The clipboard action shows a temporary "Copied!" state.
+- The email address is linked in the intro copy; the copy-email action beside
+  WhatsApp is the fallback when `mailto:` has no configured client.
+- The clipboard action shows a temporary "Copied!" state and announces it via a
+  polite live region.
 - Keep the copy direct and the layout uncluttered.

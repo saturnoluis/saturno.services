@@ -11,8 +11,8 @@ import './ContactView.css';
 
 const WINDOW_WIDTH = 900;
 const WINDOW_HEIGHT = 800;
-const EMAIL = 'luis@saturno.services';
-const WHATSAPP_URL = 'https://wa.me/34999999999';
+const EMAIL = 'saturno.luis@gmail.com';
+const WHATSAPP_URL = 'https://wa.me/34634202027';
 
 export default function ContactView() {
 	const position = useRandomWindowPosition(WINDOW_WIDTH, WINDOW_HEIGHT);
@@ -104,20 +104,6 @@ export default function ContactView() {
 								</span>
 							</Button>
 						</li>
-						<li>
-							<Button
-								className='ContactView__social-link'
-								onClick={copyEmail}
-								aria-label={t('contact.copyEmail')}
-								icon='envelope'
-							>
-								<span className='ContactView__social-link-label'>
-									{copied
-										? t('contact.copied')
-										: t('contact.copyEmail')}
-								</span>
-							</Button>
-						</li>
 					</ul>
 				</div>
 			}
@@ -126,7 +112,16 @@ export default function ContactView() {
 				<div className='ContactView'>
 					<header className='ContactView__hero'>
 						<h1>{t('contact.title')}</h1>
-						<p>{t('contact.hero.body')}</p>
+						<p>
+							{t('contact.hero.body')}{' '}
+							<a
+								className='ContactView__hero-link'
+								href={`mailto:${EMAIL}`}
+							>
+								{EMAIL}
+							</a>{' '}
+							{t('contact.hero.emailEmoji')}
+						</p>
 					</header>
 
 					<div className='ContactView__before'>
@@ -158,8 +153,10 @@ export default function ContactView() {
 							alt={t('contact.imageAlt')}
 						/>
 						<div className='ContactView__ctas'>
-							<Button to={`mailto:${EMAIL}`} icon='email-me'>
-								{t('contact.email')}
+							<Button onClick={copyEmail} icon='email-me'>
+								{copied
+									? t('contact.copied')
+									: t('contact.copyEmail')}
 							</Button>
 							<Button
 								to={WHATSAPP_URL}
@@ -181,6 +178,13 @@ export default function ContactView() {
 						</Fieldset>
 					</div>
 				</div>
+				<span
+					className='ContactView__sr-status'
+					role='status'
+					aria-live='polite'
+				>
+					{copied ? t('contact.copied') : ''}
+				</span>
 			</Content>
 		</Window>
 	);

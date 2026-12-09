@@ -51,7 +51,8 @@ export const en: MessageCatalog = {
 	'contact.help': 'Help',
 	'contact.close': 'Close',
 	'contact.hero.body':
-		'Have a project in mind or looking to reinforce your engineering team? Drop me a line directly.',
+		'Have a project in mind or looking to reinforce your engineering team? Write to me directly at',
+	'contact.hero.emailEmoji': '👋',
 	'contact.before.title': 'To get started faster',
 	'contact.before.body':
 		'No need for a formal spec sheet—just send a few lines covering:',
@@ -62,7 +63,6 @@ export const en: MessageCatalog = {
 	'contact.before.services':
 		'Want a closer look at how we can work together? Check out my ',
 	'contact.before.servicesLink': 'services',
-	'contact.email': 'Send email',
 	'contact.whatsapp': 'WhatsApp',
 	'contact.commitment.title': 'What happens next?',
 	'contact.commitment.lead': 'Typical reply time: 24–48 business hours',

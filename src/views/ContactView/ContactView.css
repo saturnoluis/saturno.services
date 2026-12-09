@@ -84,11 +84,26 @@
 }
 
 .ContactView__services-link {
-	color: var(--color-text);
+	color: var(--color-accent-text);
 	text-underline-offset: var(--size-1);
 }
 
 .ContactView__services-link:focus-visible {
+	outline: var(--outline-focus);
+	outline-offset: var(--outline-focus-offset);
+}
+
+.ContactView__hero-link {
+	color: var(--color-accent-text);
+	text-underline-offset: var(--size-1);
+	overflow-wrap: anywhere;
+}
+
+.ContactView__hero-link:hover {
+	color: var(--color-text);
+}
+
+.ContactView__hero-link:focus-visible {
 	outline: var(--outline-focus);
 	outline-offset: var(--outline-focus-offset);
 }
@@ -119,6 +134,18 @@
 .ContactView__ctas .Button {
 	padding: var(--size-3);
 	font-size: var(--font-size-3);
+}
+
+.ContactView__sr-status {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+	border: 0;
 }
 
 .ContactView__commitment {

@@ -51,8 +51,9 @@ export const es: MessageCatalog = {
 	'contact.help': 'Ayuda',
 	'contact.close': 'Cerrar',
 	'contact.hero.body':
-		'¿Tienes un proyecto en mente o buscas reforzar tu equipo técnico? Escríbeme directamente.',
-	'contact.before.title': 'Para arrancar más rápido',
+		'¿Tienes un proyecto en mente o buscas reforzar tu equipo técnico? Escríbeme directamente a',
+	'contact.hero.emailEmoji': '👋',
+	'contact.before.title': 'Para iniciar más rápido',
 	'contact.before.body':
 		'No hace falta un documento técnico cerrado; con unas pocas líneas me basta:',
 	'contact.before.item1':
@@ -62,7 +63,6 @@ export const es: MessageCatalog = {
 	'contact.before.services':
 		'¿Quieres ver en detalle cómo podemos trabajar juntos? Échale un vistazo a mis ',
 	'contact.before.servicesLink': 'servicios',
-	'contact.email': 'Enviar email',
 	'contact.whatsapp': 'WhatsApp',
 	'contact.commitment.title': '¿Qué pasa después?',
 	'contact.commitment.lead': 'Tiempo habitual de respuesta: 24–48h laborables',
