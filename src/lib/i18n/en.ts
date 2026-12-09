@@ -22,7 +22,7 @@ export const en: MessageCatalog = {
 	'menu.portfolio.title': 'Portfolio',
 	'menu.portfolio.description': 'Real projects and production work 🚀',
 
-	'footer.copyright': '© 2026 Luis Saturno · Handcrafted in Barcelona',
+	'footer.signature': 'Luis Saturno · Barcelona',
 
 	'about.title': 'About me',
 	'about.help': 'Help',

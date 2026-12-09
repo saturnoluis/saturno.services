@@ -102,6 +102,9 @@ labels, and `index.html` metadata. Keep the `###` ids and prefixes untouched.
 ## Project structure
 
 ```
+LICENSE                      # MIT license for the source code
+NOTICE                       # Website copy and illustration rights
+
 src/
 ├── main.tsx                 # React entry point
 ├── App.tsx                  # Router + Desktop layout
@@ -342,6 +345,12 @@ are `feat:`, `fix:`, `chore:`, `docs:`, and `style:`.
 
 The commit body describes the changes in one or a few plain paragraphs (no
 bullets or other visual aids), wrapped at 80 characters.
+
+## License
+
+The source code is MIT-licensed; see [`LICENSE`](LICENSE). The MIT license does
+not cover the website copy, site images, or custom illustrations. See
+[`NOTICE`](NOTICE) for content and illustration rights.
 
 ## Known issues
 

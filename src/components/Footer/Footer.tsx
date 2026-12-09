@@ -8,7 +8,7 @@ export default function Footer() {
 
 	return (
 		<footer className={scrollable ? 'Footer' : 'Footer Footer--fixed'}>
-			<span className='Footer__text'>{t('footer.copyright')}</span>
+			<span className='Footer__text'>{t('footer.signature')}</span>
 		</footer>
 	);
 }

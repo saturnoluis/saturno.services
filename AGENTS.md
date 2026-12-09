@@ -17,6 +17,8 @@ draggable windows over a WebGL2 wallpaper. To build a mental model, start with
 - Custom illustrations are by Dulce Camacho (`@dulceilustra`,
   `dulceilustra.com`). Credit her as the illustrator; never present her as a
   client testimonial.
+- Source code is MIT-licensed; website copy and illustrations are not. See
+  `LICENSE` and `NOTICE` before reusing assets or describing the repo license.
 
 ## Workflow
 

@@ -86,9 +86,9 @@ ES: Portafolio
 EN: Real projects and production work 🚀
 ES: Proyectos reales y trabajo en producción 🚀
 
-### footer.copyright
-EN: © 2026 Luis Saturno · Handcrafted in Barcelona
-ES: © 2026 Luis Saturno · Hecho a mano en Barcelona
+### footer.signature
+EN: Luis Saturno · Barcelona
+ES: Luis Saturno · Barcelona
 
 ### about.title
 EN: About me
