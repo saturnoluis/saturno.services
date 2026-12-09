@@ -1,0 +1,56 @@
+name: Screenshot archive
+
+on:
+    workflow_dispatch:
+
+permissions:
+    contents: write
+
+concurrency:
+    group: screenshots
+    cancel-in-progress: true
+
+jobs:
+    capture:
+        runs-on: ubuntu-latest
+        timeout-minutes: 30
+        steps:
+            - name: Checkout
+              uses: actions/checkout@v4
+
+            - name: Set up Node
+              uses: actions/setup-node@v4
+              with:
+                  node-version: 24
+                  cache: npm
+
+            - name: Install dependencies
+              run: npm ci
+
+            - name: Install Chromium
+              run: npx playwright install --with-deps chromium
+
+            - name: Capture screenshots
+              run: npm run screenshots
+
+            - name: Upload screenshots artifact
+              uses: actions/upload-artifact@v4
+              with:
+                  name: screenshots
+                  path: docs/screenshots/*.jpg
+                  retention-days: 30
+
+            - name: Publish screenshots release
+              env:
+                  GH_TOKEN: ${{ github.token }}
+              run: |
+                  notes="Full-page captures of every view at mobile, tablet, and desktop sizes in dark and light themes. Generated from ${GITHUB_SHA}."
+                  if gh release view screenshots-latest >/dev/null 2>&1; then
+                    gh release upload screenshots-latest docs/screenshots/*.jpg --clobber
+                    gh release edit screenshots-latest --notes "$notes"
+                  else
+                    gh release create screenshots-latest docs/screenshots/*.jpg \
+                      --title "Screenshot archive" \
+                      --notes "$notes" \
+                      --prerelease
+                  fi

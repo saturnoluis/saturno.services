@@ -11,6 +11,8 @@
 		"format": "prettier --write .",
 		"format:check": "prettier --check .",
 		"preview": "vite preview",
+		"screenshots": "node scripts/capture-screenshots.mjs",
+		"screenshots:install": "playwright install chromium",
 		"create": "node scripts/create-component.mjs",
 		"copy:export": "node scripts/copy-export.mjs",
 		"copy:import": "node scripts/copy-import.mjs"
@@ -27,6 +29,7 @@
 		"@types/react-dom": "^19.2.7",
 		"@vitejs/plugin-react": "^6.1.1",
 		"oxlint": "^1.81.0",
+		"playwright": "^1.65.2",
 		"prettier": "^3.6.0",
 		"typescript": "~6.0.2",
 		"vite": "^8.3.0"

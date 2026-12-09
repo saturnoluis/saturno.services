@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# Generated screenshot archive
+docs/screenshots/*.jpg
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

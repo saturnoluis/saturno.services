@@ -8,7 +8,7 @@ The site is a desktop metaphor: a full-screen `Desktop` hosts a fixed `Taskbar`
 at the top, a wallpaper (a live WebGL2 shader) behind everything, and draggable,
 resizable `Window`s that wrap the routed pages.
 
-> **Last updated:** December 8, 2026 — keep this document updated on a regular
+> **Last updated:** December 9, 2026 — keep this document updated on a regular
 > basis as the project evolves.
 
 > Working instructions for AI agents (workflow, conventions, commit rules) live
@@ -35,15 +35,41 @@ npm run dev       # starts Vite on http://localhost:2727
 
 Other scripts (see `package.json`):
 
-| Script                 | What it does                                                                     |
-| ---------------------- | -------------------------------------------------------------------------------- |
-| `npm run dev`          | Start the dev server (port **2727**) and open it in Chromium (flatpak) incognito |
-| `npm run build`        | `tsc -b && vite build` (type-check + production build)                           |
-| `npm run lint`         | `oxlint` (lint only, no type-check)                                              |
-| `npm run format`       | Format the whole repo with Prettier                                              |
-| `npm run format:check` | Check formatting without writing                                                 |
-| `npm run preview`      | Preview the production build                                                     |
-| `npm run create`       | Scaffold a new component (see below)                                             |
+| Script                        | What it does                                                                     |
+| ----------------------------- | -------------------------------------------------------------------------------- |
+| `npm run dev`                 | Start the dev server (port **2727**) and open it in Chromium (flatpak) incognito |
+| `npm run build`               | `tsc -b && vite build` (type-check + production build)                           |
+| `npm run lint`                | `oxlint` (lint only, no type-check)                                              |
+| `npm run format`              | Format the whole repo with Prettier                                              |
+| `npm run format:check`        | Check formatting without writing                                                 |
+| `npm run preview`             | Preview the production build                                                     |
+| `npm run screenshots`         | Regenerate the full-page screenshots locally                                     |
+| `npm run screenshots:install` | Download the Playwright Chromium build needed by screenshots (once)              |
+| `npm run create`              | Scaffold a new component (see below)                                             |
+
+### Screenshot archive
+
+The captures cover three viewports — 390×844 mobile, 768×1024 tablet, and
+1440×1000 desktop — in both dark and light themes, using a 2× device scale
+factor, Spanish copy, and the default wallpaper. Scrollable views are expanded
+to their full content height before the screenshot is taken.
+
+Files use the taxonomy `{size}-{theme}-{view}.jpg` (for example
+`mobile-dark-home.jpg` or `desktop-light-portfolio.jpg`).
+
+```bash
+npm run screenshots:install   # once, downloads Playwright Chromium
+npm run screenshots           # build, preview, and write the local images
+```
+
+Local images are written to `docs/screenshots/` but are gitignored. To publish a
+new archive, run the **Screenshot archive** workflow from the GitHub Actions
+tab. It uploads the images as a workflow artifact and updates the
+`screenshots-latest` release.
+
+See [`docs/screenshots/README.md`](docs/screenshots/README.md) for the gallery
+and the published image links. The images are not included in the production
+build.
 
 ## Project structure
 
@@ -80,6 +106,8 @@ src/
     ├── HomeView/
     ├── AboutMeView/
     └── WallpaperEditorView/ # The main wallpaper editor (has its own components/)
+docs/
+└── screenshots/             # Gallery + published screenshot links; JPEGs ignored
 ```
 
 ## Architecture
