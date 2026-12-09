@@ -46,6 +46,7 @@ Other scripts (see `package.json`):
 | `npm run preview`             | Preview the production build                                                     |
 | `npm run screenshots`         | Regenerate the full-page screenshots locally                                     |
 | `npm run screenshots:install` | Download the Playwright Chromium build needed by screenshots (once)              |
+| `npm run docs:check`          | Verify every component and view folder has a README                              |
 | `npm run create`              | Scaffold a new component (see below)                                             |
 | `npm run copy:export`         | Regenerate `copy-review.md` from the source catalogs                             |
 | `npm run copy:import`         | Apply edits from `copy-review.md` back to the source                             |
@@ -257,8 +258,12 @@ When adding a token that JS must read, prefer a dedicated indirection token
 - **Path alias:** `@/` maps to `src/` (configured in both `vite.config.ts` and
   `tsconfig.app.json`). Always import via `@/...`.
 - **Component structure:** one folder per component under `src/components/`
-  with a `ComponentName.tsx`, `ComponentName.css`, and a barrel `index.ts`
-  (`export { default } from './ComponentName.tsx'`). Views follow the same shape.
+  with a `ComponentName.tsx`, `ComponentName.css`, a `README.md`, and a barrel
+  `index.ts` (`export { default } from './ComponentName.tsx'`). Views follow the
+  same shape.
+- **Component docs:** keep each component/view README short: purpose, public
+  props, usage, and any context or accessibility notes. Update it when the API
+  or behavior changes; `npm run docs:check` verifies the files exist.
 - **CSS naming:** BEM-ish — `.Component`, `.Component__element`,
   `.Component--modifier`. Co-located CSS files use PostCSS-style nesting.
 - **Component styling across files:** when a view or parent needs to restyle a
@@ -280,12 +285,14 @@ When adding a token that JS must read, prefer a dedicated indirection token
 npm run create -- --component=MyComponent
 ```
 
-This scaffolds `src/components/MyComponent/{MyComponent.tsx,MyComponent.css,index.ts}`.
-Fill in the implementation, then import it as `@/components/MyComponent`.
+This scaffolds `src/components/MyComponent/{MyComponent.tsx,MyComponent.css,README.md,index.ts}`.
+Fill in the implementation and README, then import it as
+`@/components/MyComponent`.
 
 ### A new page (window)
 
-1. Create `src/views/MyView/MyView.tsx` (+ `index.ts`) rendering a `<Window>`.
+1. Create `src/views/MyView/MyView.tsx` (+ `index.ts`, `README.md`) rendering a
+   `<Window>`.
 2. Use `useRandomWindowPosition(width, height)` for the initial position and
    pass the result as `top`/`left` to `<Window>`.
 3. Register the route in `src/App.tsx` under the `DesktopLayout` route.
@@ -308,6 +315,7 @@ Add an entry to `WALLPAPER_THEMES` in
 ```bash
 npm run format:check
 npm run lint
+npm run docs:check
 npm run build   # includes tsc -b type-check
 ```
 

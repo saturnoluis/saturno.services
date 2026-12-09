@@ -20,8 +20,11 @@ the commit-msg hook.
 
 - Use the `@/` path alias (maps to `src/`) for all imports.
 - One folder per component under `src/components/` with a `ComponentName.tsx`,
-  `ComponentName.css`, and a barrel `index.ts`
+  `ComponentName.css`, a `README.md`, and a barrel `index.ts`
   (`export { default } from './ComponentName.tsx'`). Views follow the same shape.
+- Keep each component/view README short: purpose, public props, usage, and any
+  context or accessibility notes. Update it when the API or behavior changes;
+  `npm run docs:check` verifies the files exist.
 - CSS naming is BEM-ish: `.Component`, `.Component__element`,
   `.Component--modifier`. Co-located CSS files use PostCSS-style nesting.
 - Style shared components from a view or parent by passing a BEM element class
@@ -67,6 +70,7 @@ the commit-msg hook.
 ```bash
 npm run format:check
 npm run lint
+npm run docs:check
 npm run build   # includes tsc -b type-check
 ```
 

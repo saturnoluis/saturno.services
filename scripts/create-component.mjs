@@ -55,6 +55,30 @@ const css = (name) => `.${name} {
 const index = (name) => `export { default } from './${name}.tsx';
 `;
 
+const readme = (name) =>
+	[
+		`# ${name}`,
+		'',
+		"Describe the component's purpose and when to use it.",
+		'',
+		'## Props',
+		'',
+		'| Prop | Type | Default | Description |',
+		'| --- | --- | --- | --- |',
+		'| `children` | `ReactNode` | — | Content rendered inside the component. |',
+		'',
+		'## Usage',
+		'',
+		'```tsx',
+		`<${name}>Content</${name}>`,
+		'```',
+		'',
+		'## Notes',
+		'',
+		'- Add implementation notes here.',
+		'',
+	].join('\n');
+
 const rawName = readComponentArg(process.argv.slice(2));
 
 if (!rawName) {
@@ -79,6 +103,7 @@ if (existsSync(folder)) {
 const files = {
 	[`${name}.tsx`]: tsx(name),
 	[`${name}.css`]: css(name),
+	'README.md': readme(name),
 	'index.ts': index(name),
 };
 

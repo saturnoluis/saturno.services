@@ -1,0 +1,35 @@
+# ContactView
+
+Lead capture and direct-contact page.
+
+## Purpose
+
+Make it easy for a potential client to start a conversation. This is a
+high-priority business page, so prioritize clarity, trust, and a clean
+professional presentation over playful effects.
+
+## Route
+
+`/contact`
+
+## Composition
+
+- Single `Window` with a randomly positioned starting point.
+- Intro copy, "before we start" checklist, email/WhatsApp actions, and response
+  expectations.
+- Footer with LinkedIn, GitHub, Instagram, and copy-email actions.
+- Uses `Window`, `Content`, `Fieldset`, `Button`, `useRandomWindowPosition`, and
+  `usePageTitle`.
+
+## Source
+
+- [ContactView.tsx](./ContactView.tsx)
+- [ContactView.css](./ContactView.css)
+- [Screenshots](../../../docs/screenshots/README.md)
+
+## Notes
+
+- The email and WhatsApp values are constants at the top of the view; update
+  them in one place if they change.
+- The clipboard action shows a temporary "Copied!" state.
+- Keep the copy direct and the layout uncluttered.
