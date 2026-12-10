@@ -88,6 +88,8 @@ const PANELS: Panel[] = [
 		],
 		fieldsetLabelKey: 'services.panel3.fieldsetLabel',
 		fieldsetBodyKey: 'services.panel3.fieldsetBody',
+		portfolioLinkKey: 'services.panel3.cta',
+		portfolioHref: '/contact',
 	},
 ];
 

@@ -215,6 +215,7 @@ export const en: MessageCatalog = {
 	'services.panel3.fieldsetLabel': 'Ideal for',
 	'services.panel3.fieldsetBody':
 		'Small businesses, independent professionals, and operations teams looking to clear a specific bottleneck.',
+	'services.panel3.cta': 'Talk about your project →',
 
 	'portfolio.title': 'Portfolio',
 	'portfolio.subtitle': 'Real projects, production code, and shipped work.',

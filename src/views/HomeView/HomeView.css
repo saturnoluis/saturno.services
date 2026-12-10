@@ -190,6 +190,7 @@
 .HomeView__service-card-body {
 	display: flex;
 	flex-direction: column;
+	height: 100%;
 	gap: var(--size-4);
 	padding: var(--size-3);
 	justify-content: space-between;

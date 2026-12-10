@@ -218,6 +218,7 @@ export const es: MessageCatalog = {
 	'services.panel3.fieldsetLabel': 'Ideal para',
 	'services.panel3.fieldsetBody':
 		'Pequeños comercios, profesionales independientes y equipos operativos que necesitan resolver un cuello de botella puntual.',
+	'services.panel3.cta': 'Hablemos de tu proyecto →',
 
 	'portfolio.title': 'Portafolio',
 	'portfolio.subtitle':
