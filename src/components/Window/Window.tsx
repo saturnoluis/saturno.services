@@ -268,6 +268,7 @@ export default function Window({
 											key={`${label}-${index}`}
 											to={action}
 											title={controlTitle}
+											aria-label={controlTitle}
 										>
 											{label}
 										</Button>
@@ -276,6 +277,7 @@ export default function Window({
 											key={`${label}-${index}`}
 											onClick={action}
 											title={controlTitle}
+											aria-label={controlTitle}
 										>
 											{label}
 										</Button>

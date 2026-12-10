@@ -28,6 +28,8 @@ export const en: MessageCatalog = {
 
 	'about.title': 'About me',
 	'about.help': 'Help',
+	'about.helpBody':
+		'This window works like a desktop app: drag the title bar to move it, resize from the edges, and use ✖ to return home. The Menu button jumps to any page.',
 	'about.close': 'Close',
 	'about.imageAlt': 'Pixel-art illustration of Luis Saturno and his dog Napo',
 	'about.greeting': 'Hi, I’m Luis Saturno',
@@ -51,6 +53,8 @@ export const en: MessageCatalog = {
 
 	'contact.title': 'Contact',
 	'contact.help': 'Help',
+	'contact.helpBody':
+		'Reach me by email or WhatsApp. I read every message and reply within 24–48 business hours. If your mail app is not set up, use "Copy email".',
 	'contact.close': 'Close',
 	'contact.hero.body':
 		'Have a project in mind or looking to reinforce your engineering team? Write to me directly at',
@@ -77,6 +81,8 @@ export const en: MessageCatalog = {
 
 	'editor.title': 'Wallpaper Editor',
 	'editor.help': 'Help',
+	'editor.helpBody':
+		'Tune the wallpaper with these controls. Changing the four colors re-themes the entire site instantly. Use "Download wallpaper" to export it at the chosen size.',
 	'editor.close': 'Close',
 
 	'home.hero.windowTitle': 'Luis Saturno - Home',

@@ -1,6 +1,7 @@
 import { useLayoutEffect, useRef, useState } from 'react';
 import Columns from '@/components/Columns';
 import Content from '@/components/Content';
+import Help from '@/components/Help';
 import Stack from '@/components/Stack';
 import Window from '@/components/Window';
 import { remToPx } from '@/lib/length';
@@ -25,6 +26,7 @@ export default function WallpaperEditorView() {
 	usePageTitle(t('editor.title'));
 	const previewRef = useRef<HTMLDivElement>(null);
 	const [stacked, setStacked] = useState(false);
+	const [helpOpen, setHelpOpen] = useState(false);
 
 	useLayoutEffect(() => {
 		const element = previewRef.current;
@@ -44,49 +46,59 @@ export default function WallpaperEditorView() {
 	}, []);
 
 	return (
-		<Window
-			width={WINDOW_WIDTH}
-			height={WINDOW_HEIGHT}
-			top={position.top}
-			left={position.left}
-			title={t('editor.title')}
-			controls={[
-				{
-					label: '?',
-					title: t('editor.help'),
-					action: () => console.log('help'),
-				},
-				{ label: '✖', title: t('editor.close'), action: '/' },
-			]}
-		>
-			<Stack>
-				<Content overflowY='auto'>
-					<div
-						ref={previewRef}
-						className='WallpaperEditorView__preview'
-					>
-						<Columns
-							columns={2}
+		<>
+			<Window
+				width={WINDOW_WIDTH}
+				height={WINDOW_HEIGHT}
+				top={position.top}
+				left={position.left}
+				title={t('editor.title')}
+				controls={[
+					{
+						label: '?',
+						title: t('editor.help'),
+						action: () => setHelpOpen(true),
+					},
+					{ label: '✖', title: t('editor.close'), action: '/' },
+				]}
+			>
+				<Stack>
+					<Content overflowY='auto'>
+						<div
+							ref={previewRef}
+							className='WallpaperEditorView__preview'
+						>
+							<Columns
+								columns={2}
+								minWidth={EDITOR_COLUMN_MIN_WIDTH}
+								gap={EDITOR_COLUMN_GAP}
+							>
+								<WallpaperPreview />
+								{!stacked && <WallpaperStyle />}
+							</Columns>
+						</div>
+					</Content>
+					<Content overflowY='auto'>
+						{stacked && (
+							<div className='WallpaperEditorView__style'>
+								<WallpaperStyle />
+							</div>
+						)}
+						<WallpaperEditor
 							minWidth={EDITOR_COLUMN_MIN_WIDTH}
 							gap={EDITOR_COLUMN_GAP}
-						>
-							<WallpaperPreview />
-							{!stacked && <WallpaperStyle />}
-						</Columns>
-					</div>
-				</Content>
-				<Content overflowY='auto'>
-					{stacked && (
-						<div className='WallpaperEditorView__style'>
-							<WallpaperStyle />
-						</div>
-					)}
-					<WallpaperEditor
-						minWidth={EDITOR_COLUMN_MIN_WIDTH}
-						gap={EDITOR_COLUMN_GAP}
-					/>
-				</Content>
-			</Stack>
-		</Window>
+						/>
+					</Content>
+				</Stack>
+			</Window>
+			<Help
+				open={helpOpen}
+				title={t('editor.help')}
+				closeLabel={t('editor.close')}
+				onClose={() => setHelpOpen(false)}
+			>
+				<p>{t('editor.helpBody')}</p>
+			</Help>
+		</>
 	);
 }
