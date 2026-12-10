@@ -31,3 +31,9 @@
 .Desktop--scrollable .Desktop__content::-webkit-scrollbar {
 	width: var(--size-scrollbar);
 }
+
+@media (prefers-reduced-motion: reduce) {
+	.Desktop--scrollable .Desktop__content {
+		scroll-behavior: auto;
+	}
+}

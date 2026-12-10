@@ -434,3 +434,9 @@
 		margin-top: calc(-1 * var(--size-5) * 1.4);
 	}
 }
+
+@media (prefers-reduced-motion: reduce) {
+	.HomeView__contact-window {
+		transform: none;
+	}
+}
