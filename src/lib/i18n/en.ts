@@ -241,7 +241,8 @@ export const en: MessageCatalog = {
 	'portfolio.p1.item3.body':
 		'Working directly with the engineering and product team in Berlin under agile workflows and continuous delivery.',
 	'portfolio.p1.fieldsetLabel': 'Testimonial',
-	'portfolio.p1.quote': '"Space reserved for reverse.fashion testimonial"',
+	'portfolio.p1.quote':
+		'"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."',
 	'portfolio.p1.author': '— Engineering / Product Team, reverse.fashion',
 
 	'portfolio.p2.name': 'The Latin Bros',
@@ -265,7 +266,8 @@ export const en: MessageCatalog = {
 		'Automated static build pipeline with minified CSS and full SEO/Open Graph metadata.',
 	'portfolio.p2.visit': '↗ Visit thelatinbros.com',
 	'portfolio.p2.fieldsetLabel': 'Testimonial',
-	'portfolio.p2.quote': '"Space reserved for The Latin Bros testimonial"',
+	'portfolio.p2.quote':
+		'"Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."',
 	'portfolio.p2.author': '— Founders, The Latin Bros',
 
 	'portfolio.p3.name': 'Dulce Ilustra',
