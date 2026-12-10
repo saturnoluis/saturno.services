@@ -91,17 +91,8 @@ export default function MainMenu({ open, onClose }: MainMenuProps) {
 					.services
 				</span>
 			</div>
-			<nav
-				className='MainMenu__nav'
-				role='menu'
-				aria-label={t('menu.aria')}
-			>
-				<Link
-					className='MainMenu__link'
-					role='menuitem'
-					to='/'
-					onClick={onClose}
-				>
+			<nav className='MainMenu__nav' aria-label={t('menu.aria')}>
+				<Link className='MainMenu__link' to='/' onClick={onClose}>
 					<img
 						className='MainMenu__link-icon'
 						src='/images/ss_home.jpg'
@@ -112,12 +103,7 @@ export default function MainMenu({ open, onClose }: MainMenuProps) {
 						<p>{t('menu.home.description')}</p>
 					</div>
 				</Link>
-				<Link
-					className='MainMenu__link'
-					role='menuitem'
-					to='/about-me'
-					onClick={onClose}
-				>
+				<Link className='MainMenu__link' to='/about-me' onClick={onClose}>
 					<img
 						className='MainMenu__link-icon'
 						src='/images/ss_about_me.jpg'
@@ -128,12 +114,7 @@ export default function MainMenu({ open, onClose }: MainMenuProps) {
 						<p>{t('menu.about.description')}</p>
 					</div>
 				</Link>
-				<Link
-					className='MainMenu__link'
-					role='menuitem'
-					to='/services'
-					onClick={onClose}
-				>
+				<Link className='MainMenu__link' to='/services' onClick={onClose}>
 					<img
 						className='MainMenu__link-icon'
 						src='/images/ss_controls.jpg'
@@ -146,7 +127,6 @@ export default function MainMenu({ open, onClose }: MainMenuProps) {
 				</Link>
 				<Link
 					className='MainMenu__link'
-					role='menuitem'
 					to='/portfolio'
 					onClick={onClose}
 				>
@@ -160,12 +140,7 @@ export default function MainMenu({ open, onClose }: MainMenuProps) {
 						<p>{t('menu.portfolio.description')}</p>
 					</div>
 				</Link>
-				<Link
-					className='MainMenu__link'
-					role='menuitem'
-					to='/contact'
-					onClick={onClose}
-				>
+				<Link className='MainMenu__link' to='/contact' onClick={onClose}>
 					<img
 						className='MainMenu__link-icon'
 						src='/images/ss_napo_calling.jpg'
@@ -178,7 +153,6 @@ export default function MainMenu({ open, onClose }: MainMenuProps) {
 				</Link>
 				<Link
 					className='MainMenu__link'
-					role='menuitem'
 					to='/wallpaper-editor'
 					onClick={onClose}
 				>

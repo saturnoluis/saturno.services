@@ -9,7 +9,7 @@
 		100dvh - var(--size-taskbar) - var(--size-footer) - var(--size-2) * 2
 	);
 	z-index: 99;
-	overflow-y: auto;
+	overflow: hidden;
 	user-select: none;
 
 	padding: var(--size-1);
@@ -53,6 +53,8 @@
 	flex-direction: column;
 	flex: 1;
 	min-width: 0;
+	min-height: 0;
+	overflow-y: auto;
 	gap: var(--size-3);
 
 	padding: var(--size-3);
@@ -139,18 +141,6 @@
 	}
 }
 
-@media (max-width: 400px) {
-	.MainMenu__link {
-		height: calc(var(--size-6) * 0.85);
-	}
-
-	.MainMenu__link-description span {
-		font-size: var(--font-size-3);
-	}
-
-	.MainMenu__link-description p {
-		text-align: left;
-		hyphens: none;
-		line-height: 1.25;
-	}
+.MainMenu--compact .MainMenu__link-description p {
+	display: none;
 }

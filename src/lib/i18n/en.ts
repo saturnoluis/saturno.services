@@ -16,17 +16,17 @@ export const en: MessageCatalog = {
 
 	'menu.aria': 'Main menu',
 	'menu.home.title': 'Home',
-	'menu.home.description': 'Back to the start 🏠',
+	'menu.home.description': 'Back to the start',
 	'menu.about.title': 'About me',
-	'menu.about.description': 'My story, stack, and a dog named Napo 🐾',
+	'menu.about.description': 'My background, stack, and how I work',
 	'menu.editor.title': 'Wallpaper editor',
-	'menu.editor.description': 'Design and download your own wallpaper 🎨',
+	'menu.editor.description': 'Design and download your own wallpaper',
 	'menu.contact.title': 'Contact',
-	'menu.contact.description': "Let's get in touch 👋",
+	'menu.contact.description': "Let's get in touch",
 	'menu.services.title': 'Services',
-	'menu.services.description': 'How we can work together 🛠️',
+	'menu.services.description': 'How we can work together',
 	'menu.portfolio.title': 'Portfolio',
-	'menu.portfolio.description': 'Real projects and production work 🚀',
+	'menu.portfolio.description': 'Real projects and production work',
 
 	'footer.signature': 'Luis Saturno · Barcelona',
 

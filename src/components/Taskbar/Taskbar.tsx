@@ -27,7 +27,6 @@ export default function Taskbar({ menuOpen, onMenuClick }: TaskbarProps) {
 				active={menuOpen}
 				icon='saturn'
 				onClick={onMenuClick}
-				aria-haspopup='menu'
 				aria-expanded={menuOpen}
 				data-menu-toggle
 			>
