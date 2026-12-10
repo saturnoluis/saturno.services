@@ -12,7 +12,7 @@
 
 .Columns__content > * {
 	flex: 1 1 var(--columns-basis, var(--size-column-min));
-	min-width: var(--size-column-min);
+	min-width: min(100%, var(--columns-basis, var(--size-column-min)));
 }
 
 .Columns[data-stacked] {
