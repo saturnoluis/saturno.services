@@ -7,6 +7,8 @@ export const es: MessageCatalog = {
 	'taskbar.aria': 'Navegación del sitio',
 	'taskbar.menu': 'Menú',
 	'taskbar.toggleTheme': 'Cambiar tema',
+	'taskbar.switchToEnglish': 'Cambiar a inglés',
+	'taskbar.switchToSpanish': 'Cambiar a español',
 
 	'menu.aria': 'Menú principal',
 	'menu.home.title': 'Inicio',

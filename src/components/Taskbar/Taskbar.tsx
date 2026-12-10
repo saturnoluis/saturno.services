@@ -12,7 +12,7 @@ interface TaskbarProps {
 export default function Taskbar({ menuOpen, onMenuClick }: TaskbarProps) {
 	const { scrollable } = useDesktopMode();
 	const { theme, toggleTheme } = useTheme();
-	const { t } = useI18n();
+	const { locale, setLocale, t } = useI18n();
 
 	return (
 		<div
@@ -34,15 +34,31 @@ export default function Taskbar({ menuOpen, onMenuClick }: TaskbarProps) {
 				{t('taskbar.menu')}
 			</Button>
 
-			<Button
-				className='Taskbar__theme-button'
-				height='90%'
-				width='var(--size-5)'
-				onClick={toggleTheme}
-				aria-label={t('taskbar.toggleTheme')}
-			>
-				{theme === 'dark' ? '☾' : '☀'}
-			</Button>
+			<div className='Taskbar__actions'>
+				<Button
+					className='Taskbar__language-button'
+					height='90%'
+					width='auto'
+					onClick={() => setLocale(locale === 'es' ? 'en' : 'es')}
+					aria-label={t(
+						locale === 'es'
+							? 'taskbar.switchToEnglish'
+							: 'taskbar.switchToSpanish',
+					)}
+				>
+					{locale.toUpperCase()}
+				</Button>
+
+				<Button
+					className='Taskbar__theme-button'
+					height='90%'
+					width='var(--size-5)'
+					onClick={toggleTheme}
+					aria-label={t('taskbar.toggleTheme')}
+				>
+					{theme === 'dark' ? '☾' : '☀'}
+				</Button>
+			</div>
 		</div>
 	);
 }

@@ -18,5 +18,6 @@ Top toolbar with the main menu toggle and theme switch.
 ## Notes
 
 - Reads `DesktopMode` to become sticky in scrollable website mode.
-- Reads `Theme` and `I18n` for the theme toggle and labels.
+- Reads `Theme` and `I18n` for the theme and language toggles and labels.
+- The language button shows the active locale and switches between ES and EN.
 - Uses the `--size-taskbar` design token for its height.

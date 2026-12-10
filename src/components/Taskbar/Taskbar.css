@@ -34,6 +34,20 @@
 	text-shadow: var(--size-1) var(--size-1) var(--color-text-emboss);
 }
 
+.Taskbar__actions {
+	display: flex;
+	align-items: center;
+	gap: var(--size-2);
+}
+
+.Taskbar__language-button {
+	padding: 0 var(--size-2);
+	font-family: var(--font-title);
+	font-size: var(--font-size-3);
+	color: var(--color-text);
+	text-shadow: var(--size-1) var(--size-1) var(--color-text-emboss);
+}
+
 .Taskbar__theme-button {
 	font-family: var(--font-title);
 	font-size: var(--font-size-3);

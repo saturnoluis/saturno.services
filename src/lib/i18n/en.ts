@@ -2,11 +2,13 @@ import type { MessageCatalog } from './catalog.ts';
 
 export const en: MessageCatalog = {
 	'site.name': 'Luis Saturno',
-	'site.title': 'Luis Saturno — Web Solutions',
+	'site.title': 'Luis Saturno - Web Solutions',
 
 	'taskbar.aria': 'Site navigation',
 	'taskbar.menu': 'Menu',
 	'taskbar.toggleTheme': 'Toggle theme',
+	'taskbar.switchToEnglish': 'Switch to English',
+	'taskbar.switchToSpanish': 'Switch to Spanish',
 
 	'menu.aria': 'Main menu',
 	'menu.home.title': 'Home',
@@ -32,7 +34,7 @@ export const en: MessageCatalog = {
 	'about.subtitle':
 		'Senior Frontend Developer, Computer Engineer, and Graphic Designer in Barcelona.',
 	'about.body.1':
-		'For over 10 years, I’ve built digital products remotely for startups and tech companies across Latin America, Europe, and the US—from e-commerce and finance platforms to AI-powered automation tools.',
+		'For over 10 years, I’ve built digital products remotely for startups and tech companies across Latin America, Europe, and the US, from e-commerce and finance platforms to AI-powered automation tools.',
 	'about.body.2':
 		'My background combines Computer Engineering and Graphic Design. That’s why I care just as much about clean architecture under the hood as I do about an interface feeling fast, intuitive, and pleasant to use.',
 	'about.body.3':
@@ -55,7 +57,7 @@ export const en: MessageCatalog = {
 	'contact.hero.emailEmoji': '👋',
 	'contact.before.title': 'To get started faster',
 	'contact.before.body':
-		'No need for a formal spec sheet—just send a few lines covering:',
+		'No need for a formal spec sheet; just send a few lines covering:',
 	'contact.before.item1':
 		'What you want to build or solve (a website, team support, an automation, or consulting).',
 	'contact.before.item2':
@@ -88,7 +90,7 @@ export const en: MessageCatalog = {
 
 	'home.services.title': 'What I do',
 	'home.services.body':
-		'Direct collaboration—no middlemen, no agency overhead. Whether joining your engineering team or building a custom tool from scratch, I deliver clean code and clear results.',
+		'Direct collaboration: no middlemen, no agency overhead. Whether joining your engineering team or building a custom tool from scratch, I deliver clean code and clear results.',
 	'home.services.infoTitle': 'Best for...',
 	'home.services.card1.title': 'Frontend for Teams',
 	'home.services.card1.body':
@@ -97,7 +99,7 @@ export const en: MessageCatalog = {
 		'Startups and product teams needing immediate senior execution and strong UI judgment.',
 	'home.services.card2.title': 'Custom Websites',
 	'home.services.card2.body':
-		'End-to-end design, development, and deployment of fast, responsive websites built on modern web standards—no heavy templates.',
+		'End-to-end design, development, and deployment of fast, responsive websites built on modern web standards, with no heavy templates.',
 	'home.services.card2.info':
 		'Freelancers, studios, and small businesses wanting a sharp, ownable online presence.',
 	'home.services.card3.title': 'Tools & Automation',
@@ -111,7 +113,7 @@ export const en: MessageCatalog = {
 	'home.sales.windowTitle': 'How I work',
 	'home.sales.title': 'Open-book process, real-world results',
 	'home.sales.body':
-		'As a registered freelancer in Spain, I work under a strict open-book model: you deal directly with the person writing the code, and every domain, server, or external tool is registered in your name at cost—no markups, no lock-in. Want to see how that looks in practice?',
+		'As a registered freelancer in Spain, I work under a strict open-book model: you deal directly with the person writing the code, and every domain, server, or external tool is registered in your name at cost, with no markups and no lock-in. Want to see how that looks in practice?',
 	'home.sales.cta': 'See my portfolio',
 	'home.sales.imageAlt': 'Pixel-art illustration representing my portfolio',
 
@@ -130,11 +132,11 @@ export const en: MessageCatalog = {
 		'Hands-on experience with AI integrations, computer vision, and real-time data turned into clear user workflows.',
 	'home.experience.3.title': 'Code + Visual Craft',
 	'home.experience.3.body':
-		'Dual training in Computer Engineering and Graphic Design—performance, accessibility, and visual polish from day one.',
+		'Dual training in Computer Engineering and Graphic Design: performance, accessibility, and visual polish from day one.',
 
 	'services.title': 'Services',
 	'services.subtitle':
-		'Three ways we can work together—always with direct communication, clean code, and zero hidden agendas.',
+		'Three ways we can work together, always with direct communication, clean code, and zero hidden agendas.',
 	'services.help': 'Help',
 	'services.close': 'Close',
 	'services.imageAlt': 'Pixel-art illustration for this service',
@@ -153,7 +155,7 @@ export const en: MessageCatalog = {
 
 	'services.panel1.title': 'Senior Frontend Development (Staff Augmentation)',
 	'services.panel1.intro':
-		'I join your product or engineering team as another senior developer—bringing immediate execution and architectural judgment without traditional hiring friction.',
+		'I join your product or engineering team as another senior developer, bringing immediate execution and architectural judgment without traditional hiring friction.',
 	'services.panel1.listTitle': 'Where I contribute:',
 	'services.panel1.item1.title': 'Product engineering & complex UIs',
 	'services.panel1.item1.body':
@@ -171,17 +173,17 @@ export const en: MessageCatalog = {
 
 	'services.panel2.title': 'Web Design, Development, and Deployment',
 	'services.panel2.intro':
-		'I handle the full lifecycle of your web presence—combining visual and interface design with custom code so you get a fast, ownable site.',
+		'I handle the full lifecycle of your web presence, combining visual and interface design with custom code so you get a fast, ownable site.',
 	'services.panel2.listTitle': "What's included:",
 	'services.panel2.item1.title': 'Clear, functional UI/UX',
 	'services.panel2.item1.body':
 		'Clean layouts built so visitors immediately understand what you offer and how to reach you, across mobile and desktop.',
 	'services.panel2.item2.title': 'Lean, dependency-free code',
 	'services.panel2.item2.body':
-		'Sites built on modern web standards that load fast and rank well—free from bloated templates or third-party platform lock-in.',
+		'Sites built on modern web standards that load fast and rank well, free from bloated templates or third-party platform lock-in.',
 	'services.panel2.item3.title': 'Open-book deployment & hosting',
 	'services.panel2.item3.body':
-		'I configure your domain, SSL certificates, and server directly in your name with the provider that best fits your budget—zero hidden markups.',
+		'I configure your domain, SSL certificates, and server directly in your name with the provider that best fits your budget, with zero hidden markups.',
 	'services.panel2.fieldsetLabel': 'Ideal for',
 	'services.panel2.fieldsetBody':
 		'Freelancers, creative studios, and small businesses looking to launch or overhaul their website end to end.',
@@ -243,7 +245,7 @@ export const en: MessageCatalog = {
 	'portfolio.p1.fieldsetLabel': 'Testimonial',
 	'portfolio.p1.quote':
 		'"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."',
-	'portfolio.p1.author': '— Engineering / Product Team, reverse.fashion',
+	'portfolio.p1.author': '- Engineering / Product Team, reverse.fashion',
 
 	'portfolio.p2.name': 'The Latin Bros',
 	'portfolio.p2.meta': 'London, UK · Custom commercial website',
@@ -268,18 +270,18 @@ export const en: MessageCatalog = {
 	'portfolio.p2.fieldsetLabel': 'Testimonial',
 	'portfolio.p2.quote':
 		'"Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."',
-	'portfolio.p2.author': '— Founders, The Latin Bros',
+	'portfolio.p2.author': '- Founders, The Latin Bros',
 
 	'portfolio.p3.name': 'Dulce Ilustra',
 	'portfolio.p3.meta': 'Barcelona, Spain · Editorial art catalog',
 	'portfolio.p3.summary':
-		'An editorial online catalog showcasing illustration, oil painting, and comics—designed like a printed art book where English and Spanish sit side by side.',
+		'An editorial online catalog showcasing illustration, oil painting, and comics, designed like a printed art book where English and Spanish sit side by side.',
 	'portfolio.p3.item1.title': 'Curated gallery with fluid navigation',
 	'portfolio.p3.item1.body':
 		'Organized by discipline with a native modal lightbox, keyboard/swipe next-previous controls, and shareable direct links for every piece.',
 	'portfolio.p3.item2.title': 'Side-by-side bilingual layout',
 	'portfolio.p3.item2.body':
-		'Instead of hiding translations behind a language toggle, both languages stay visible simultaneously—keeping the site lightweight and faithful to a real exhibition catalog.',
+		'Instead of hiding translations behind a language toggle, both languages stay visible simultaneously, keeping the site lightweight and faithful to a real exhibition catalog.',
 	'portfolio.p3.detail1':
 		'Smart link prefetching that preloads the gallery on startup and individual artworks on hover or touch for instant transitions.',
 	'portfolio.p3.detail2':
