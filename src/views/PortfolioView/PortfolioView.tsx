@@ -186,6 +186,9 @@ export default function PortfolioView() {
 							name={item.icon}
 							className='PortfolioView__tab-icon'
 						/>
+						<span className='PortfolioView__tab-label'>
+							{t(item.labelKey)}
+						</span>
 					</a>
 				))}
 			</nav>

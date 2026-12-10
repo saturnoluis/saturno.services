@@ -139,6 +139,9 @@ export default function ServicesView() {
 							name={item.icon}
 							className='ServicesView__tab-icon'
 						/>
+						<span className='ServicesView__tab-label'>
+							{t(item.labelKey)}
+						</span>
 					</a>
 				))}
 			</nav>

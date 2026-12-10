@@ -354,6 +354,10 @@
 		height: var(--tabs-icon-size);
 	}
 
+	.PortfolioView__tab-label {
+		white-space: nowrap;
+	}
+
 	.PortfolioView__section {
 		scroll-margin-top: calc(
 			var(--size-taskbar) + var(--size-2) + var(--portfolio-tabs-height)

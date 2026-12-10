@@ -321,6 +321,10 @@
 		height: var(--tabs-icon-size);
 	}
 
+	.ServicesView__tab-label {
+		white-space: nowrap;
+	}
+
 	.ServicesView__panel {
 		scroll-margin-top: calc(
 			var(--size-taskbar) + var(--size-2) + var(--services-tabs-height)
