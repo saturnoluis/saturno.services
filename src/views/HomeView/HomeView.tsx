@@ -61,7 +61,9 @@ export default function HomeView() {
 			<section className='HomeView__services'>
 				<div className='HomeView__services-container'>
 					<Content variant='plain' overflowY='auto'>
-						<h1>{t('home.services.title')}</h1>
+						<h2 className='HomeView__services-title'>
+							{t('home.services.title')}
+						</h2>
 						<p className='HomeView__services-subtitle'>
 							{t('home.services.body')}
 						</p>
@@ -132,7 +134,7 @@ export default function HomeView() {
 					className='HomeView__sales-window'
 				>
 					<Content variant='sunken'>
-						<h1>{t('home.sales.title')}</h1>
+						<h2>{t('home.sales.title')}</h2>
 						<p>
 							<img
 								src='/images/ss_goals.jpg'
@@ -151,7 +153,9 @@ export default function HomeView() {
 			<section className='HomeView__experience'>
 				<div className='HomeView__experience-panel'>
 					<div className='HomeView__experience-columns'>
-						<h1>{t('home.experience.title')}</h1>
+						<h2 className='HomeView__experience-heading'>
+							{t('home.experience.title')}
+						</h2>
 						<Columns columns={3} minWidth='16rem' gap={32} divided>
 							{EXPERIENCE_KEYS.map((id) => (
 								<div
@@ -175,7 +179,7 @@ export default function HomeView() {
 				>
 					<Content variant='sunken'>
 						<div className='HomeView__contact-window-content'>
-							<h1>{t('home.contact.h1')}</h1>
+							<h2>{t('home.contact.h1')}</h2>
 							<p>{t('home.contact.body')}</p>
 							<Button to='/contact' icon='envelope' size='large'>
 								{t('home.contact.cta')}

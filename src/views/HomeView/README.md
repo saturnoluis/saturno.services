@@ -31,5 +31,6 @@ important marketing surface, so keep it polished and professional.
 ## Notes
 
 - Registers itself as scrollable on mount and clears that state on unmount.
+- Uses a single `<h1>` for the hero; every later section title is an `<h2>`.
 - Links use the stable service hash ids `staff-augmentation`,
   `desarrollo-web`, and `soluciones-digitales`.

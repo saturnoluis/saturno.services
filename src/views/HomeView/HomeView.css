@@ -150,7 +150,7 @@
 	font-size: var(--font-size-4);
 }
 
-.HomeView__services-container h1 {
+.HomeView__services-title {
 	margin-bottom: var(--size-3);
 	font-weight: normal;
 	font-size: var(--font-size-extra);
@@ -158,7 +158,7 @@
 	text-shadow: var(--size-1) var(--size-1) var(--color-text-emboss);
 }
 
-.HomeView__services-container h2 {
+.HomeView__service-card-body h2 {
 	font-weight: normal;
 	font-size: var(--font-size-6);
 	font-family: var(--font-title);
@@ -176,7 +176,7 @@
 }
 
 @media (max-width: 360px) {
-	.HomeView__services-container h1 {
+	.HomeView__services-title {
 		font-size: var(--font-size-7);
 	}
 	.HomeView__services-container .HomeView__services-subtitle {
@@ -200,7 +200,7 @@
 	max-width: var(--size-page-max);
 }
 
-.HomeView__sales h1 {
+.HomeView__sales h2 {
 	font-family: var(--font-title);
 	font-size: var(--font-size-7);
 	font-weight: normal;
@@ -283,6 +283,10 @@
 	max-width: var(--size-page-max);
 }
 
+.HomeView__experience-heading {
+	font-size: 2em;
+}
+
 .HomeView__experience-card {
 	display: flex;
 	flex-direction: column;
@@ -326,7 +330,7 @@
 	flex: 1;
 }
 
-.HomeView__contact-window h1 {
+.HomeView__contact-window h2 {
 	padding: 0 var(--size-4);
 	font-size: var(--font-size-7);
 	line-height: 1;
