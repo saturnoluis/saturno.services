@@ -3,6 +3,7 @@ import Window from '@/components/Window';
 import Button from '@/components/Button';
 import Content from '@/components/Content';
 import Columns from '@/components/Columns';
+import Icon from '@/components/Icon';
 import Information from '@/components/Information';
 import { useDesktopMode } from '@/state/DesktopMode';
 import { useI18n } from '@/state/I18n';
@@ -55,10 +56,20 @@ export default function HomeView() {
 						</Columns>
 					</Content>
 				</Window>
+				<a
+					className='HomeView__scroll-cue'
+					href='#services'
+					aria-label={t('home.scrollCue')}
+				>
+					<Icon
+						name='chevron-down'
+						className='HomeView__scroll-cue-icon'
+					/>
+				</a>
 			</section>
 
 			{/* ---- Services Section ------------------------------------------ */}
-			<section className='HomeView__services'>
+			<section id='services' className='HomeView__services'>
 				<div className='HomeView__services-container'>
 					<Content variant='plain' overflowY='auto'>
 						<h2 className='HomeView__services-title'>

@@ -93,6 +93,7 @@ export const en: MessageCatalog = {
 	'home.hero.body':
 		'I’m a Senior Frontend Developer and Computer Engineer in Barcelona. With 10+ years of experience and a background in graphic design, I partner with tech teams and small businesses to ship fast, maintainable, well-crafted software.',
 	'home.hero.cta': 'More about me',
+	'home.scrollCue': 'Scroll to see more',
 
 	'home.services.title': 'What I do',
 	'home.services.body':

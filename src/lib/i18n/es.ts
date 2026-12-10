@@ -93,6 +93,7 @@ export const es: MessageCatalog = {
 	'home.hero.body':
 		'Soy Desarrollador Frontend Senior e Ingeniero en Computación en Barcelona. Con más de 10 años de experiencia y formación en diseño gráfico, trabajo con equipos técnicos y pequeños negocios para crear software rápido, mantenible y bien diseñado.',
 	'home.hero.cta': 'Más sobre mí',
+	'home.scrollCue': 'Desplázate para ver más',
 
 	'home.services.title': 'Lo que hago',
 	'home.services.body':

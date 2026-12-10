@@ -31,6 +31,8 @@ important marketing surface, so keep it polished and professional.
 ## Notes
 
 - Registers itself as scrollable on mount and clears that state on unmount.
+- The hero uses a shorter height than later sections so the services section
+  peeks above the fold, with a chevron cue anchored to `#services`.
 - Uses a single `<h1>` for the hero; every later section title is an `<h2>`.
 - Links use the stable service hash ids `staff-augmentation`,
   `desarrollo-web`, and `soluciones-digitales`.

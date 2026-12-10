@@ -5,25 +5,78 @@
 	padding: 0;
 
 	--homeview-section-height: calc(99dvh - var(--size-taskbar));
+	--homeview-hero-height: calc(88dvh - var(--size-taskbar));
 }
 
 @media (max-width: 640px) {
 	.HomeView {
 		--homeview-section-height: calc(90dvh - var(--size-taskbar));
+		--homeview-hero-height: calc(82dvh - var(--size-taskbar));
 	}
 }
 
 /* ---- Hero Section ------------------------------------------------------------ */
 
 .HomeView__hero {
+	position: relative;
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
 	align-items: center;
 	width: 100%;
-	min-height: var(--homeview-section-height);
+	min-height: var(--homeview-hero-height);
 	padding: var(--size-3);
+	padding-bottom: calc(var(--size-6) + var(--size-3));
 	backdrop-filter: var(--strength-blur-normal);
+}
+
+.HomeView__scroll-cue {
+	position: absolute;
+	bottom: var(--size-3);
+	left: 50%;
+	transform: translateX(-50%);
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: var(--size-6);
+	height: var(--size-6);
+	color: var(--color-text);
+	background: var(--color-surface-secondary);
+	border: var(--border-width) solid var(--color-border-dark);
+	border-radius: var(--radius-1);
+	box-shadow: var(--shadow-emboss);
+}
+
+.HomeView__scroll-cue:hover {
+	color: var(--color-text-inverted);
+	background: var(--color-accent-muted);
+}
+
+.HomeView__scroll-cue:focus-visible {
+	outline: var(--outline-focus);
+	outline-offset: var(--outline-focus-offset);
+}
+
+.HomeView__scroll-cue-icon {
+	font-size: var(--font-size-4);
+	animation: HomeView-scroll-cue 1.6s ease-in-out infinite;
+}
+
+@keyframes HomeView-scroll-cue {
+	0%,
+	100% {
+		transform: translateY(0);
+	}
+
+	50% {
+		transform: translateY(var(--size-1));
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.HomeView__scroll-cue-icon {
+		animation: none;
+	}
 }
 
 .HomeView__hero-window {
@@ -72,7 +125,7 @@
 
 @media (max-width: 768px) {
 	.HomeView__hero {
-		padding-bottom: var(--size-5);
+		padding-bottom: calc(var(--size-6) + var(--size-3));
 	}
 
 	.HomeView__hero-content {
@@ -97,6 +150,16 @@
 	}
 }
 
+@media (max-width: 640px) {
+	.HomeView__hero {
+		padding-bottom: var(--size-3);
+	}
+
+	.HomeView__scroll-cue {
+		display: none;
+	}
+}
+
 /* ---- Services Section -------------------------------------------------------- */
 
 .HomeView__services {
@@ -107,6 +170,7 @@
 	width: 100%;
 	min-height: var(--homeview-section-height);
 	padding: var(--size-4) var(--size-4);
+	scroll-margin-top: calc(var(--size-taskbar) + var(--size-4));
 	background: linear-gradient(
 		to bottom,
 		oklch(from var(--color-reading-surface) l c h / 1),
