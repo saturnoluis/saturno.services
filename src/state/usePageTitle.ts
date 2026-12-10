@@ -7,7 +7,7 @@ export function usePageTitle(title?: string) {
 	const siteName = t('site.name');
 
 	useEffect(() => {
-		document.title = title ? `${title} — ${siteName}` : baseTitle;
+		document.title = title ? `${title} - ${siteName}` : baseTitle;
 		return () => {
 			document.title = baseTitle;
 		};

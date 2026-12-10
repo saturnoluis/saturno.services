@@ -29,6 +29,12 @@ their name at cost, without markups.
 Custom pixel-art illustrations are by Dulce Camacho (`@dulceilustra` ·
 `dulceilustra.com`).
 
+## Canonical URL
+
+The production origin is `https://saturno.services`. Use it for canonical URLs,
+Open Graph metadata, JSON-LD, `robots.txt`, and the sitemap. Per-route social
+previews require prerendering, which is not enabled yet.
+
 ## Tech stack
 
 | Layer       | Choice                                     |

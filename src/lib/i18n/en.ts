@@ -4,6 +4,10 @@ export const en: MessageCatalog = {
 	'site.name': 'Luis Saturno',
 	'site.title': 'Luis Saturno - Web Solutions',
 
+	'notFound.title': 'Page not found',
+	'notFound.body': "The page you're looking for doesn't exist or has moved.",
+	'notFound.cta': 'Back to home',
+
 	'taskbar.aria': 'Site navigation',
 	'taskbar.menu': 'Menu',
 	'taskbar.toggleTheme': 'Toggle theme',
@@ -57,7 +61,7 @@ export const en: MessageCatalog = {
 	'contact.scrollRegion': 'Contact content',
 	'contact.help': 'Help',
 	'contact.helpBody':
-		'Reach me by email or WhatsApp. I read every message and reply within 24–48 business hours. If your mail app is not set up, use "Copy email".',
+		'Reach me by email or WhatsApp. I read every message and reply within 24-48 business hours. If your mail app is not set up, use "Copy email".',
 	'contact.close': 'Close',
 	'contact.hero.body':
 		'Have a project in mind or looking to reinforce your engineering team? Write to me directly at',
@@ -74,7 +78,7 @@ export const en: MessageCatalog = {
 	'contact.before.servicesLink': 'services',
 	'contact.whatsapp': 'WhatsApp',
 	'contact.commitment.title': 'What happens next?',
-	'contact.commitment.lead': 'Typical reply time: 24–48 business hours',
+	'contact.commitment.lead': 'Typical reply time: 24-48 business hours',
 	'contact.commitment.body':
 		'I read every message myself and reply within 24 to 48 business hours. I’ll give you an honest take on whether I’m the right fit and, if so, suggest a quick call to map out next steps.',
 	'contact.copyEmail': 'Copy email',
@@ -149,7 +153,12 @@ export const en: MessageCatalog = {
 		'Three ways we can work together, always with direct communication, clean code, and zero hidden agendas.',
 	'services.help': 'Help',
 	'services.close': 'Close',
-	'services.imageAlt': 'Pixel-art illustration for this service',
+	'services.panel1.imageAlt':
+		'Pixel-art illustration of a group of people collaborating',
+	'services.panel2.imageAlt':
+		'Pixel-art illustration of a retro web browser on a desktop',
+	'services.panel3.imageAlt':
+		'Pixel-art illustration of a friendly robot waving',
 	'services.index.title': 'Index',
 	'services.index.1': 'Staff Augmentation',
 	'services.index.2': 'Web Development',

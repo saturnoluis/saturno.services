@@ -28,6 +28,7 @@ interface Panel {
 	id: string;
 	imageSide: 'left' | 'right';
 	image: string;
+	imageAltKey: string;
 	titleKey: string;
 	introKey: string;
 	listTitleKey: string;
@@ -43,6 +44,7 @@ const PANELS: Panel[] = [
 		id: 'staff-augmentation',
 		imageSide: 'left',
 		image: '/images/ss_team.jpg',
+		imageAltKey: 'services.panel1.imageAlt',
 		titleKey: 'services.panel1.title',
 		introKey: 'services.panel1.intro',
 		listTitleKey: 'services.panel1.listTitle',
@@ -60,6 +62,7 @@ const PANELS: Panel[] = [
 		id: 'desarrollo-web',
 		imageSide: 'right',
 		image: '/images/ss_internet.jpg',
+		imageAltKey: 'services.panel2.imageAlt',
 		titleKey: 'services.panel2.title',
 		introKey: 'services.panel2.intro',
 		listTitleKey: 'services.panel2.listTitle',
@@ -77,6 +80,7 @@ const PANELS: Panel[] = [
 		id: 'soluciones-digitales',
 		imageSide: 'left',
 		image: '/images/ss_robot.jpg',
+		imageAltKey: 'services.panel3.imageAlt',
 		titleKey: 'services.panel3.title',
 		introKey: 'services.panel3.intro',
 		listTitleKey: 'services.panel3.listTitle',
@@ -219,7 +223,7 @@ export default function ServicesView() {
 												<img
 													className='ServicesView__panel-image'
 													src={panel.image}
-													alt={t('services.imageAlt')}
+													alt={t(panel.imageAltKey)}
 												/>
 												{portfolioLink}
 											</div>

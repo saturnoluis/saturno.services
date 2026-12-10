@@ -2,7 +2,11 @@ import type { MessageCatalog } from './catalog.ts';
 
 export const es: MessageCatalog = {
 	'site.name': 'Luis Saturno',
-	'site.title': 'Luis Saturno — Soluciones Web',
+	'site.title': 'Luis Saturno - Soluciones Web',
+
+	'notFound.title': 'Página no encontrada',
+	'notFound.body': 'La página que buscas no existe o se ha movido.',
+	'notFound.cta': 'Volver al inicio',
 
 	'taskbar.aria': 'Navegación del sitio',
 	'taskbar.menu': 'Menú',
@@ -57,7 +61,7 @@ export const es: MessageCatalog = {
 	'contact.scrollRegion': 'Contenido de contacto',
 	'contact.help': 'Ayuda',
 	'contact.helpBody':
-		'Escríbeme por email o WhatsApp. Leo cada mensaje y respondo en 24–48 horas laborables. Si tu cliente de correo no está configurado, usa «Copiar email».',
+		'Escríbeme por email o WhatsApp. Leo cada mensaje y respondo en 24-48 horas laborables. Si tu cliente de correo no está configurado, usa «Copiar email».',
 	'contact.close': 'Cerrar',
 	'contact.hero.body':
 		'¿Tienes un proyecto en mente o buscas reforzar tu equipo técnico? Escríbeme directamente a',
@@ -74,7 +78,7 @@ export const es: MessageCatalog = {
 	'contact.before.servicesLink': 'servicios',
 	'contact.whatsapp': 'WhatsApp',
 	'contact.commitment.title': '¿Qué pasa después?',
-	'contact.commitment.lead': 'Tiempo habitual de respuesta: 24–48h laborables',
+	'contact.commitment.lead': 'Tiempo habitual de respuesta: 24-48h laborables',
 	'contact.commitment.body':
 		'Leo todos los mensajes personalmente y respondo en un plazo de 24 a 48 horas laborables. Te diré con total honestidad si soy la persona adecuada para el proyecto y, si encaja, proponemos una llamada breve para definir los siguientes pasos.',
 	'contact.copyEmail': 'Copiar email',
@@ -151,7 +155,11 @@ export const es: MessageCatalog = {
 		'Tres formas en las que podemos trabajar juntos, siempre con trato directo, código limpio y total transparencia.',
 	'services.help': 'Ayuda',
 	'services.close': 'Cerrar',
-	'services.imageAlt': 'Ilustración en pixel-art del servicio',
+	'services.panel1.imageAlt':
+		'Ilustración en pixel-art de un grupo de personas colaborando',
+	'services.panel2.imageAlt':
+		'Ilustración en pixel-art de un navegador web retro sobre un escritorio',
+	'services.panel3.imageAlt': 'Ilustración en pixel-art de un robot saludando',
 	'services.index.title': 'Índice de temas',
 	'services.index.1': 'Staff Augmentation',
 	'services.index.2': 'Desarrollo Web',
@@ -259,7 +267,7 @@ export const es: MessageCatalog = {
 	'portfolio.p1.fieldsetLabel': 'Testimonio',
 	'portfolio.p1.quote':
 		'"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."',
-	'portfolio.p1.author': '— Equipo de Ingeniería / Producto, reverse.fashion',
+	'portfolio.p1.author': '- Equipo de Ingeniería / Producto, reverse.fashion',
 
 	'portfolio.p2.name': 'The Latin Bros',
 	'portfolio.p2.meta': 'Londres, Reino Unido · Web comercial a medida',
@@ -284,7 +292,7 @@ export const es: MessageCatalog = {
 	'portfolio.p2.fieldsetLabel': 'Testimonio',
 	'portfolio.p2.quote':
 		'"Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."',
-	'portfolio.p2.author': '— Fundadores, The Latin Bros',
+	'portfolio.p2.author': '- Fundadores, The Latin Bros',
 
 	'portfolio.p3.name': 'Dulce Ilustra',
 	'portfolio.p3.meta': 'Barcelona, España · Catálogo editorial de arte',

@@ -7,6 +7,7 @@ import Taskbar from '@/components/Taskbar';
 import AboutMeView from '@/views/AboutMeView';
 import ContactView from '@/views/ContactView';
 import HomeView from '@/views/HomeView';
+import NotFoundView from '@/views/NotFoundView';
 import PortfolioView from '@/views/PortfolioView';
 import ServicesView from '@/views/ServicesView';
 import WallpaperEditorView from '@/views/WallpaperEditorView';
@@ -97,6 +98,10 @@ function App() {
 										<Route
 											path='portfolio'
 											element={<PortfolioView />}
+										/>
+										<Route
+											path='*'
+											element={<NotFoundView />}
 										/>
 									</Route>
 								</Routes>
