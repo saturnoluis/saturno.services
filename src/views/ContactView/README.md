@@ -35,4 +35,6 @@ professional presentation over playful effects.
   WhatsApp is the fallback when `mailto:` has no configured client.
 - The clipboard action shows a temporary "Copied!" state and announces it via a
   polite live region.
+- The content region is keyboard-focusable so compact layouts can be scrolled
+  without a pointer.
 - Keep the copy direct and the layout uncluttered.

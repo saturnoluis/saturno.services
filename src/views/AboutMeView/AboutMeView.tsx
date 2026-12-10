@@ -110,16 +110,22 @@ export default function AboutMeView() {
 						</div>
 						<div className='AboutMeView__more'>
 							<h2>{t('about.more.title')}</h2>
-							<p>
-								{t('about.more.body')}
-								<Link
-									className='AboutMeView__contact-link'
-									to='/contact'
-								>
-									{t('about.more.contact')}
-								</Link>
-								.
-							</p>
+							<div className='AboutMeView__more-body'>
+								<img
+									src='/images/ss_about_me.jpg'
+									alt={t('about.more.imageAlt')}
+								/>
+								<p>
+									{t('about.more.body')}
+									<Link
+										className='AboutMeView__contact-link'
+										to='/contact'
+									>
+										{t('about.more.contact')}
+									</Link>
+									.
+								</p>
+							</div>
 						</div>
 					</div>
 				</Content>

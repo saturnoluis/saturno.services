@@ -111,7 +111,11 @@ export default function ContactView() {
 					</div>
 				}
 			>
-				<Content variant='sunken'>
+				<Content
+					variant='sunken'
+					focusable
+					label={t('contact.scrollRegion')}
+				>
 					<div className='ContactView'>
 						<header className='ContactView__hero'>
 							<h1>{t('contact.title')}</h1>

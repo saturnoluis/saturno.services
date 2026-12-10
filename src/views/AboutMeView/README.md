@@ -15,6 +15,7 @@ It should feel personal but still professional and consistent with the brand.
 
 - Single `Window` with a randomly positioned starting point.
 - Portrait image and bio copy from the i18n catalog.
+- A second illustration floats beside the "Un poco más personal" paragraph.
 - Social footer with Contact, LinkedIn, GitHub, and Instagram.
 - Uses `Window`, `Content`, `Button`, `useRandomWindowPosition`, and
   `usePageTitle`.
@@ -28,4 +29,5 @@ It should feel personal but still professional and consistent with the brand.
 ## Notes
 
 - The window becomes compact automatically on small viewports.
+- The "more" illustration moves below the paragraph on small windows.
 - Keep the story and stack claims accurate and up to date.

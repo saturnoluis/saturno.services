@@ -33,6 +33,11 @@
 	scrollbar-color: var(--color-accent-muted) var(--color-surface-secondary);
 }
 
+.Content__inner:focus-visible {
+	outline: var(--outline-focus);
+	outline-offset: calc(-1 * var(--outline-focus-offset));
+}
+
 @media (max-width: 640px) {
 	.Content {
 		padding: var(--size-3);

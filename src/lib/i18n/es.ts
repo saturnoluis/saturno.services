@@ -50,8 +50,11 @@ export const es: MessageCatalog = {
 	'about.more.body':
 		'Originario de Venezuela, viví casi nueve años en Argentina, donde aprendí a tomar mate, trabajar con cerámica y valorar las buenas amistades. En 2024 me mudé a Barcelona, donde vivo con mi esposa y nuestro perro Napo (también argentino y reconocido mundialmente como el mejor perro del mundo 🐶). Lejos del editor de código, suelo explorar Linux y el software libre, leer ciencia ficción o descubrir buenos lugares para comer por la ciudad. ¿Crees que haríamos buen equipo? Te invito a ',
 	'about.more.contact': 'escribirme',
+	'about.more.imageAlt':
+		'Ilustración en pixel-art de un escritorio con un portátil retro y arte enmarcado.',
 
 	'contact.title': 'Contacto',
+	'contact.scrollRegion': 'Contenido de contacto',
 	'contact.help': 'Ayuda',
 	'contact.helpBody':
 		'Escríbeme por email o WhatsApp. Leo cada mensaje y respondo en 24–48 horas laborables. Si tu cliente de correo no está configurado, usa «Copiar email».',
