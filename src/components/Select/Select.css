@@ -35,6 +35,11 @@
 	cursor: pointer;
 }
 
+.Select__element-wrapper select:focus-visible {
+	outline: var(--outline-focus);
+	outline-offset: var(--outline-focus-offset);
+}
+
 .Select--size-small .Select__element-wrapper select {
 	min-height: var(--size-input-small);
 }

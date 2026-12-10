@@ -10,7 +10,8 @@ Labeled range slider.
 | `disabled` | `boolean`     | —       | Disables the input and adds a modifier.  |
 | `...rest`  | `input` props | —       | Forwarded to the `<input type='range'>`. |
 
-Forwards its ref to the underlying input.
+Forwards its ref to the underlying input. The `label` is associated with the
+input via `htmlFor`; a caller-provided `id` is respected.
 
 ## Usage
 

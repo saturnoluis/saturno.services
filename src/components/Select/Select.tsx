@@ -1,4 +1,4 @@
-import { forwardRef } from 'react';
+import { forwardRef, useId } from 'react';
 import type { ComponentProps } from 'react';
 import type { ControlSize } from '@/lib/controlSize';
 import './Select.css';
@@ -9,9 +9,12 @@ type SelectProps = ComponentProps<'select'> & {
 };
 
 const Select = forwardRef<HTMLSelectElement, SelectProps>(function Select(
-	{ label, size = 'medium', ...props },
+	{ label, size = 'medium', id, ...props },
 	ref,
 ) {
+	const generatedId = useId();
+	const selectId = id ?? generatedId;
+
 	const classes = ['Select', size !== 'medium' ? `Select--size-${size}` : null]
 		.filter(Boolean)
 		.join(' ');
@@ -19,10 +22,12 @@ const Select = forwardRef<HTMLSelectElement, SelectProps>(function Select(
 	return (
 		<div className={classes}>
 			{label !== undefined && (
-				<span className='Select__label'>{label}</span>
+				<label className='Select__label' htmlFor={selectId}>
+					{label}
+				</label>
 			)}
 			<div className='Select__element-wrapper'>
-				<select ref={ref} {...props} />
+				<select ref={ref} id={selectId} {...props} />
 			</div>{' '}
 		</div>
 	);

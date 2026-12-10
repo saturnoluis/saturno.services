@@ -40,6 +40,11 @@
 	cursor: pointer;
 }
 
+.Range__element-wrapper input[type='range']:focus-visible {
+	outline: var(--outline-focus);
+	outline-offset: var(--outline-focus-offset);
+}
+
 /* WebKit / Blink */
 
 .Range__element-wrapper input[type='range']::-webkit-slider-runnable-track {

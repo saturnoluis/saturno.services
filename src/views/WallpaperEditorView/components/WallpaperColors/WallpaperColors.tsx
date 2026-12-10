@@ -50,7 +50,11 @@ export default function WallpaperColors({ label }: WallpaperColorsProps) {
 				<span className='WallpaperColors__label'>{label}</span>
 			)}
 			<div className='WallpaperColors__controls'>
-				<Select value={selectedId} onChange={onChange}>
+				<Select
+					value={selectedId}
+					onChange={onChange}
+					aria-label={t('editor.palette')}
+				>
 					{COLOR_PALETTES.map((palette) => (
 						<option key={palette.id} value={palette.id}>
 							{palette.label}
@@ -68,9 +72,10 @@ export default function WallpaperColors({ label }: WallpaperColorsProps) {
 				</Button>
 			</div>
 			<div className='WallpaperColors__row'>
-				{COLOR_KEYS.map((key) => (
+				{COLOR_KEYS.map((key, index) => (
 					<ColorInput
 						key={key}
+						aria-label={t(`editor.color${index + 1}`)}
 						value={srgbToHex(uniforms[key])}
 						onChange={(event) =>
 							setUniform(key, hexToSrgb(event.target.value))

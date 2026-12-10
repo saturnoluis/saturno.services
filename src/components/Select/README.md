@@ -10,7 +10,8 @@ Labeled native select control with optional size variants.
 | `size`    | `'small' \| 'medium' \| 'large'` | `'medium'` | Control size.                    |
 | `...rest` | `select` props                   | —          | Forwarded to the `<select>`.     |
 
-Forwards its ref to the underlying select element.
+Forwards its ref to the underlying select element. The `label` is associated
+with the select via `htmlFor`; a caller-provided `id` is respected.
 
 ## Usage
 

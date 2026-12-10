@@ -29,6 +29,11 @@
 	text-shadow: none;
 }
 
+.Details__summary:focus-visible {
+	outline: var(--outline-focus);
+	outline-offset: var(--outline-focus-offset);
+}
+
 .Details__summary-open {
 	display: none;
 }

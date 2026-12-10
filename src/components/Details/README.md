@@ -1,7 +1,7 @@
 # Details
 
 Native `<details>` disclosure with separate expanded/collapsed labels and a
-chevron indicator.
+chevron indicator. The summary shows the shared keyboard focus ring.
 
 ## Props
 

@@ -33,6 +33,11 @@
 	border-right: var(--border-width) solid var(--color-border-bright);
 }
 
+.ColorInput input[type='color']:focus-visible {
+	outline: var(--outline-focus);
+	outline-offset: var(--outline-focus-offset);
+}
+
 .ColorInput input[type='color']::-webkit-color-swatch-wrapper {
 	padding: 0;
 }

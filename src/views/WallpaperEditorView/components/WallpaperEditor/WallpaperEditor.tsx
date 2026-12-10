@@ -208,7 +208,7 @@ export default function WallpaperEditor({
 				</Fieldset>
 
 				<Fieldset title={t('editor.effects')}>
-					<label className='WallpaperEditor__field'>
+					<div className='WallpaperEditor__field'>
 						<Select
 							label={t('editor.distortion')}
 							value={uniforms.uDistortType}
@@ -225,7 +225,7 @@ export default function WallpaperEditor({
 								</option>
 							))}
 						</Select>
-					</label>
+					</div>
 
 					{renderSlider(
 						DISTORT_STRENGTH,
@@ -260,7 +260,7 @@ export default function WallpaperEditor({
 				</Fieldset>
 
 				<Fieldset title={t('editor.lighting')}>
-					<label className='WallpaperEditor__field'>
+					<div className='WallpaperEditor__field'>
 						<Select
 							label={t('editor.type')}
 							value={uniforms.uLightingType}
@@ -277,7 +277,7 @@ export default function WallpaperEditor({
 								</option>
 							))}
 						</Select>
-					</label>
+					</div>
 
 					{LIGHTING_SLIDERS.map((config) =>
 						renderSlider(
