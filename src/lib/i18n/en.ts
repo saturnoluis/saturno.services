@@ -33,7 +33,7 @@ export const en: MessageCatalog = {
 	'about.title': 'About me',
 	'about.help': 'Help',
 	'about.helpBody':
-		'This window works like a desktop app: drag the title bar to move it, resize from the edges, and use ✖ to return home. The Menu button jumps to any page.',
+		'This window works like a desktop app: drag the title bar to move it, resize from the edges, and use the close button to return home. The Menu button jumps to any page.',
 	'about.close': 'Close',
 	'about.imageAlt': 'Pixel-art illustration of Luis Saturno and his dog Napo',
 	'about.greeting': 'Hi, I’m Luis Saturno',

@@ -17,7 +17,10 @@ export type IconName =
 	| 'sparkles'
 	| 'star'
 	| 'saturn'
-	| 'chevron-down';
+	| 'chevron-down'
+	| 'home'
+	| 'close'
+	| 'question';
 
 const ICONS: Record<IconName, ReactNode> = {
 	envelope: (
@@ -121,6 +124,18 @@ const ICONS: Record<IconName, ReactNode> = {
 		<>
 			<polygon points='5 8 7 8 13 14 11 14' />
 			<polygon points='19 8 17 8 11 14 13 14' />
+		</>
+	),
+	home: (
+		<polygon points='23 11 23 12 20 12 20 22 19 22 19 23 15 23 15 16 9 16 9 23 5 23 5 22 4 22 4 12 1 12 1 11 2 11 2 10 3 10 3 9 4 9 4 8 5 8 5 7 6 7 6 6 7 6 7 5 8 5 8 4 9 4 9 3 10 3 10 2 11 2 11 1 13 1 13 2 14 2 14 3 15 3 15 4 16 4 16 5 17 5 17 6 18 6 18 7 19 7 19 8 20 8 20 9 21 9 21 10 22 10 22 11 23 11' />
+	),
+	close: (
+		<path d='M 7 5 L 7 6 L 6 6 L 6 7 L 5 7 L 5 8 L 6 8 L 6 9 L 7 9 L 7 10 L 8 10 L 8 11 L 9 11 L 9 13 L 8 13 L 8 14 L 7 14 L 7 15 L 6 15 L 6 16 L 5 16 L 5 17 L 6 17 L 6 18 L 7 18 L 7 19 L 8 19 L 8 18 L 9 18 L 9 17 L 10 17 L 10 16 L 11 16 L 11 15 L 13 15 L 13 16 L 14 16 L 14 17 L 15 17 L 15 18 L 16 18 L 16 19 L 17 19 L 17 18 L 18 18 L 18 17 L 19 17 L 19 16 L 18 16 L 18 15 L 17 15 L 17 14 L 16 14 L 16 13 L 15 13 L 15 11 L 16 11 L 16 10 L 17 10 L 17 9 L 18 9 L 18 8 L 19 8 L 19 7 L 18 7 L 18 6 L 17 6 L 17 5 L 16 5 L 16 6 L 15 6 L 15 7 L 14 7 L 14 8 L 13 8 L 13 9 L 11 9 L 11 8 L 10 8 L 10 7 L 9 7 L 9 6 L 8 6 L 8 5 L 7 5 z' />
+	),
+	question: (
+		<>
+			<rect x='10' y='18' width='3' height='3' />
+			<polygon points='17 5 17 11 16 11 16 12 15 12 15 13 13 13 13 15 10 15 10 12 11 12 11 11 13 11 13 10 14 10 14 6 10 6 10 7 9 7 9 8 7 8 7 5 8 5 8 4 9 4 9 3 15 3 15 4 16 4 16 5 17 5' />
 		</>
 	),
 	saturn: (

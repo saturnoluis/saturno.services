@@ -20,18 +20,29 @@ export default function Taskbar({ menuOpen, onMenuClick }: TaskbarProps) {
 			aria-label={t('taskbar.aria')}
 			className={scrollable ? 'Taskbar Taskbar--fixed' : 'Taskbar'}
 		>
-			<Button
-				className='Taskbar__menu-button'
-				height='90%'
-				width='var(--size-7)'
-				active={menuOpen}
-				icon='saturn'
-				onClick={onMenuClick}
-				aria-expanded={menuOpen}
-				data-menu-toggle
-			>
-				{t('taskbar.menu')}
-			</Button>
+			<div className='Taskbar__navigation'>
+				<Button
+					className='Taskbar__menu-button'
+					height='90%'
+					width='var(--size-7)'
+					active={menuOpen}
+					icon='saturn'
+					onClick={onMenuClick}
+					aria-expanded={menuOpen}
+					data-menu-toggle
+				>
+					{t('taskbar.menu')}
+				</Button>
+
+				<Button
+					className='Taskbar__home-button'
+					height='90%'
+					width='var(--size-5)'
+					to='/'
+					icon='home'
+					aria-label={t('menu.home.title')}
+				/>
+			</div>
 
 			<div className='Taskbar__actions'>
 				<Button
@@ -53,10 +64,9 @@ export default function Taskbar({ menuOpen, onMenuClick }: TaskbarProps) {
 					height='90%'
 					width='var(--size-5)'
 					onClick={toggleTheme}
+					icon={theme === 'light' ? 'lights-on' : 'lights-off'}
 					aria-label={t('taskbar.toggleTheme')}
-				>
-					{theme === 'dark' ? '☾' : '☀'}
-				</Button>
+				/>
 			</div>
 		</div>
 	);

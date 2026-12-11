@@ -12,7 +12,8 @@ Inline SVG icon set used by buttons and other UI elements.
 
 Available names: `envelope`, `github`, `instagram`, `linkedin`, `handshake`,
 `code-block`, `robot`, `cog`, `email-me`, `message-me`, `lights-off`,
-`lights-on`, `sparkles`, `star`, `saturn`, and `chevron-down`.
+`lights-on`, `sparkles`, `star`, `saturn`, `chevron-down`, `home`, `close`, and
+`question`.
 
 ## Usage
 

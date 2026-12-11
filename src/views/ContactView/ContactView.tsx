@@ -56,11 +56,11 @@ export default function ContactView() {
 				title={t('contact.title')}
 				controls={[
 					{
-						label: '?',
+						icon: 'question',
 						title: t('contact.help'),
 						action: () => setHelpOpen(true),
 					},
-					{ label: '✖', title: t('contact.close'), action: '/' },
+					{ icon: 'close', title: t('contact.close'), action: '/' },
 				]}
 				footer={
 					<div className='ContactView__social-links'>

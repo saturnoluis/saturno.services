@@ -55,11 +55,11 @@ export default function WallpaperEditorView() {
 				title={t('editor.title')}
 				controls={[
 					{
-						label: '?',
+						icon: 'question',
 						title: t('editor.help'),
 						action: () => setHelpOpen(true),
 					},
-					{ label: '✖', title: t('editor.close'), action: '/' },
+					{ icon: 'close', title: t('editor.close'), action: '/' },
 				]}
 			>
 				<Stack>

@@ -18,8 +18,9 @@ optional footer.
 | `className` | `string`                  | —       | Extra class for view-specific BEM overrides.    |
 | `static`    | `boolean`                 | `false` | Disables dragging and resizing.                 |
 
-`WindowControl` fields: `label` (content), `title` (tooltip), and `action`
-(either a route string or an `onClick` handler).
+`WindowControl` fields: `label` (text content), `icon` (an `IconName`, used
+instead of `label`), `title` (tooltip and accessible name), and `action` (either
+a route string or an `onClick` handler).
 
 ## Usage
 
@@ -28,7 +29,7 @@ optional footer.
 	title='Contact'
 	width={900}
 	height={800}
-	controls={[{ label: '✖', title: 'Close', action: '/' }]}
+	controls={[{ icon: 'close', title: 'Close', action: '/' }]}
 >
 	<form>...</form>
 </Window>

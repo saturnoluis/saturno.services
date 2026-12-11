@@ -33,7 +33,7 @@ export const es: MessageCatalog = {
 	'about.title': 'Sobre mí',
 	'about.help': 'Ayuda',
 	'about.helpBody':
-		'Esta ventana funciona como una app de escritorio: arrastra la barra de título para moverla, redimensiona desde los bordes y usa ✖ para volver al inicio. El botón Menú te lleva a cualquier página.',
+		'Esta ventana funciona como una app de escritorio: arrastra la barra de título para moverla, redimensiona desde los bordes y usa el botón de cerrar para volver al inicio. El botón Menú te lleva a cualquier página.',
 	'about.close': 'Cerrar',
 	'about.imageAlt': 'Ilustración en pixel-art de Luis Saturno y su perro Napo',
 	'about.greeting': 'Hola, soy Luis Saturno',

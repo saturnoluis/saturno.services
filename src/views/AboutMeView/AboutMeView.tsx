@@ -28,11 +28,11 @@ export default function AboutMeView() {
 				title={t('about.title')}
 				controls={[
 					{
-						label: '?',
+						icon: 'question',
 						title: t('about.help'),
 						action: () => setHelpOpen(true),
 					},
-					{ label: '✖', title: t('about.close'), action: '/' },
+					{ icon: 'close', title: t('about.close'), action: '/' },
 				]}
 				footer={
 					<div className='AboutMeView__social-links'>

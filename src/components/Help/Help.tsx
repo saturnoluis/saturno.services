@@ -57,10 +57,9 @@ export default function Help({
 					<Button
 						className='Help__close'
 						onClick={onClose}
+						icon='close'
 						aria-label={closeLabel}
-					>
-						✖
-					</Button>
+					/>
 				</header>
 				<div className='Help__body'>{children}</div>
 			</div>

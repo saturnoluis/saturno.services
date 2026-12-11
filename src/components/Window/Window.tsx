@@ -1,4 +1,5 @@
 import Button from '@/components/Button';
+import type { IconName } from '@/components/Icon';
 import { readFooterHeight } from '@/lib/footer';
 import { remToPx } from '@/lib/length';
 import { readTaskbarHeight } from '@/lib/taskbar';
@@ -33,7 +34,8 @@ function readColumnMin(): number {
 }
 
 export interface WindowControl {
-	label: string;
+	label?: string;
+	icon?: IconName;
 	title?: string;
 	action?: string | (() => void);
 }
@@ -260,26 +262,28 @@ export default function Window({
 						<div className='Window__header-controls'>
 							{controls.map(
 								(
-									{ label, title: controlTitle, action },
+									{ label, icon, title: controlTitle, action },
 									index,
 								) =>
 									typeof action === 'string' ? (
 										<Button
-											key={`${label}-${index}`}
+											key={`${label ?? icon ?? 'control'}-${index}`}
 											to={action}
+											icon={icon}
 											title={controlTitle}
 											aria-label={controlTitle}
 										>
-											{label}
+											{icon ? null : label}
 										</Button>
 									) : (
 										<Button
-											key={`${label}-${index}`}
+											key={`${label ?? icon ?? 'control'}-${index}`}
 											onClick={action}
+											icon={icon}
 											title={controlTitle}
 											aria-label={controlTitle}
 										>
-											{label}
+											{icon ? null : label}
 										</Button>
 									),
 							)}
