@@ -207,8 +207,11 @@ container with:
 - A **compact ("maximized") mode** when the viewport is too small for the
   requested size (`computeCompact`). The compact inset is taskbar- and
   footer-aware.
-- Window `controls` (e.g. help, close) rendered as `Button`s; a string `action`
-  is treated as a `Link` route.
+- Window `controls` (e.g. close) rendered as `Button`s; a string `action` is
+  treated as a `Link` route.
+- Optional `help` content adds a question control and a non-modal, anchored
+  speech bubble with a scrollable body, outside/Escape dismissal, and a
+  persistent bottom-right Dismiss action.
 - Accepts a `className` prop (merged with `Window` and its modifier classes) so
   host views can style individual windows via BEM element classes.
 

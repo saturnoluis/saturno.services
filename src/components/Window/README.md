@@ -9,6 +9,7 @@ optional footer.
 | ----------- | ------------------------- | ------- | ----------------------------------------------- |
 | `title`     | `ReactNode`               | —       | Title bar content; also enables the title bar.  |
 | `controls`  | `WindowControl[]`         | —       | Buttons rendered at the right of the title bar. |
+| `help`      | `WindowHelp`              | —       | Question control and anchored help bubble.      |
 | `children`  | `ReactNode`               | —       | Window body.                                    |
 | `footer`    | `ReactNode`               | —       | Optional footer area.                           |
 | `width`     | `CSSProperties['width']`  | —       | Initial width.                                  |
@@ -22,6 +23,10 @@ optional footer.
 instead of `label`), `title` (tooltip and accessible name), and `action` (either
 a route string or an `onClick` handler).
 
+`WindowHelp` fields: `title` (trigger and dialog accessible name),
+`dismissLabel` (persistent footer action), and `children` (bubble body content).
+The question control is rendered before `controls`.
+
 ## Usage
 
 ```tsx
@@ -29,6 +34,11 @@ a route string or an `onClick` handler).
 	title='Contact'
 	width={900}
 	height={800}
+	help={{
+		title: 'Help',
+		dismissLabel: 'Dismiss',
+		children: <p>Reach me by email or WhatsApp.</p>,
+	}}
 	controls={[{ icon: 'close', title: 'Close', action: '/' }]}
 >
 	<form>...</form>

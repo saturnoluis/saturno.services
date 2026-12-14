@@ -30,6 +30,8 @@ export const es: MessageCatalog = {
 
 	'footer.signature': 'Luis Saturno · Barcelona',
 
+	'help.dismiss': 'Ocultar',
+
 	'about.title': 'Sobre mí',
 	'about.help': 'Ayuda',
 	'about.helpBody':

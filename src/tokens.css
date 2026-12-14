@@ -78,6 +78,8 @@
 
 	/* Feedback */
 	--color-error: var(--color-text);
+	--color-help-surface: oklch(from var(--color-seed-4) 0.94 0.1 105);
+	--color-help-ink: oklch(from var(--color-seed-4) 0.22 0.04 90);
 
 	/* Title gradients */
 	--gradient-menu-title: linear-gradient(

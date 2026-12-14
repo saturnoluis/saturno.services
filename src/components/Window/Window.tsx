@@ -1,4 +1,5 @@
 import Button from '@/components/Button';
+import Help from '@/components/Help';
 import type { IconName } from '@/components/Icon';
 import { readFooterHeight } from '@/lib/footer';
 import { remToPx } from '@/lib/length';
@@ -40,6 +41,12 @@ export interface WindowControl {
 	action?: string | (() => void);
 }
 
+export interface WindowHelp {
+	title: string;
+	dismissLabel: string;
+	children: ReactNode;
+}
+
 interface WindowProps {
 	className?: string;
 	height?: CSSProperties['height'];
@@ -48,6 +55,7 @@ interface WindowProps {
 	left?: CSSProperties['left'];
 	title?: ReactNode;
 	controls?: WindowControl[];
+	help?: WindowHelp;
 	children?: ReactNode;
 	footer?: ReactNode;
 	static?: boolean;
@@ -108,6 +116,7 @@ export default function Window({
 	left: initialLeft,
 	title,
 	controls,
+	help,
 	children,
 	footer,
 	static: isStatic = false,
@@ -133,7 +142,11 @@ export default function Window({
 				),
 	);
 	const dragState = useRef<DragState | null>(null);
+	const windowRef = useRef<HTMLDivElement>(null);
+	const helpTriggerRef = useRef<HTMLButtonElement | HTMLAnchorElement>(null);
+	const [helpOpen, setHelpOpen] = useState(false);
 	const titleId = useId();
+	const helpId = useId();
 
 	useEffect(() => {
 		const update = () => {
@@ -212,6 +225,7 @@ export default function Window({
 	}, []);
 
 	const beginDrag = (event: ReactPointerEvent, mode: DragState['mode']) => {
+		if (helpOpen) setHelpOpen(false);
 		if (isCompact || isStatic) return;
 		event.preventDefault();
 		event.stopPropagation();
@@ -228,6 +242,7 @@ export default function Window({
 
 	return (
 		<div
+			ref={windowRef}
 			role={title ? 'region' : undefined}
 			aria-labelledby={title ? titleId : undefined}
 			className={[
@@ -258,9 +273,27 @@ export default function Window({
 					<span id={titleId} className='Window__header-title'>
 						{title}
 					</span>
-					{controls && controls.length > 0 && (
-						<div className='Window__header-controls'>
-							{controls.map(
+					{(help || (controls?.length ?? 0) > 0) && (
+						<div
+							className='Window__header-controls'
+							onPointerDown={(event) => event.stopPropagation()}
+						>
+							{help && (
+								<Button
+									ref={helpTriggerRef}
+									type='button'
+									icon='question'
+									title={help.title}
+									active={helpOpen}
+									popoverTarget={helpId}
+									popoverTargetAction='toggle'
+									aria-label={help.title}
+									aria-controls={helpId}
+									aria-expanded={helpOpen}
+									aria-haspopup='dialog'
+								/>
+							)}
+							{controls?.map(
 								(
 									{ label, icon, title: controlTitle, action },
 									index,
@@ -293,6 +326,23 @@ export default function Window({
 			)}
 			<div className='Window__body'>{children}</div>
 			{footer && <footer className='Window__footer'>{footer}</footer>}
+			{help && (
+				<Help
+					id={helpId}
+					open={helpOpen}
+					title={help.title}
+					dismissLabel={help.dismissLabel}
+					onClose={() => {
+						setHelpOpen(false);
+						helpTriggerRef.current?.focus({ preventScroll: true });
+					}}
+					onOpenChange={setHelpOpen}
+					anchorRef={helpTriggerRef}
+					containerRef={windowRef}
+				>
+					{help.children}
+				</Help>
+			)}
 			{!isCompact &&
 				!isStatic &&
 				RESIZE_HANDLES.map((direction) => (
