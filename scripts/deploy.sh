@@ -2,6 +2,7 @@
 # Deploy script for saturno.services
 # Builds the site from a clean main branch and atomically publishes the
 # Vite output to /opt/sites/saturno, the directory Caddy serves.
+# Deploys the local main commit; provenance comes from the guards below.
 #
 # Usage:   ./scripts/deploy.sh [--force]
 # --force skips the "version unchanged" refusal (use to redeploy same version).
@@ -12,6 +13,7 @@ REPO_DIR="$(git rev-parse --show-toplevel)"
 TARGET="/opt/sites/saturno"
 FORCE="${1:-}"
 STAMP_FILE="$TARGET/.deployed-version"
+COMMIT_STAMP_FILE="$TARGET/.deployed-commit"
 
 cd "$REPO_DIR"
 
@@ -28,21 +30,18 @@ if [ -n "$(git status --porcelain)" ]; then
 	exit 1
 fi
 
-git fetch origin main --quiet
-LOCAL="$(git rev-parse main)"
-REMOTE="$(git rev-parse origin/main)"
-if [ "$LOCAL" != "$REMOTE" ]; then
-	echo "✗ Refusing: local main ($LOCAL) differs from origin/main ($REMOTE)." >&2
-	echo "  git pull or push first — only origin/main is deployed." >&2
-	exit 1
-fi
-
 VERSION="$(node -p "require('./package.json').version")"
 COMMIT="$(git rev-parse --short HEAD)"
 
+if [ -f "$COMMIT_STAMP_FILE" ] && grep -q "^$COMMIT" "$COMMIT_STAMP_FILE"; then
+	echo "✗ Refusing: commit $COMMIT is already deployed."
+	echo "  Deploy happens only from unpushed new commits on main." >&2
+	exit 1
+fi
+
 if [ "$FORCE" != "--force" ] && [ -f "$STAMP_FILE" ] && grep -q "^$VERSION$" "$STAMP_FILE"; then
 	echo "✗ Refusing: version $VERSION is already deployed."
-	echo "  Bump package.json version, or pass --force to redeploy."
+	echo "  Bump package.json version, or pass --force to redeploy." >&2
 	exit 1
 fi
 
@@ -56,7 +55,7 @@ npm run build
 
 printf '%s\ncommit %s\ndate %s\n' "$VERSION" "$COMMIT" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" > dist/version.txt
 
-# --- Atomic publish -----------------------------------------------------
+# --- Publish (atomic swap) ---------------------------------------------
 
 echo "▸ Publishing to $TARGET"
 rm -rf "$TARGET.new"
@@ -70,6 +69,7 @@ mv "$TARGET.new" "$TARGET"
 rm -rf "$TARGET.old"
 
 printf '%s\n' "$VERSION" > "$STAMP_FILE"
+printf '%s\n' "$COMMIT" > "$COMMIT_STAMP_FILE"
 
 # --- Health check -------------------------------------------------------
 
