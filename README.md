@@ -8,7 +8,7 @@ The site is a desktop metaphor: a full-screen `Desktop` hosts a fixed `Taskbar`
 at the top, a wallpaper (a live WebGL2 shader) behind everything, and draggable,
 resizable `Window`s that wrap the routed pages.
 
-> **Last updated:** December 9, 2026 — keep this document updated on a regular
+> **Last updated:** December 14, 2026 — keep this document updated on a regular
 > basis as the project evolves.
 
 > Working instructions for AI agents (workflow, conventions, commit rules) live
@@ -31,9 +31,10 @@ Custom pixel-art illustrations are by Dulce Camacho (`@dulceilustra` ·
 
 ## Canonical URL
 
-The production origin is `https://saturno.services`. Use it for canonical URLs,
-Open Graph metadata, JSON-LD, `robots.txt`, and the sitemap. Per-route social
-previews require prerendering, which is not enabled yet.
+The production origin is `https://saturno.services`. `public/` ships
+`robots.txt`, `sitemap.xml`, and `og.jpg`, and `index.html` carries canonical
+URLs, Open Graph metadata, and JSON-LD. Per-route social previews require
+prerendering, which is not enabled yet.
 
 ## Tech stack
 
@@ -71,6 +72,7 @@ Other scripts (see `package.json`):
 | `npm run create`              | Scaffold a new component (see below)                                             |
 | `npm run copy:export`         | Regenerate `copy-review.md` from the source catalogs                             |
 | `npm run copy:import`         | Apply edits from `copy-review.md` back to the source                             |
+| `./scripts/deploy.sh`         | Build from a clean `main` and atomically publish to the server (see below)       |
 | `npm run prepare`             | Point Git at the commit-msg hook in `scripts/git-hooks`                          |
 
 ### Screenshot archive
@@ -104,6 +106,20 @@ Regenerate it with `npm run copy:export`, edit only the text after the `EN:`,
 `ES:`, `Label:`, or `Value:` prefixes, then run `npm run copy:import` to write
 the changes back into the source catalogs, theme labels, palette labels, preset
 labels, and `index.html` metadata. Keep the `###` ids and prefixes untouched.
+
+### Deployment
+
+`scripts/deploy.sh` builds and publishes the site to the server that Caddy
+serves. It only runs from a clean `main` branch, refuses to redeploy an already
+deployed commit or version (bump `package.json` version, or pass `--force` to
+redeploy the same version), then runs `npm ci` + `npm run build`, atomically
+swaps the Vite output into place, stamps a `version.txt`, and health-checks the
+live URL.
+
+```bash
+./scripts/deploy.sh           # refuses if the version is already deployed
+./scripts/deploy.sh --force   # redeploy the same version
+```
 
 ## Project structure
 
@@ -149,7 +165,8 @@ src/
     ├── ContactView/
     ├── ServicesView/
     ├── PortfolioView/
-    └── WallpaperEditorView/ # The main wallpaper editor (has its own components/)
+    ├── WallpaperEditorView/ # The main wallpaper editor (has its own components/)
+    └── NotFoundView/        # Blue-screen 404 for unknown routes
 
 .github/
 └── workflows/               # CI workflows (screenshot archive)
@@ -157,7 +174,7 @@ src/
 docs/
 └── screenshots/             # Gallery + published screenshot links; JPEGs ignored
 
-scripts/                     # Component scaffold, copy review, screenshots
+scripts/                     # Component scaffold, copy review, screenshots, deploy
 ```
 
 ## Architecture
@@ -173,7 +190,8 @@ scripts/                     # Component scaffold, copy review, screenshots
 
 Routing is nested: `DesktopLayout` renders `<Taskbar />` and `<Outlet />`, so
 every route below it (`/`, `/about-me`, `/contact`, `/services`, `/portfolio`,
-`/wallpaper-editor`) renders inside the desktop.
+`/wallpaper-editor`) renders inside the desktop. Unknown paths fall through to a
+`NotFoundView` blue-screen 404 rendered inside the same layout.
 
 ### Scrollable (website) mode
 
@@ -192,7 +210,8 @@ token pins the scrollbar width so the taskbar and scrollbar never overlap.
 uses `position: relative; z-index: 100` so it always sits **above** windows,
 even when a window is dragged over it. In the scrollable ("website") mode it
 switches to `position: sticky` (`.Taskbar--fixed`) so it stays pinned while the
-content scrolls underneath.
+content scrolls underneath. The taskbar also carries the start button and a
+home shortcut back to `/`.
 
 > **Important:** the taskbar height is the single source of truth in
 > `tokens.css` (`--size-taskbar`). Any JS that needs the height must read it via
@@ -207,7 +226,7 @@ container with:
 - A **compact ("maximized") mode** when the viewport is too small for the
   requested size (`computeCompact`). The compact inset is taskbar- and
   footer-aware.
-- Window `controls` (e.g. close) rendered as `Button`s; a string `action` is
+- Icon `controls` (e.g. close) rendered as `Button`s; a string `action` is
   treated as a `Link` route.
 - Optional `help` content adds a question control and a non-modal, anchored
   speech bubble with a scrollable body, outside/Escape dismissal, and a
