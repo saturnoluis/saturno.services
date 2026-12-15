@@ -17,7 +17,8 @@
 		"docs:check": "node scripts/check-readmes.mjs",
 		"create": "node scripts/create-component.mjs",
 		"copy:export": "node scripts/copy-export.mjs",
-		"copy:import": "node scripts/copy-import.mjs"
+		"copy:import": "node scripts/copy-import.mjs",
+		"deploy": "bash scripts/deploy.sh"
 	},
 	"dependencies": {
 		"react": "^19.2.8",

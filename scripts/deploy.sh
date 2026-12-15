@@ -5,7 +5,8 @@
 # Deploys the local main commit; provenance comes from the guards below.
 #
 # Usage:   ./scripts/deploy.sh [--force]
-# --force skips the "version unchanged" refusal (use to redeploy same version).
+# --force skips the already-deployed commit and version refusals (use to
+# redeploy the same version or commit).
 
 set -euo pipefail
 
@@ -47,7 +48,8 @@ if ! git ls-remote --tags origin "refs/tags/v$VERSION" | grep -q .; then
 	exit 1
 fi
 
-if [ -f "$COMMIT_STAMP_FILE" ] && grep -q "^$COMMIT" "$COMMIT_STAMP_FILE"; then
+if [ "$FORCE" != "--force" ] && [ -f "$COMMIT_STAMP_FILE" ] \
+	&& grep -q "^$COMMIT" "$COMMIT_STAMP_FILE"; then
 	echo "✗ Refusing: commit $COMMIT is already deployed."
 	echo "  Deploy happens only from unpushed new commits on main." >&2
 	exit 1
