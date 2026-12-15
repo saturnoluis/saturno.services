@@ -8,7 +8,7 @@ The site is a desktop metaphor: a full-screen `Desktop` hosts a fixed `Taskbar`
 at the top, a wallpaper (a live WebGL2 shader) behind everything, and draggable,
 resizable `Window`s that wrap the routed pages.
 
-> **Last updated:** December 14, 2026 — keep this document updated on a regular
+> **Last updated:** December 15, 2026 — keep this document updated on a regular
 > basis as the project evolves.
 
 > Working instructions for AI agents (workflow, conventions, commit rules) live
@@ -72,7 +72,7 @@ Other scripts (see `package.json`):
 | `npm run create`              | Scaffold a new component (see below)                                             |
 | `npm run copy:export`         | Regenerate `copy-review.md` from the source catalogs                             |
 | `npm run copy:import`         | Apply edits from `copy-review.md` back to the source                             |
-| `./scripts/deploy.sh`         | Build from a clean `main` and atomically publish to the server (see below)       |
+| `npm run deploy`              | Build from a clean `main` and atomically publish to the server (see below)       |
 | `npm run prepare`             | Point Git at the commit-msg hook in `scripts/git-hooks`                          |
 
 ### Screenshot archive
@@ -109,16 +109,16 @@ labels, and `index.html` metadata. Keep the `###` ids and prefixes untouched.
 
 ### Deployment
 
-`scripts/deploy.sh` builds and publishes the site to the server that Caddy
-serves. It only runs from a clean `main` branch, refuses to redeploy an already
-deployed commit or version (bump `package.json` version, or pass `--force` to
-redeploy the same version), then runs `npm ci` + `npm run build`, atomically
-swaps the Vite output into place, stamps a `version.txt`, and health-checks the
-live URL.
+`scripts/deploy.sh` (run as `npm run deploy`) builds and publishes the site to
+the server that Caddy serves. It only runs from a clean `main` branch, refuses
+to redeploy an already deployed commit or version (bump `package.json` version,
+or pass `--force` to redeploy the same version or commit), then runs `npm ci` +
+`npm run build`, atomically swaps the Vite output into place, stamps a
+`version.txt`, and health-checks the live URL.
 
 ```bash
-./scripts/deploy.sh           # refuses if the version is already deployed
-./scripts/deploy.sh --force   # redeploy the same version
+npm run deploy                # alias for ./scripts/deploy.sh
+npm run deploy -- --force     # redeploy the same version or commit
 ```
 
 ## Project structure
