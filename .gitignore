@@ -12,7 +12,8 @@ dist
 dist-ssr
 *.local
 
-# Generated screenshot archive
+# Generated files
+copy-review.md
 docs/screenshots/*.jpg
 
 # Editor directories and files
