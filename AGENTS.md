@@ -87,10 +87,9 @@ npm run build   # includes tsc -b type-check
 
 ## Deploying to the VPS
 
-Production is `https://saturno.services`, served by Caddy from
-`/opt/sites/saturno/` on the Contabo VPS. Deploys publish built
-artifacts only; source stays in this repo (`~/repos/saturno.services/`
-on the VPS).
+Production is `https://saturno.services`, served by Caddy from `/opt/sites/saturno/`
+on the VPS. Deploys publish built artifacts only; source stays in this repo
+(`~/repos/saturno.services/` on the VPS).
 
 ```bash
 git push                       # after committing; GitHub is the source of truth
