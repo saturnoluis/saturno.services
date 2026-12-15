@@ -96,12 +96,12 @@ git push                       # after committing; GitHub is the source of truth
 ```
 
 1. Bump `version` in `package.json` (semver), commit on `main`.
-2. Run `./scripts/deploy.sh` (optional `--force` redeploys the same
-   version deliberately).
+2. Run `npm run deploy` (alias for `./scripts/deploy.sh`; optional `--force`
+   redeploys the same version or commit deliberately: `npm run deploy -- --force`).
 3. The script refuses to run unless on a clean `main` whose commit is
    new (not the one already deployed) and whose `package.json` version
-   differs from the deployed one. It builds, stamps
-   `dist/version.txt` (version, commit, UTC date), atomically swaps
+   differs from the deployed one. `--force` skips both refusals. It builds,
+   stamps `dist/version.txt` (version, commit, UTC date), atomically swaps
    the artifact into `/opt/sites/saturno/` and health-checks the live
    site. Fully offline: no network fetch, no SSH key needed.
 4. Verify: `curl -s https://saturno.services/version.txt` must show
