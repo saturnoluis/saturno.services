@@ -33,6 +33,20 @@ fi
 VERSION="$(node -p "require('./package.json').version")"
 COMMIT="$(git rev-parse --short HEAD)"
 
+TAG="$(git describe --tags --exact-match 2>/dev/null || true)"
+if [ "$TAG" != "v$VERSION" ]; then
+	echo "✗ Refusing: HEAD is not tagged 'v$VERSION' (found: ${TAG:-none})." >&2
+	echo "  Tag the deploy commit on main and push the tag first:" >&2
+	echo "    git tag v$VERSION && git push origin main v$VERSION" >&2
+	exit 1
+fi
+
+if ! git ls-remote --tags origin "refs/tags/v$VERSION" | grep -q .; then
+	echo "✗ Refusing: tag v$VERSION exists locally but is not pushed to origin." >&2
+	echo "  Run: git push origin v$VERSION" >&2
+	exit 1
+fi
+
 if [ -f "$COMMIT_STAMP_FILE" ] && grep -q "^$COMMIT" "$COMMIT_STAMP_FILE"; then
 	echo "✗ Refusing: commit $COMMIT is already deployed."
 	echo "  Deploy happens only from unpushed new commits on main." >&2
