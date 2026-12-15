@@ -85,6 +85,32 @@ npm run docs:check
 npm run build   # includes tsc -b type-check
 ```
 
+## Deploying to the VPS
+
+Production is `https://saturno.services`, served by Caddy from
+`/opt/sites/saturno/` on the Contabo VPS. Deploys publish built
+artifacts only; source stays in this repo (`~/repos/saturno.services/`
+on the VPS).
+
+```bash
+git push                       # after committing; GitHub is the source of truth
+```
+
+1. Bump `version` in `package.json` (semver), commit on `main`.
+2. Run `./scripts/deploy.sh` (optional `--force` redeploys the same
+   version deliberately).
+3. The script refuses to run unless on a clean `main` whose commit is
+   new (not the one already deployed) and whose `package.json` version
+   differs from the deployed one. It builds, stamps
+   `dist/version.txt` (version, commit, UTC date), atomically swaps
+   the artifact into `/opt/sites/saturno/` and health-checks the live
+   site. Fully offline: no network fetch, no SSH key needed.
+4. Verify: `curl -s https://saturno.services/version.txt` must show
+   the new version.
+
+The live version stamp is also the quickest way to know what the
+public site is running at any moment.
+
 ## Commit rules
 
 Use the Conventional Commits format: a `type:` prefix followed by a short,
