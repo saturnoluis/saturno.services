@@ -10,4 +10,7 @@ covered by the MIT license.
 Screenshots of the site include both the site design and the illustrations and
 are subject to the content terms above.
 
-Third-party dependencies and fonts remain under their respective licenses.
+Third-party dependencies remain under their respective licenses.
+
+The bundled typefaces (VT323 and Atkinson Hyperlegible) are licensed under
+the SIL Open Font License 1.1; their license texts live in `src/lib/fonts/`.
