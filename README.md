@@ -1,5 +1,8 @@
 # saturno.services
 
+[![CI](https://github.com/saturnoluis/saturno.services/actions/workflows/ci.yml/badge.svg)](https://github.com/saturnoluis/saturno.services/actions/workflows/ci.yml)
+[![Live site](https://img.shields.io/badge/live-saturno.services-2ea44f)](https://saturno.services)
+
 A retro-OS style web interface — think the first macOS releases or Windows
 95/98 — where the "pages" behave like floating desktop windows on top of a
 procedurally generated wallpaper.
