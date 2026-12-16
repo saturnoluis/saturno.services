@@ -14,3 +14,9 @@ Third-party dependencies remain under their respective licenses.
 
 The bundled typefaces (VT323 and Atkinson Hyperlegible) are licensed under
 the SIL Open Font License 1.1; their license texts live in `src/lib/fonts/`.
+
+The UI icons are from the Pixel Icon Library by HackerNoon, used under the
+Creative Commons Attribution 4.0 International (CC BY 4.0) license, and have
+been recolored and adapted for this project. See
+https://pixeliconlibrary.com/license/ and
+https://creativecommons.org/licenses/by/4.0/.

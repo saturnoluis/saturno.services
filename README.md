@@ -30,7 +30,8 @@ writing the code, and domains, servers, and third-party tools are registered in
 their name at cost, without markups.
 
 Custom pixel-art illustrations are by Dulce Camacho (`@dulceilustra` ·
-`dulceilustra.com`).
+`dulceilustra.com`). Icons are from the Pixel Icon Library by HackerNoon
+(CC BY 4.0).
 
 ## Canonical URL
 
