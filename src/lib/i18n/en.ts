@@ -25,8 +25,8 @@ export const en: MessageCatalog = {
 	'menu.contact.description': "Let's get in touch",
 	'menu.services.title': 'Services',
 	'menu.services.description': 'How we can work together',
-	'menu.portfolio.title': 'Portfolio',
-	'menu.portfolio.description': 'Real projects and production work',
+	'menu.portfolio.title': 'Recent work',
+	'menu.portfolio.description': 'Selected projects and production work',
 
 	'footer.signature': 'Luis Saturno · Barcelona',
 
@@ -42,7 +42,7 @@ export const en: MessageCatalog = {
 	'about.subtitle':
 		'Senior Frontend Developer, Computer Engineer, and Graphic Designer in Barcelona.',
 	'about.body.1':
-		'For over 10 years, I’ve built digital products remotely for startups and tech companies across Latin America, Europe, and the US, from e-commerce and finance platforms to AI-powered automation tools.',
+		'For over 15 years, I’ve built digital products remotely for startups and tech companies across Latin America, Europe, and the US, from e-commerce and finance platforms to AI-powered automation tools.',
 	'about.body.2':
 		'My background combines Computer Engineering and Graphic Design. That’s why I care just as much about clean architecture under the hood as I do about an interface feeling fast, intuitive, and pleasant to use.',
 	'about.body.3':
@@ -82,7 +82,7 @@ export const en: MessageCatalog = {
 	'contact.commitment.title': 'What happens next?',
 	'contact.commitment.lead': 'Typical reply time: 24-48 business hours',
 	'contact.commitment.body':
-		'I read every message myself and reply within 24 to 48 business hours. I’ll give you an honest take on whether I’m the right fit and, if so, suggest a quick call to map out next steps.',
+		'I read every message myself and reply within 24 to 48 business hours. I’ll give you an honest take on whether I’m the right fit and, if so, propose a short call (20-30 minutes) to map out next steps: what you’re building, where you are, and how I’d approach it. No sales pitch, no commitment.',
 	'contact.copyEmail': 'Copy email',
 	'contact.copied': 'Copied!',
 	'contact.imageAlt':
@@ -100,7 +100,7 @@ export const en: MessageCatalog = {
 	'home.hero.h1':
 		'Custom web development, clean interfaces, and digital solutions without the bloat.',
 	'home.hero.body':
-		'I’m a Senior Frontend Developer and Computer Engineer in Barcelona. With 10+ years of experience and a background in graphic design, I partner with tech teams and small businesses to ship fast, maintainable, well-crafted software.',
+		'I’m a Senior Frontend Developer and Computer Engineer in Barcelona. With 15+ years of experience and a background in graphic design, I partner with tech teams and small businesses to ship fast, maintainable, well-crafted software.',
 	'home.hero.cta': 'More about me',
 	'home.scrollCue': 'Scroll to see more',
 
@@ -130,19 +130,19 @@ export const en: MessageCatalog = {
 	'home.sales.title': 'Open-book process, real-world results',
 	'home.sales.body':
 		'As a registered freelancer in Spain, I work under a strict open-book model: you deal directly with the person writing the code, and every domain, server, or external tool is registered in your name at cost, with no markups and no lock-in. Want to see how that looks in practice?',
-	'home.sales.cta': 'See my portfolio',
-	'home.sales.imageAlt': 'Pixel-art illustration representing my portfolio',
+	'home.sales.cta': 'See recent work',
+	'home.sales.imageAlt': 'Pixel-art illustration representing my recent work',
 
 	'home.contact.windowTitle': 'Contact',
 	'home.contact.h1': 'Have a project in mind or need to reinforce your team?',
 	'home.contact.body':
 		'Tell me briefly what you’re building and let’s figure out the best way forward.',
-	'home.contact.cta': 'Let’s talk',
+	'home.contact.cta': 'Tell me about your project',
 
 	'home.experience.title': 'Track record',
 	'home.experience.1.title': 'Distributed Teams',
 	'home.experience.1.body':
-		'10+ years shipping production software remotely for companies in the US, Germany, and Latin America.',
+		'15+ years shipping production software remotely for companies in the US, Germany, and Latin America.',
 	'home.experience.2.title': 'Complex UI & AI',
 	'home.experience.2.body':
 		'Hands-on experience with AI integrations, computer vision, and real-time data turned into clear user workflows.',
@@ -172,7 +172,7 @@ export const en: MessageCatalog = {
 	'services.doubts.title': 'Not sure which option fits best?',
 	'services.doubts.body':
 		'Send me a quick note about what you’re trying to solve and we’ll pick the simplest path together.',
-	'services.doubts.cta': 'Go to contact',
+	'services.doubts.cta': 'Tell me what you need',
 
 	'services.panel1.title': 'Senior Frontend Development (Staff Augmentation)',
 	'services.panel1.intro':
@@ -231,8 +231,9 @@ export const en: MessageCatalog = {
 		'Small businesses, independent professionals, and operations teams looking to clear a specific bottleneck.',
 	'services.panel3.cta': 'Talk about your project →',
 
-	'portfolio.title': 'Portfolio',
-	'portfolio.subtitle': 'Real projects, production code, and shipped work.',
+	'portfolio.title': 'Recent work',
+	'portfolio.subtitle':
+		'A selection of recent projects, production code, and shipped work.',
 	'portfolio.index.title': 'Project index',
 	'portfolio.index.1': 'Staff Augmentation',
 	'portfolio.index.2': 'Web Development',
@@ -243,7 +244,7 @@ export const en: MessageCatalog = {
 		'Building something similar or looking to strengthen your team?',
 	'portfolio.cta.body':
 		'Tell me what you’re working on and we’ll figure out how to approach it.',
-	'portfolio.cta.button': 'Go to contact',
+	'portfolio.cta.button': 'Tell me about your project',
 	'portfolio.details.open': '+ Technical details',
 	'portfolio.details.close': '− Hide technical details',
 

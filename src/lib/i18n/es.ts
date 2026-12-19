@@ -25,8 +25,9 @@ export const es: MessageCatalog = {
 	'menu.contact.description': 'Pongámonos en contacto',
 	'menu.services.title': 'Servicios',
 	'menu.services.description': 'Cómo podemos trabajar juntos',
-	'menu.portfolio.title': 'Portafolio',
-	'menu.portfolio.description': 'Proyectos reales y trabajo en producción',
+	'menu.portfolio.title': 'Trabajo reciente',
+	'menu.portfolio.description':
+		'Proyectos seleccionados y trabajo en producción',
 
 	'footer.signature': 'Luis Saturno · Barcelona',
 
@@ -42,7 +43,7 @@ export const es: MessageCatalog = {
 	'about.subtitle':
 		'Desarrollador Frontend Senior, Ingeniero en Computación y Diseñador Gráfico en Barcelona.',
 	'about.body.1':
-		'Llevo más de 10 años construyendo productos digitales en remoto para startups y empresas tecnológicas de Latinoamérica, Europa y EE. UU., desde plataformas de comercio electrónico y finanzas hasta herramientas con inteligencia artificial.',
+		'Llevo más de 15 años construyendo productos digitales en remoto para startups y empresas tecnológicas de Latinoamérica, Europa y EE. UU., desde plataformas de comercio electrónico y finanzas hasta herramientas con inteligencia artificial.',
 	'about.body.2':
 		'Mi formación une Ingeniería en Computación y Diseño Gráfico. Por eso me importa tanto que una aplicación sea sólida por dentro como que se sienta rápida, intuitiva y agradable por fuera.',
 	'about.body.3':
@@ -82,7 +83,7 @@ export const es: MessageCatalog = {
 	'contact.commitment.title': '¿Qué pasa después?',
 	'contact.commitment.lead': 'Tiempo habitual de respuesta: 24-48h laborables',
 	'contact.commitment.body':
-		'Leo todos los mensajes personalmente y respondo en un plazo de 24 a 48 horas laborables. Te diré con total honestidad si soy la persona adecuada para el proyecto y, si encaja, proponemos una llamada breve para definir los siguientes pasos.',
+		'Leo todos los mensajes personalmente y respondo en un plazo de 24 a 48 horas laborables. Te diré con total honestidad si soy la persona adecuada para el proyecto y, si encaja, propongo una llamada breve (20-30 minutos) para definir los siguientes pasos: qué quieres construir, en qué punto estás y cómo lo enfocaría. Sin discurso de ventas ni compromiso.',
 	'contact.copyEmail': 'Copiar email',
 	'contact.copied': '¡Copiado!',
 	'contact.imageAlt':
@@ -100,7 +101,7 @@ export const es: MessageCatalog = {
 	'home.hero.h1':
 		'Desarrollo web a medida, interfaces limpias y soluciones digitales sin complicaciones.',
 	'home.hero.body':
-		'Soy Desarrollador Frontend Senior e Ingeniero en Computación en Barcelona. Con más de 10 años de experiencia y formación en diseño gráfico, trabajo con equipos técnicos y pequeños negocios para crear software rápido, mantenible y bien diseñado.',
+		'Soy Desarrollador Frontend Senior e Ingeniero en Computación en Barcelona. Con más de 15 años de experiencia y formación en diseño gráfico, trabajo con equipos técnicos y pequeños negocios para crear software rápido, mantenible y bien diseñado.',
 	'home.hero.cta': 'Más sobre mí',
 	'home.scrollCue': 'Desplázate para ver más',
 
@@ -130,21 +131,21 @@ export const es: MessageCatalog = {
 	'home.sales.title': 'Trabajo transparente, resultados reales',
 	'home.sales.body':
 		'Como profesional autónomo registrado en España, trabajo bajo un modelo transparente (open-book): tratas directo con quien escribe el código y cada dominio, servidor o servicio se contrata a tu nombre y al precio real, sin comisiones ni ataduras. ¿Quieres ver cómo se traduce esto en proyectos reales?',
-	'home.sales.cta': 'Ver portafolio',
+	'home.sales.cta': 'Ver trabajo reciente',
 	'home.sales.imageAlt':
-		'Ilustración en pixel-art que representa mi portafolio',
+		'Ilustración en pixel-art que representa mi trabajo reciente',
 
 	'home.contact.windowTitle': 'Contacto',
 	'home.contact.h1':
 		'¿Tienes un proyecto en mente o buscas reforzar tu equipo?',
 	'home.contact.body':
 		'Cuéntame brevemente qué quieres construir y vemos juntos la mejor forma de encararlo.',
-	'home.contact.cta': 'Hablemos',
+	'home.contact.cta': 'Cuéntame tu proyecto',
 
 	'home.experience.title': 'Trayectoria',
 	'home.experience.1.title': 'Equipos Distribuidos',
 	'home.experience.1.body':
-		'Más de 10 años desarrollando software en remoto para empresas de EE. UU., Alemania y Latinoamérica.',
+		'Más de 15 años desarrollando software en remoto para empresas de EE. UU., Alemania y Latinoamérica.',
 	'home.experience.2.title': 'Interfaces Complejas e IA',
 	'home.experience.2.body':
 		'Experiencia real integrando IA, visión artificial y datos en tiempo real en flujos claros para el usuario.',
@@ -173,7 +174,7 @@ export const es: MessageCatalog = {
 	'services.doubts.title': '¿No tienes claro qué opción encaja mejor?',
 	'services.doubts.body':
 		'Escríbeme con lo que necesitas resolver y definimos juntos el camino más simple y directo.',
-	'services.doubts.cta': 'Ir a contacto',
+	'services.doubts.cta': 'Dime qué necesitas',
 
 	'services.panel1.title': 'Desarrollo Frontend Senior (Staff Augmentation)',
 	'services.panel1.intro':
@@ -233,9 +234,9 @@ export const es: MessageCatalog = {
 		'Pequeños comercios, profesionales independientes y equipos operativos que necesitan resolver un cuello de botella puntual.',
 	'services.panel3.cta': 'Hablemos de tu proyecto →',
 
-	'portfolio.title': 'Portafolio',
+	'portfolio.title': 'Trabajo reciente',
 	'portfolio.subtitle':
-		'Proyectos reales, código en producción y trabajo entregado.',
+		'Una selección de proyectos recientes, código en producción y trabajo entregado.',
 	'portfolio.index.title': 'Índice de proyectos',
 	'portfolio.index.1': 'Staff Augmentation',
 	'portfolio.index.2': 'Desarrollo Web',
@@ -245,7 +246,7 @@ export const es: MessageCatalog = {
 	'portfolio.cta.title': '¿Buscas algo similar para tu proyecto o equipo?',
 	'portfolio.cta.body':
 		'Cuéntame qué necesitas construir o resolver y vemos cómo enfocarlo.',
-	'portfolio.cta.button': 'Ir a contacto',
+	'portfolio.cta.button': 'Cuéntame tu proyecto',
 	'portfolio.details.open': '+ Detalles técnicos',
 	'portfolio.details.close': '− Ocultar detalles técnicos',
 
