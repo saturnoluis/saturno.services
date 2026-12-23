@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { lazy, Suspense, useState } from 'react';
 import { BrowserRouter, Outlet, Route, Routes } from 'react-router';
 import Desktop from '@/components/Desktop';
 import Footer from '@/components/Footer';
@@ -7,7 +7,6 @@ import Taskbar from '@/components/Taskbar';
 import AboutMeView from '@/views/AboutMeView';
 import ContactView from '@/views/ContactView';
 import HomeView from '@/views/HomeView';
-import MagicWindowView from '@/views/MagicWindowView';
 import NotFoundView from '@/views/NotFoundView';
 import PortfolioView from '@/views/PortfolioView';
 import ServicesView from '@/views/ServicesView';
@@ -17,6 +16,8 @@ import { I18nProvider } from '@/state/I18n';
 import { ThemeProvider } from '@/state/Theme';
 import { WallpaperProvider } from '@/state/Wallpaper';
 import './App.css';
+
+const MagicWindowView = lazy(() => import('@/views/MagicWindowView'));
 
 function DesktopLayout() {
 	const [menuOpen, setMenuOpen] = useState(false);
@@ -90,7 +91,11 @@ function App() {
 										/>
 										<Route
 											path='magic-window'
-											element={<MagicWindowView />}
+											element={
+												<Suspense fallback={null}>
+													<MagicWindowView />
+												</Suspense>
+											}
 										/>
 										<Route
 											path='contact'

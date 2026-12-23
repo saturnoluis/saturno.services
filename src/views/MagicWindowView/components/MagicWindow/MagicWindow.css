@@ -7,11 +7,7 @@
 	touch-action: manipulation;
 	border-radius: var(--radius-1);
 	background: #000;
-	perspective: 720px;
 
-	--magic-window-depth: 420px;
-	--magic-window-mote: oklch(from var(--color-seed-1) 0.84 0.1 h);
-	--magic-window-glow: oklch(from var(--color-seed-1) 0.56 0.16 h);
 	--magic-window-ink: oklch(from var(--color-seed-1) 0.96 0.03 h);
 }
 
@@ -29,200 +25,21 @@
 	box-shadow: inset 0 0 var(--size-6) oklch(0 0 0 / 0.9);
 }
 
-.MagicWindow__world {
+.MagicWindow__canvas {
 	position: absolute;
 	inset: 0;
-	transform-style: preserve-3d;
 	pointer-events: none;
 }
 
-.MagicWindow__world::before {
-	content: '';
-	position: absolute;
-	inset: -15%;
-	background:
-		radial-gradient(
-			ellipse at 50% 52%,
-			oklch(from var(--color-seed-1) 0.34 0.12 h / 0.3),
-			transparent 46%
-		),
-		radial-gradient(
-			ellipse at 50% 105%,
-			oklch(from var(--color-seed-3) 0.3 0.1 h / 0.24),
-			transparent 55%
-		);
-	filter: blur(24px);
-	transform: translateZ(-300px) scale(1.25);
-	animation: MagicWindow-haze 16s ease-in-out infinite alternate;
-}
-
-.MagicWindow__mote {
-	position: absolute;
-	top: var(--mote-y);
-	left: var(--mote-x);
-	width: var(--mote-size);
-	height: var(--mote-size);
-	border-radius: 50%;
-	background: var(--magic-window-mote);
-	box-shadow: 0 0 var(--size-2) var(--magic-window-glow);
-	opacity: 0;
-	animation: MagicWindow-mote var(--mote-duration) linear var(--mote-delay)
-		infinite;
-
-	--mote-x: 50%;
-	--mote-y: 50%;
-	--mote-size: 2px;
-	--mote-z: -80px;
-	--mote-rise: 30px;
-	--mote-sway: 8px;
-	--mote-duration: 12s;
-	--mote-delay: 0s;
-
-	&:nth-child(1) {
-		--mote-x: 14%;
-		--mote-y: 26%;
-		--mote-size: 2px;
-		--mote-z: -60px;
-		--mote-rise: 28px;
-		--mote-sway: 10px;
-		--mote-duration: 11s;
-		--mote-delay: -3s;
-	}
-
-	&:nth-child(2) {
-		--mote-x: 78%;
-		--mote-y: 18%;
-		--mote-size: 3px;
-		--mote-z: -130px;
-		--mote-rise: 36px;
-		--mote-sway: -12px;
-		--mote-duration: 14s;
-		--mote-delay: -7s;
-	}
-
-	&:nth-child(3) {
-		--mote-x: 34%;
-		--mote-y: 72%;
-		--mote-size: 2px;
-		--mote-z: -90px;
-		--mote-rise: 24px;
-		--mote-sway: 7px;
-		--mote-duration: 9s;
-		--mote-delay: -1s;
-	}
-
-	&:nth-child(4) {
-		--mote-x: 64%;
-		--mote-y: 62%;
-		--mote-size: 2px;
-		--mote-z: -40px;
-		--mote-rise: 32px;
-		--mote-sway: -9px;
-		--mote-duration: 12s;
-		--mote-delay: -9s;
-	}
-
-	&:nth-child(5) {
-		--mote-x: 22%;
-		--mote-y: 56%;
-		--mote-size: 3px;
-		--mote-z: -200px;
-		--mote-rise: 42px;
-		--mote-sway: 14px;
-		--mote-duration: 16s;
-		--mote-delay: -5s;
-	}
-
-	&:nth-child(6) {
-		--mote-x: 86%;
-		--mote-y: 78%;
-		--mote-size: 2px;
-		--mote-z: -110px;
-		--mote-rise: 26px;
-		--mote-sway: -8px;
-		--mote-duration: 10s;
-		--mote-delay: -2s;
-	}
-
-	&:nth-child(7) {
-		--mote-x: 48%;
-		--mote-y: 14%;
-		--mote-size: 1px;
-		--mote-z: -160px;
-		--mote-rise: 30px;
-		--mote-sway: 6px;
-		--mote-duration: 13s;
-		--mote-delay: -11s;
-	}
-
-	&:nth-child(8) {
-		--mote-x: 8%;
-		--mote-y: 84%;
-		--mote-size: 2px;
-		--mote-z: -70px;
-		--mote-rise: 34px;
-		--mote-sway: 12px;
-		--mote-duration: 12s;
-		--mote-delay: -6s;
-	}
-
-	&:nth-child(9) {
-		--mote-x: 92%;
-		--mote-y: 44%;
-		--mote-size: 1px;
-		--mote-z: -150px;
-		--mote-rise: 28px;
-		--mote-sway: -11px;
-		--mote-duration: 15s;
-		--mote-delay: -4s;
-	}
-
-	&:nth-child(10) {
-		--mote-x: 58%;
-		--mote-y: 88%;
-		--mote-size: 3px;
-		--mote-z: -180px;
-		--mote-rise: 38px;
-		--mote-sway: 9px;
-		--mote-duration: 17s;
-		--mote-delay: -10s;
-	}
-
-	&:nth-child(11) {
-		--mote-x: 40%;
-		--mote-y: 38%;
-		--mote-size: 2px;
-		--mote-z: -120px;
-		--mote-rise: 22px;
-		--mote-sway: -7px;
-		--mote-duration: 9s;
-		--mote-delay: -8s;
-	}
-
-	&:nth-child(12) {
-		--mote-x: 70%;
-		--mote-y: 34%;
-		--mote-size: 1px;
-		--mote-z: -50px;
-		--mote-rise: 30px;
-		--mote-sway: 10px;
-		--mote-duration: 10s;
-		--mote-delay: -0.5s;
-	}
-}
-
-.MagicWindow__answer {
+.MagicWindow__fallback {
 	position: absolute;
 	inset: 0;
 	display: grid;
 	place-items: center;
 	padding: var(--size-5);
-	transform-style: preserve-3d;
-	will-change: transform, opacity, filter;
-	animation: MagicWindow-answer 7.4s cubic-bezier(0.25, 0.7, 0.3, 1) both;
 }
 
-.MagicWindow__answer-text {
+.MagicWindow__fallback-answer {
 	display: block;
 	max-width: 16ch;
 	color: var(--magic-window-ink);
@@ -237,6 +54,7 @@
 	text-shadow:
 		0 0 var(--size-3) oklch(from var(--color-seed-1) 0.8 0.14 h / 0.75),
 		0 0 var(--size-5) oklch(from var(--color-seed-1) 0.55 0.16 h / 0.55);
+	animation: MagicWindow-fallback 7.4s ease both;
 }
 
 .MagicWindow__live {
@@ -251,122 +69,20 @@
 	border: 0;
 }
 
-.MagicWindow--shaking .MagicWindow__world {
-	animation: MagicWindow-shake 0.16s linear infinite;
-}
-
-@keyframes MagicWindow-haze {
-	0% {
-		opacity: 0.7;
-		transform: translateZ(-300px) scale(1.2);
-	}
-
-	100% {
-		opacity: 1;
-		transform: translateZ(-320px) scale(1.35);
-	}
-}
-
-@keyframes MagicWindow-mote {
-	0% {
-		opacity: 0;
-		transform: translate3d(0, 0, var(--mote-z));
-	}
-
-	18%,
-	72% {
-		opacity: 0.55;
-	}
-
-	100% {
-		opacity: 0;
-		transform: translate3d(
-			var(--mote-sway),
-			calc(var(--mote-rise) * -1),
-			var(--mote-z)
-		);
-	}
-}
-
-@keyframes MagicWindow-answer {
-	0% {
-		opacity: 0;
-		transform: translateZ(calc(var(--magic-window-depth) * -1)) scale(0.72);
-		filter: blur(14px) brightness(0.35);
-	}
-
-	20% {
-		opacity: 0.55;
-		transform: translateZ(-220px) scale(0.82);
-		filter: blur(6px) brightness(0.6);
-	}
-
-	38%,
-	77% {
-		opacity: 1;
-		transform: translateZ(0) scale(1);
-		filter: blur(0) brightness(1);
-	}
-
-	100% {
-		opacity: 0;
-		transform: translateZ(calc(var(--magic-window-depth) * -1)) scale(0.72);
-		filter: blur(14px) brightness(0.35);
-	}
-}
-
-@keyframes MagicWindow-answer-reduced {
-	0% {
-		opacity: 0;
-		transform: none;
-		filter: none;
-	}
-
-	10%,
-	76% {
-		opacity: 1;
-		transform: none;
-		filter: none;
-	}
-
-	100% {
-		opacity: 0;
-		transform: none;
-		filter: none;
-	}
-}
-
-@keyframes MagicWindow-shake {
+@keyframes MagicWindow-fallback {
 	0%,
 	100% {
-		transform: translate3d(0, 0, 0) rotate(0deg);
+		opacity: 0;
 	}
 
-	25% {
-		transform: translate3d(1px, -1px, 0) rotate(0.18deg);
-	}
-
-	75% {
-		transform: translate3d(-1px, 1px, 0) rotate(-0.18deg);
+	12%,
+	76% {
+		opacity: 1;
 	}
 }
 
 @media (prefers-reduced-motion: reduce) {
-	.MagicWindow__world::before {
-		animation: none;
-	}
-
-	.MagicWindow__mote {
-		opacity: 0.22;
-		animation: none;
-	}
-
-	.MagicWindow--shaking .MagicWindow__world {
-		animation: none;
-	}
-
-	.MagicWindow__answer {
-		animation-name: MagicWindow-answer-reduced;
+	.MagicWindow__fallback-answer {
 		animation-duration: 5.4s;
 	}
 }
