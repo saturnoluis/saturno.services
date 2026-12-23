@@ -33,7 +33,7 @@
 		"twgl.js": "^7.0.5"
 	},
 	"devDependencies": {
-		"@types/node": "^24.13.3",
+		"@types/node": "^26.6.12",
 		"@types/react": "^19.3.4",
 		"@types/react-dom": "^19.2.7",
 		"@types/three": "^0.188.0",
