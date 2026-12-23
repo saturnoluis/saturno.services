@@ -5,8 +5,8 @@ Unlisted 8-ball toy window: shake it to wake an answer hidden in the dark.
 ## Purpose
 
 A playful, unlisted easter egg. The window looks like a black square; shaking it
-makes a classic Magic 8-Ball response drift forward from the back of a dark 3D
-space, hold for a moment, and recede on its own.
+makes a dry, sardonic Magic 8-Ball response drift forward from the back of a
+dark 3D space, hold for a moment, and recede on its own.
 
 ## Route
 
@@ -39,7 +39,8 @@ main bundle)
   catalogs, split evenly across positive, neutral, and negative tones. Each
   reveal picks a tone uniformly (1/3 each) and an answer uniformly within it,
   avoiding an immediate repeat; the visible answer is mirrored in a polite live
-  region.
+  region. `npm run answers:check` verifies the pools stay in sync with both
+  locales.
 - If WebGL fails or is unavailable, a DOM fallback shows the answer text.
 
 ## Source
@@ -48,6 +49,7 @@ main bundle)
 - [MagicWindowView.css](./MagicWindowView.css)
 - [MagicWindow shell](./components/MagicWindow/MagicWindow.tsx)
 - [MagicWindow styles](./components/MagicWindow/MagicWindow.css)
+- [Answer pools](./components/MagicWindow/answers.ts)
 - [Scene](./components/MagicWindow/MagicWindowScene.tsx)
 - [Screenshots](../../../docs/screenshots/README.md)
 

@@ -74,6 +74,7 @@ Other scripts (see `package.json`):
 | `npm run screenshots`         | Regenerate the full-page screenshots locally                                     |
 | `npm run screenshots:install` | Download the Playwright Chromium build needed by screenshots (once)              |
 | `npm run docs:check`          | Verify every component and view folder has a README                              |
+| `npm run answers:check`       | Verify Magic Window answer pools match the i18n catalogs                         |
 | `npm run create`              | Scaffold a new component (see below)                                             |
 | `npm run copy:export`         | Regenerate `copy-review.md` from the source catalogs                             |
 | `npm run copy:import`         | Apply edits from `copy-review.md` back to the source                             |
@@ -155,7 +156,7 @@ src/
 │   ├── useScrollToTop.ts    # Scrolls a scrollable view to the top on mount
 │   ├── useWallpaperHeadingColor.ts # Picks a legible heading ink token from the wallpaper
 │   └── useWindowShake.ts    # Detects dragging shake gestures on fine pointers
-├── lib/                     # Pure utilities (no React)
+├── lib/                     # Shared pure utilities (no React)
 │   ├── color.ts             # oklch ↔ sRGB conversions, contrast helpers
 │   ├── controlSize.ts       # Shared control-size type
 │   ├── resolution.ts        # Resolution profiles + auto-detection
@@ -174,7 +175,7 @@ src/
     ├── ServicesView/
     ├── PortfolioView/
     ├── WallpaperEditorView/ # The main wallpaper editor (has its own components/)
-    ├── MagicWindowView/     # Unlisted 8-ball toy window (/magic-window)
+    ├── MagicWindowView/     # Unlisted 8-ball toy window (/magic-window, has its own components/)
     └── NotFoundView/        # Blue-screen 404 for unknown routes
 
 .github/
@@ -270,17 +271,20 @@ viewport.
 `/magic-window` is an unlisted, lazy-loaded easter egg (no `MainMenu` link).
 Inside a 480×480 `Window`, `MagicWindow` renders a React Three Fiber scene: a
 perspective camera with inertial shake and idle sway, additive haze, a seeded
-3D particle field, and a billboarded answer plane. Shaking the window reveals a
-dry, sardonic 8-ball answer picked from evenly weighted positive, neutral, and
-negative pools; it drifts forward from the dark depth, holds, and
-recedes on its own; the timeline is driven by `useFrame` with frame-rate
-independent damping, and reduced-motion users get an in-place crossfade.
+3D particle field, and a billboarded answer plane. Shaking the window reveals
+one of 36 dry, sardonic 8-ball answers, split evenly across positive, neutral,
+and negative pools and selected without repeating the previous answer; it
+drifts forward from the dark depth, holds, and recedes on its own. The timeline
+is driven by `useFrame` with frame-rate-independent damping, and reduced-motion
+users get an in-place crossfade.
 `useWindowShake()` reads pointer drag movement on fine pointers;
 `useDeviceShake()` handles accelerometer shakes on touch devices (requesting iOS
 permission on the first gesture); if neither is available, double-click or
 double-tap reveals the answer. The answer plane uses a VT323 `CanvasTexture`
 with a blur shader, and its palette derives from the active wallpaper seeds. A
-DOM fallback keeps the answer visible when WebGL is unavailable.
+DOM fallback keeps the answer visible when WebGL is unavailable. The route is
+lazy-loaded to keep Three.js out of the main bundle, so its route chunk is
+large and may trigger Vite's chunk-size warning.
 
 ### Heading ink over the wallpaper
 
@@ -329,6 +333,9 @@ When adding a token that JS must read, prefer a dedicated indirection token
 
 - **Path alias:** `@/` maps to `src/` (configured in both `vite.config.ts` and
   `tsconfig.app.json`). Always import via `@/...`.
+- **Helper placement:** general-purpose pure helpers live in `src/lib/`;
+  view- or component-private helpers can live beside the private components
+  they serve (for example, MagicWindow's palette and answer helpers).
 - **Component structure:** one folder per component under `src/components/`
   with a `ComponentName.tsx`, `ComponentName.css`, a `README.md`, and a barrel
   `index.ts` (`export { default } from './ComponentName.tsx'`). Views follow the
@@ -388,6 +395,7 @@ Add an entry to `WALLPAPER_THEMES` in
 npm run format:check
 npm run lint
 npm run docs:check
+npm run answers:check
 npm run build   # includes tsc -b type-check
 ```
 
