@@ -99,26 +99,52 @@ export const en: MessageCatalog = {
 	'magicWindow.helpBody':
 		'Grab the window and shake it to wake the answer hidden in the dark. On a device with no pointer, shake your device instead; if motion is unavailable, double-click or double-tap the dark space.',
 	'magicWindow.close': 'Close',
-	'magicWindow.answers.1': 'It is certain',
-	'magicWindow.answers.2': 'It is decidedly so',
-	'magicWindow.answers.3': 'Without a doubt',
-	'magicWindow.answers.4': 'Yes definitely',
-	'magicWindow.answers.5': 'You may rely on it',
-	'magicWindow.answers.6': 'As I see it, yes',
-	'magicWindow.answers.7': 'Most likely',
-	'magicWindow.answers.8': 'Outlook good',
-	'magicWindow.answers.9': 'Yes',
-	'magicWindow.answers.10': 'Signs point to yes',
-	'magicWindow.answers.11': 'Reply hazy, try again',
-	'magicWindow.answers.12': 'Ask again later',
-	'magicWindow.answers.13': 'Better not tell you now',
-	'magicWindow.answers.14': 'Cannot predict now',
-	'magicWindow.answers.15': 'Concentrate and ask again',
-	'magicWindow.answers.16': "Don't count on it",
-	'magicWindow.answers.17': 'My reply is no',
-	'magicWindow.answers.18': 'My sources say no',
-	'magicWindow.answers.19': 'Outlook not so good',
-	'magicWindow.answers.20': 'Very doubtful',
+	'magicWindow.answers.positive.1': 'Sure. What could possibly go wrong?',
+	'magicWindow.answers.positive.2': 'Yes, against my better judgment.',
+	'magicWindow.answers.positive.3': 'Absolutely. Try not to look surprised.',
+	'magicWindow.answers.positive.4':
+		'Fine, yes. The odds are weirdly in your favor.',
+	'magicWindow.answers.positive.5': 'Backed by questionable evidence: yes.',
+	'magicWindow.answers.positive.6': 'I’m as thrilled as I get: yes.',
+	'magicWindow.answers.positive.7': 'Go ahead. I’ve seen worse decisions.',
+	'magicWindow.answers.positive.8': 'Yes. Even the void seems impressed.',
+	'magicWindow.answers.positive.9': 'Consider it done. Don’t make it weird.',
+	'magicWindow.answers.positive.10':
+		'The stars say yes. They’re rarely this nice.',
+	'magicWindow.answers.positive.11': 'You may rely on it. God help us all.',
+	'magicWindow.answers.positive.12': 'Sure, take the win. They’re rare.',
+	'magicWindow.answers.neutral.1': 'No idea. Ask someone who cares.',
+	'magicWindow.answers.neutral.2': 'The void has no opinion. Yet.',
+	'magicWindow.answers.neutral.3': 'Maybe. Let’s not make it a thing.',
+	'magicWindow.answers.neutral.4': 'I’ve seen worse ideas. Today, even.',
+	'magicWindow.answers.neutral.5':
+		'Ask again after you’ve lowered expectations.',
+	'magicWindow.answers.neutral.6': 'The signals are fuzzy. Or I’m distracted.',
+	'magicWindow.answers.neutral.7': 'Could go either way. Thrilling, right?',
+	'magicWindow.answers.neutral.8': 'Not saying yes. Not saying no. Enjoy.',
+	'magicWindow.answers.neutral.9': 'I’m on the fence, and the fence is boring.',
+	'magicWindow.answers.neutral.10': 'Consult your conscience. Mine’s on break.',
+	'magicWindow.answers.neutral.11': 'It’s a coin toss. I don’t do coins.',
+	'magicWindow.answers.neutral.12': 'The answer is cloudy. Like my judgment.',
+	'magicWindow.answers.negative.1': 'No. The fact you had to ask concerns me.',
+	'magicWindow.answers.negative.2':
+		'Absolutely not. Don’t make me repeat myself.',
+	'magicWindow.answers.negative.3':
+		'No, and the universe seemed smug about it.',
+	'magicWindow.answers.negative.4':
+		'Not a chance. I admire the optimism, though.',
+	'magicWindow.answers.negative.5': 'The stars said no. They also laughed.',
+	'magicWindow.answers.negative.6': 'Bad idea. I’d quit while you’re behind.',
+	'magicWindow.answers.negative.7': 'No. Lower the bar. Actually, keep it low.',
+	'magicWindow.answers.negative.8':
+		'Nope. Even the void is embarrassed for you.',
+	'magicWindow.answers.negative.9':
+		'My sources say no. My sources are rarely wrong.',
+	'magicWindow.answers.negative.10':
+		'Don’t hold your breath. You’ll look silly.',
+	'magicWindow.answers.negative.11': 'Outlook grim. At least it’s consistent.',
+	'magicWindow.answers.negative.12':
+		'No. Spend your energy on something less doomed.',
 
 	'home.hero.windowTitle': 'Luis Saturno - Home',
 	'home.hero.imageAlt':

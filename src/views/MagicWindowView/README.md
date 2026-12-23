@@ -35,8 +35,11 @@ main bundle)
     - Fine pointer: shake the window while dragging it (`useWindowShake`).
     - No fine pointer: shake the device (`useDeviceShake`).
     - No pointer or device-motion support/permission: double-click or double-tap.
-- Classic 20 Magic 8-Ball answers in English and Spanish via the i18n catalogs;
-  the visible answer is mirrored in a polite live region.
+- 36 dry, sardonic Magic 8-Ball answers in English and Spanish via the i18n
+  catalogs, split evenly across positive, neutral, and negative tones. Each
+  reveal picks a tone uniformly (1/3 each) and an answer uniformly within it,
+  avoiding an immediate repeat; the visible answer is mirrored in a polite live
+  region.
 - If WebGL fails or is unavailable, a DOM fallback shows the answer text.
 
 ## Source
