@@ -11,7 +11,7 @@ The site is a desktop metaphor: a full-screen `Desktop` hosts a fixed `Taskbar`
 at the top, a wallpaper (a live WebGL2 shader) behind everything, and draggable,
 resizable `Window`s that wrap the routed pages.
 
-> **Last updated:** December 15, 2026 — keep this document updated on a regular
+> **Last updated:** December 23, 2026 — keep this document updated on a regular
 > basis as the project evolves.
 
 > Working instructions for AI agents (workflow, conventions, commit rules) live
@@ -148,9 +148,11 @@ src/
 │   ├── Wallpaper/           # WallpaperContext + useWallpaper(), WallpaperProvider, seedColors
 │   ├── usePageTitle.ts      # Sets the document title from the active locale
 │   ├── useRandomWindowPosition.ts # Shared hook for window positioning
+│   ├── useDeviceShake.ts    # Detects device shake for coarse-pointer fallback
 │   ├── useScrollProgress.ts # Tracks HomeView scroll progress
 │   ├── useScrollToTop.ts    # Scrolls a scrollable view to the top on mount
-│   └── useWallpaperHeadingColor.ts # Picks a legible heading ink token from the wallpaper
+│   ├── useWallpaperHeadingColor.ts # Picks a legible heading ink token from the wallpaper
+│   └── useWindowShake.ts    # Detects dragging shake gestures on fine pointers
 ├── lib/                     # Pure utilities (no React)
 │   ├── color.ts             # oklch ↔ sRGB conversions, contrast helpers
 │   ├── controlSize.ts       # Shared control-size type
@@ -170,6 +172,7 @@ src/
     ├── ServicesView/
     ├── PortfolioView/
     ├── WallpaperEditorView/ # The main wallpaper editor (has its own components/)
+    ├── MagicWindowView/     # Unlisted 8-ball toy window (/magic-window)
     └── NotFoundView/        # Blue-screen 404 for unknown routes
 
 .github/
@@ -259,6 +262,17 @@ viewport.
 - `ResolutionProfile`s (mobile / tablet / laptop) live in `src/lib/resolution.ts`
   with aspect-ratio auto-detection; `downloadWallpaper.ts` renders the wallpaper
   at a target resolution and downloads it.
+
+### Magic Window toy
+
+`/magic-window` is an unlisted easter egg (no `MainMenu` link). Inside a 480×480
+`Window`, `MagicWindow` renders a black CSS 3D stage with haze, vignette, and
+drifting motes. Shaking the window reveals a random classic 8-ball answer that
+drifts forward from the back of the stage, holds, and recedes by itself (pure
+CSS keyframes; reduced-motion users get a crossfade). `useWindowShake()` reads
+pointer drag movement on fine pointers; `useDeviceShake()` handles accelerometer
+shakes on touch devices (requesting iOS permission on the first gesture); if
+neither is available, double-click/double-tap reveals the answer.
 
 ### Heading ink over the wallpaper
 

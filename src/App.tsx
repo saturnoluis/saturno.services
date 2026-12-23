@@ -7,6 +7,7 @@ import Taskbar from '@/components/Taskbar';
 import AboutMeView from '@/views/AboutMeView';
 import ContactView from '@/views/ContactView';
 import HomeView from '@/views/HomeView';
+import MagicWindowView from '@/views/MagicWindowView';
 import NotFoundView from '@/views/NotFoundView';
 import PortfolioView from '@/views/PortfolioView';
 import ServicesView from '@/views/ServicesView';
@@ -86,6 +87,10 @@ function App() {
 										<Route
 											path='wallpaper-editor'
 											element={<WallpaperEditorView />}
+										/>
+										<Route
+											path='magic-window'
+											element={<MagicWindowView />}
 										/>
 										<Route
 											path='contact'
