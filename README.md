@@ -48,6 +48,7 @@ prerendering, which is not enabled yet.
 | Build tool  | Vite 8 (`@vitejs/plugin-react`)            |
 | Routing     | `react-router` v8                          |
 | WebGL       | `twgl.js` (WebGL2 wallpaper renderer)      |
+| 3D toy      | `@react-three/fiber` + `three`             |
 | Linting     | `oxlint`                                   |
 | Formatting  | `prettier` (tabs, width 82, single quotes) |
 | Package mgr | npm (`.npmrc` sets `ignore-scripts=true`)  |
@@ -149,6 +150,7 @@ src/
 │   ├── usePageTitle.ts      # Sets the document title from the active locale
 │   ├── useRandomWindowPosition.ts # Shared hook for window positioning
 │   ├── useDeviceShake.ts    # Detects device shake for coarse-pointer fallback
+│   ├── useReducedMotion.ts  # Subscribes to prefers-reduced-motion
 │   ├── useScrollProgress.ts # Tracks HomeView scroll progress
 │   ├── useScrollToTop.ts    # Scrolls a scrollable view to the top on mount
 │   ├── useWallpaperHeadingColor.ts # Picks a legible heading ink token from the wallpaper
@@ -265,14 +267,19 @@ viewport.
 
 ### Magic Window toy
 
-`/magic-window` is an unlisted easter egg (no `MainMenu` link). Inside a 480×480
-`Window`, `MagicWindow` renders a black CSS 3D stage with haze, vignette, and
-drifting motes. Shaking the window reveals a random classic 8-ball answer that
-drifts forward from the back of the stage, holds, and recedes by itself (pure
-CSS keyframes; reduced-motion users get a crossfade). `useWindowShake()` reads
-pointer drag movement on fine pointers; `useDeviceShake()` handles accelerometer
-shakes on touch devices (requesting iOS permission on the first gesture); if
-neither is available, double-click/double-tap reveals the answer.
+`/magic-window` is an unlisted, lazy-loaded easter egg (no `MainMenu` link).
+Inside a 480×480 `Window`, `MagicWindow` renders a React Three Fiber scene: a
+perspective camera with inertial shake and idle sway, additive haze, a seeded
+3D particle field, and a billboarded answer plane. Shaking the window reveals a
+random classic 8-ball answer that drifts forward from the dark depth, holds, and
+recedes on its own; the timeline is driven by `useFrame` with frame-rate
+independent damping, and reduced-motion users get an in-place crossfade.
+`useWindowShake()` reads pointer drag movement on fine pointers;
+`useDeviceShake()` handles accelerometer shakes on touch devices (requesting iOS
+permission on the first gesture); if neither is available, double-click or
+double-tap reveals the answer. The answer plane uses a VT323 `CanvasTexture`
+with a blur shader, and its palette derives from the active wallpaper seeds. A
+DOM fallback keeps the answer visible when WebGL is unavailable.
 
 ### Heading ink over the wallpaper
 
