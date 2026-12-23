@@ -1,0 +1,5 @@
+.MagicWindowView__window {
+	box-shadow:
+		var(--shadow-window),
+		0 0 var(--size-6) oklch(from var(--color-seed-1) 0.4 0.12 h / 0.22);
+}
