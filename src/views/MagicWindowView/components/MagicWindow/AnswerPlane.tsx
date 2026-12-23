@@ -283,18 +283,19 @@ export default function AnswerPlane({
 			}
 		} else if (timeline.phase === 'hold') {
 			const duration = reduced ? REDUCED_HOLD_DURATION : HOLD_DURATION;
-			const time = timeline.elapsed;
+			const time = timeline.phaseTime;
 			const motion = reduced ? 0 : 1;
+			const drift = smoothstep(0, 0.9, time);
 
-			current.z = Math.sin(time * 0.5) * 0.06 * motion;
-			current.y = Math.sin(time * 0.4 + 0.8) * 0.05 * motion;
-			current.scale = 1 + Math.sin(time * 0.65) * 0.012 * motion;
+			current.z = Math.sin(time * 0.5) * 0.06 * motion * drift;
+			current.y = Math.sin(time * 0.4) * 0.05 * motion * drift;
+			current.scale = 1 + Math.sin(time * 0.65) * 0.012 * motion * drift;
 			current.opacity = 1;
 			current.blur = 0;
-			current.tiltX = Math.sin(time * 0.36) * 0.025 * motion;
-			current.tiltY = Math.cos(time * 0.31) * 0.03 * motion;
-			current.tiltZ = Math.sin(time * 0.27 + 1.2) * 0.015 * motion;
-			current.intensity = 1 + Math.sin(time * 0.8) * 0.06 * motion;
+			current.tiltX = Math.sin(time * 0.36) * 0.025 * motion * drift;
+			current.tiltY = Math.sin(time * 0.31) * 0.03 * motion * drift;
+			current.tiltZ = Math.sin(time * 0.27) * 0.015 * motion * drift;
+			current.intensity = 1 + Math.sin(time * 0.8) * 0.06 * motion * drift;
 
 			if (timeline.phaseTime >= duration) {
 				timeline.phase = 'exit';
