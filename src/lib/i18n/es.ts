@@ -100,26 +100,57 @@ export const es: MessageCatalog = {
 	'magicWindow.helpBody':
 		'Toma la ventana y agítala para despertar la respuesta oculta en la oscuridad. En un dispositivo sin puntero, agita el dispositivo; si no hay sensor de movimiento, haz doble clic o doble toque sobre el espacio oscuro.',
 	'magicWindow.close': 'Cerrar',
-	'magicWindow.answers.1': 'Es seguro',
-	'magicWindow.answers.2': 'Sin duda alguna',
-	'magicWindow.answers.3': 'Sin duda',
-	'magicWindow.answers.4': 'Sí, definitivamente',
-	'magicWindow.answers.5': 'Puedes confiar en ello',
-	'magicWindow.answers.6': 'A mi parecer, sí',
-	'magicWindow.answers.7': 'Muy probable',
-	'magicWindow.answers.8': 'Buen pronóstico',
-	'magicWindow.answers.9': 'Sí',
-	'magicWindow.answers.10': 'Las señales dicen que sí',
-	'magicWindow.answers.11': 'Respuesta difusa, intenta de nuevo',
-	'magicWindow.answers.12': 'Pregunta de nuevo más tarde',
-	'magicWindow.answers.13': 'Mejor no decírtelo ahora',
-	'magicWindow.answers.14': 'No puedo predecir ahora',
-	'magicWindow.answers.15': 'Concéntrate y vuelve a preguntar',
-	'magicWindow.answers.16': 'No cuentes con ello',
-	'magicWindow.answers.17': 'Mi respuesta es no',
-	'magicWindow.answers.18': 'Mis fuentes dicen que no',
-	'magicWindow.answers.19': 'Mal pronóstico',
-	'magicWindow.answers.20': 'Muy dudoso',
+	'magicWindow.answers.positive.1': 'Claro. ¿Qué podría salir mal?',
+	'magicWindow.answers.positive.2': 'Sí, contra mi sano juicio.',
+	'magicWindow.answers.positive.3': 'Por supuesto. Disimula la sorpresa.',
+	'magicWindow.answers.positive.4':
+		'Vale, sí. El destino se ha vuelto generoso.',
+	'magicWindow.answers.positive.5': 'Con pruebas dudosas, pero sí.',
+	'magicWindow.answers.positive.6': 'Estoy de un entusiasmo raro: sí.',
+	'magicWindow.answers.positive.7': 'Adelante. He tomado peores decisiones.',
+	'magicWindow.answers.positive.8': 'Sí. Hasta el vacío parece impresionado.',
+	'magicWindow.answers.positive.9': 'Hecho. No lo hagas raro.',
+	'magicWindow.answers.positive.10': 'Las estrellas dicen que sí. Qué amables.',
+	'magicWindow.answers.positive.11':
+		'Puedes confiar. Que el vacío nos pille confesados.',
+	'magicWindow.answers.positive.12': 'Acepta la victoria. No abundan.',
+	'magicWindow.answers.neutral.1':
+		'Ni idea. Pregúntale a alguien que le importe.',
+	'magicWindow.answers.neutral.2': 'El vacío no tiene opinión. Aún.',
+	'magicWindow.answers.neutral.3': 'Tal vez. No le demos más importancia.',
+	'magicWindow.answers.neutral.4':
+		'He visto ideas peores. Hoy mismo, de hecho.',
+	'magicWindow.answers.neutral.5':
+		'Vuelve cuando tengas expectativas más bajas.',
+	'magicWindow.answers.neutral.6': 'Las señales están borrosas. O me distraje.',
+	'magicWindow.answers.neutral.7': 'Puede ir bien o mal. Emocionante, ¿no?',
+	'magicWindow.answers.neutral.8': 'No digo sí. No digo no. Disfruta.',
+	'magicWindow.answers.neutral.9': 'Estoy en la valla, y la valla aburre.',
+	'magicWindow.answers.neutral.10':
+		'Consulta tu conciencia. La mía está de descanso.',
+	'magicWindow.answers.neutral.11':
+		'Es una moneda al aire. Yo no hago monedas.',
+	'magicWindow.answers.neutral.12':
+		'La respuesta está nublada. Como mi criterio.',
+	'magicWindow.answers.negative.1': 'No. Que tengas que preguntar me preocupa.',
+	'magicWindow.answers.negative.2': 'Rotundamente no. No me hagas repetirlo.',
+	'magicWindow.answers.negative.3':
+		'No, y el universo parecía satisfecho con ello.',
+	'magicWindow.answers.negative.4':
+		'Ni de broma. Me gusta tu optimismo, eso sí.',
+	'magicWindow.answers.negative.5':
+		'Las estrellas dijeron que no. Y se rieron.',
+	'magicWindow.answers.negative.6': 'Mala idea. Abandona mientras vas ganando.',
+	'magicWindow.answers.negative.7': 'No. Baja el listón. Mejor mantenlo bajo.',
+	'magicWindow.answers.negative.8':
+		'No. Hasta el vacío siente vergüenza ajena.',
+	'magicWindow.answers.negative.9': 'Mis fuentes dicen que no. Suelen acertar.',
+	'magicWindow.answers.negative.10':
+		'No aguantes la respiración. Harás el ridículo.',
+	'magicWindow.answers.negative.11':
+		'Pronóstico sombrío. Al menos es coherente.',
+	'magicWindow.answers.negative.12':
+		'No. Dedica tus fuerzas a algo menos condenado.',
 
 	'home.hero.windowTitle': 'Luis Saturno - Inicio',
 	'home.hero.imageAlt':
