@@ -51,7 +51,10 @@ the commit-msg hook.
 ## Structure rules
 
 - Do not introduce a new top-level directory (e.g. `src/hooks/`) without a good
-  reason. Hooks live in `src/state/`, pure helpers in `src/lib/`.
+  reason. Hooks live in `src/state/`. General-purpose pure helpers live in
+  `src/lib/`; view- or component-private helpers can live beside the private
+  components they serve (for example, MagicWindow's palette, answer-pool, and
+  texture helpers).
 - State follows the same folder-per-feature shape as components/views: each
   context/provider pair lives in its own folder under `src/state/` (e.g.
   `Theme/`) with a barrel `index.ts` that re-exports the context, hook, and
@@ -82,6 +85,7 @@ the commit-msg hook.
 npm run format:check
 npm run lint
 npm run docs:check
+npm run answers:check
 npm run build   # includes tsc -b type-check
 ```
 
