@@ -14,10 +14,10 @@ import { useReducedMotion } from '@/state/useReducedMotion';
 import { useWallpaper } from '@/state/Wallpaper';
 import { useWindowShake } from '@/state/useWindowShake';
 import MagicWindowScene from './MagicWindowScene';
+import { pickMagicWindowAnswer } from './answers';
 import { deriveMagicWindowPalette } from './palette';
 import './MagicWindow.css';
 
-const ANSWER_COUNT = 20;
 const DOUBLE_ACTIVATION_MS = 400;
 const DOUBLE_ACTIVATION_DISTANCE = 32;
 
@@ -79,7 +79,7 @@ export default function MagicWindow() {
 	const { uniforms } = useWallpaper();
 	const reducedMotion = useReducedMotion();
 	const stageRef = useRef<HTMLDivElement>(null);
-	const previousAnswerRef = useRef(-1);
+	const previousAnswerRef = useRef<string | null>(null);
 	const revealIdRef = useRef(0);
 	const lastTapRef = useRef<LastTap | null>(null);
 	const [activeAnswer, setActiveAnswer] = useState<ActiveAnswer | null>(null);
@@ -112,16 +112,10 @@ export default function MagicWindow() {
 	}, []);
 
 	const revealAnswer = useCallback(() => {
-		let index = Math.floor(Math.random() * ANSWER_COUNT);
-		if (index === previousAnswerRef.current) {
-			index = (index + 1) % ANSWER_COUNT;
-		}
-		previousAnswerRef.current = index;
+		const key = pickMagicWindowAnswer(previousAnswerRef.current);
+		previousAnswerRef.current = key;
 		revealIdRef.current += 1;
-		setActiveAnswer({
-			id: revealIdRef.current,
-			key: `magicWindow.answers.${index + 1}`,
-		});
+		setActiveAnswer({ id: revealIdRef.current, key });
 	}, []);
 
 	const windowShake = useWindowShake(stageRef, revealAnswer);

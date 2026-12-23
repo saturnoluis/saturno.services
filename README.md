@@ -271,7 +271,8 @@ viewport.
 Inside a 480×480 `Window`, `MagicWindow` renders a React Three Fiber scene: a
 perspective camera with inertial shake and idle sway, additive haze, a seeded
 3D particle field, and a billboarded answer plane. Shaking the window reveals a
-random classic 8-ball answer that drifts forward from the dark depth, holds, and
+dry, sardonic 8-ball answer picked from evenly weighted positive, neutral, and
+negative pools; it drifts forward from the dark depth, holds, and
 recedes on its own; the timeline is driven by `useFrame` with frame-rate
 independent damping, and reduced-motion users get an in-place crossfade.
 `useWindowShake()` reads pointer drag movement on fine pointers;
