@@ -22,6 +22,7 @@
 		"create": "node scripts/create-component.mjs",
 		"copy:export": "node scripts/copy-export.mjs",
 		"copy:import": "node scripts/copy-import.mjs",
+		"release": "node scripts/release.mjs",
 		"deploy": "bash scripts/deploy.sh"
 	},
 	"dependencies": {

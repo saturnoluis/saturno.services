@@ -11,7 +11,7 @@ The site is a desktop metaphor: a full-screen `Desktop` hosts a fixed `Taskbar`
 at the top, a wallpaper (a live WebGL2 shader) behind everything, and draggable,
 resizable `Window`s that wrap the routed pages.
 
-> **Last updated:** December 23, 2026 — keep this document updated on a regular
+> **Last updated:** December 24, 2026 — keep this document updated on a regular
 > basis as the project evolves.
 
 > Working instructions for AI agents (workflow, conventions, commit rules) live
@@ -78,6 +78,7 @@ Other scripts (see `package.json`):
 | `npm run create`              | Scaffold a new component (see below)                                             |
 | `npm run copy:export`         | Regenerate `copy-review.md` from the source catalogs                             |
 | `npm run copy:import`         | Apply edits from `copy-review.md` back to the source                             |
+| `npm run release`             | Validate `develop`, create a release commit, and fast-forward `main` (see below) |
 | `npm run deploy`              | Build from a clean `main` and atomically publish to the server (see below)       |
 | `npm run prepare`             | Point Git at the commit-msg hook in `scripts/git-hooks`                          |
 
@@ -113,19 +114,41 @@ Regenerate it with `npm run copy:export`, edit only the text after the `EN:`,
 the changes back into the source catalogs, theme labels, palette labels, preset
 labels, and `index.html` metadata. Keep the `###` ids and prefixes untouched.
 
-### Deployment
+### Releasing and deployment
+
+Day-to-day work happens on `develop` (directly or on feature branches rebased
+into it). `main` is a fast-forward-only deploy line: it only advances when
+`npm run release` promotes a release commit from `develop`. There are no
+release tags.
 
 `scripts/deploy.sh` (run as `npm run deploy`) builds and publishes the site to
-the server that Caddy serves. It only runs from a clean `main` branch, refuses
-to redeploy an already deployed commit or version (bump `package.json` version,
-or pass `--force` to redeploy the same version or commit), then runs `npm ci` +
-`npm run build`, atomically swaps the Vite output into place, stamps a
-`version.txt`, and health-checks the live URL.
+the server that Caddy serves. It only runs from a clean `main` whose HEAD is a
+release commit (`chore(release): vX.Y.Z`) matching `package.json` and
+`origin/main`, refuses to redeploy an already deployed commit or version (bump
+the version, or pass `--force` to redeploy the same version or commit), then
+runs `npm ci` + `npm run build`, atomically swaps the Vite output into place,
+stamps a `version.txt`, and health-checks the live URL.
+
+To cut a release, from a clean, up-to-date `develop` branch:
 
 ```bash
-npm run deploy                # alias for ./scripts/deploy.sh
-npm run deploy -- --force     # redeploy the same version or commit
+npm run release
+git push origin develop main
 ```
+
+`npm run release` checks formatting, lint, docs, answers, and the production
+build, prompts for a semver bump, opens the generated release notes in your
+editor, commits the version bump and notes as `chore(release): vX.Y.Z` on
+`develop`, and fast-forwards local `main` to it. It never pushes.
+
+On the VPS, pull `main` and deploy:
+
+```bash
+git pull --ff-only
+npm run deploy
+```
+
+Verify the live version with `curl -s https://saturno.services/version.txt`.
 
 ## Project structure
 

@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Deploy script for saturno.services
-# Builds the site from a clean main branch and atomically publishes the
-# Vite output to /opt/sites/saturno, the directory Caddy serves.
-# Deploys the local main commit; provenance comes from the guards below.
+# Builds the site from a clean main branch at a release commit and
+# atomically publishes the Vite output to /opt/sites/saturno, the
+# directory Caddy serves.
 #
 # Usage:   ./scripts/deploy.sh [--force]
 # --force skips the already-deployed commit and version refusals (use to
@@ -34,24 +34,28 @@ fi
 VERSION="$(node -p "require('./package.json').version")"
 COMMIT="$(git rev-parse --short HEAD)"
 
-TAG="$(git describe --tags --exact-match 2>/dev/null || true)"
-if [ "$TAG" != "v$VERSION" ]; then
-	echo "✗ Refusing: HEAD is not tagged 'v$VERSION' (found: ${TAG:-none})." >&2
-	echo "  Tag the deploy commit on main and push the tag first:" >&2
-	echo "    git tag v$VERSION && git push origin main v$VERSION" >&2
+SUBJECT="$(git log -1 --format=%s HEAD)"
+if [ "$SUBJECT" != "chore(release): v$VERSION" ]; then
+	echo "✗ Refusing: HEAD is not a release commit for v$VERSION." >&2
+	echo "  Expected subject: chore(release): v$VERSION" >&2
+	echo "  Found: ${SUBJECT:-none}" >&2
 	exit 1
 fi
 
-if ! git ls-remote --tags origin "refs/tags/v$VERSION" | grep -q .; then
-	echo "✗ Refusing: tag v$VERSION exists locally but is not pushed to origin." >&2
-	echo "  Run: git push origin v$VERSION" >&2
-	exit 1
+if git rev-parse --verify --quiet refs/remotes/origin/main >/dev/null; then
+	ORIGIN_MAIN="$(git rev-parse origin/main)"
+	HEAD_SHA="$(git rev-parse HEAD)"
+	if [ "$HEAD_SHA" != "$ORIGIN_MAIN" ]; then
+		echo "✗ Refusing: local main is not at origin/main." >&2
+		echo "  Run: git pull --ff-only origin main" >&2
+		exit 1
+	fi
 fi
 
 if [ "$FORCE" != "--force" ] && [ -f "$COMMIT_STAMP_FILE" ] \
 	&& grep -q "^$COMMIT" "$COMMIT_STAMP_FILE"; then
-	echo "✗ Refusing: commit $COMMIT is already deployed."
-	echo "  Deploy happens only from unpushed new commits on main." >&2
+	echo "✗ Refusing: commit $COMMIT is already deployed." >&2
+	echo "  Bump the release version or pass --force to redeploy." >&2
 	exit 1
 fi
 

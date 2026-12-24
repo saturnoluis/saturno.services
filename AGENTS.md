@@ -89,30 +89,40 @@ npm run answers:check
 npm run build   # includes tsc -b type-check
 ```
 
+## Branching and releases
+
+Work on `develop`, either directly or on feature branches rebased into it.
+Keep `develop` linear. `main` is the deploy line and is fast-forward only: it
+only advances when `npm run release` promotes a release commit from `develop`.
+There are no release tags.
+
+1. From a clean `develop` synced with `origin/develop`, run
+   `npm run release`. It runs `format:check`, `lint`, `docs:check`,
+   `answers:check`, and `build`, prompts for a `patch`, `minor`, or `major`
+   bump, opens the generated release notes in your editor, commits the bump
+   as `chore(release): vX.Y.Z` on `develop`, and fast-forwards local `main`.
+   It never pushes.
+2. Push both branches: `git push origin develop main`.
+3. On the VPS, pull `main` and run `npm run deploy`.
+4. Verify: `curl -s https://saturno.services/version.txt` must show the new
+   version.
+
 ## Deploying to the VPS
 
 Production is `https://saturno.services`, served by Caddy from `/opt/sites/saturno/`
 on the VPS. Deploys publish built artifacts only; source stays in this repo
 (`~/repos/saturno.services/` on the VPS).
 
-```bash
-git push                       # after committing; GitHub is the source of truth
-```
+`scripts/deploy.sh` (run as `npm run deploy`; optional `--force` redeploys the
+same version or commit deliberately) refuses to run unless on a clean `main`
+whose HEAD subject is `chore(release): vX.Y.Z` matching `package.json` and
+`origin/main`. It also refuses to redeploy an already deployed commit or
+version unless `--force` is passed. It builds, stamps `dist/version.txt`
+(version, commit, UTC date), atomically swaps the artifact into
+`/opt/sites/saturno/`, and health-checks the live site.
 
-1. Bump `version` in `package.json` (semver), commit on `main`.
-2. Run `npm run deploy` (alias for `./scripts/deploy.sh`; optional `--force`
-   redeploys the same version or commit deliberately: `npm run deploy -- --force`).
-3. The script refuses to run unless on a clean `main` whose commit is
-   new (not the one already deployed) and whose `package.json` version
-   differs from the deployed one. `--force` skips both refusals. It builds,
-   stamps `dist/version.txt` (version, commit, UTC date), atomically swaps
-   the artifact into `/opt/sites/saturno/` and health-checks the live
-   site. Fully offline: no network fetch, no SSH key needed.
-4. Verify: `curl -s https://saturno.services/version.txt` must show
-   the new version.
-
-The live version stamp is also the quickest way to know what the
-public site is running at any moment.
+The live version stamp is also the quickest way to know what the public site is
+running at any moment.
 
 ## Commit rules
 
