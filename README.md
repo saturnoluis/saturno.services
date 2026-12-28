@@ -179,6 +179,7 @@ src/
 ├── main.tsx                 # React entry point
 ├── App.tsx                  # Router + Desktop layout
 ├── index.css                # Reset, font-face, base styles
+├── glass.css                # Shared glass surface (.Glass / .Glass--lens)
 ├── tokens.css               # Design tokens (CSS custom properties) — single source of truth
 ├── components/              # Reusable UI primitives (one folder per component)
 │   ├── Button/  Checkbox/  ColorInput/  Columns/  Content/  Details/

@@ -1,6 +1,5 @@
 .Glass {
 	background: var(--color-glass-fill);
-	box-shadow: var(--shadow-glass-rim);
 	backdrop-filter: var(--strength-glass-blur) var(--strength-glass-saturation);
 }
 
