@@ -172,7 +172,7 @@
 	padding: var(--size-4) var(--size-4);
 	scroll-margin-top: calc(var(--size-taskbar) + var(--size-4));
 	background-color: oklch(from var(--color-reading-surface) l c h / 0.4);
-	backdrop-filter: blur(var(--size-4));
+	backdrop-filter: var(--strength-glass-blur);
 }
 
 .HomeView__services-container {
