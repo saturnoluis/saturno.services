@@ -36,9 +36,9 @@ Custom pixel-art illustrations are by Dulce Camacho (`@dulceilustra` ·
 ## Canonical URL
 
 The production origin is `https://saturno.services`. `public/` ships
-`robots.txt`, `sitemap.xml`, and `og.jpg`, and `index.html` carries canonical
-URLs, Open Graph metadata, and JSON-LD. Per-route social previews require
-prerendering, which is not enabled yet.
+`robots.txt`, `sitemap.xml`, `og.jpg`, and the icon set described below.
+`index.html` carries canonical URLs, Open Graph metadata, and JSON-LD.
+Per-route social previews require prerendering, which is not enabled yet.
 
 ## Tech stack
 
@@ -105,6 +105,25 @@ tab. It uploads the images as a workflow artifact and updates the
 See [`docs/screenshots/README.md`](docs/screenshots/README.md) for the gallery
 and the published image links. The images are not included in the production
 build.
+
+### Icons
+
+The site icon set in `public/` is generated from
+`public/favicon-source.png` (696×696 source, pixel-art Saturn):
+
+- `favicon.ico` - 16, 32, and 48 px frames.
+- `favicon-16x16.png`, `favicon-32x32.png`, `favicon-48x48.png`,
+  `favicon-96x96.png`, `favicon-192x192.png`, `favicon-512x512.png` - PNG
+  fallbacks and manifest icons.
+- `apple-touch-icon.png` - 180×180 opaque icon for iOS home screens.
+- `favicon.svg` - self-contained SVG wrapping the source PNG for browsers that
+  prefer SVG favicons.
+- `site.webmanifest` - PWA manifest with the 192 and 512 icons.
+
+`index.html` links the ICO, SVG, 16/32 PNG, Apple Touch, and manifest files.
+After changing the source image, regenerate the raster sizes with ImageMagick
+(`magick ... -resize NxN`), rebuild `favicon.ico` from the 16/32/48 PNGs, and
+update the embedded PNG in `favicon.svg`.
 
 ### Copy review
 
