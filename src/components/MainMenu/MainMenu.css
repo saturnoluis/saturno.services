@@ -15,10 +15,8 @@
 	padding: var(--size-1);
 	border: var(--border-width) solid var(--color-border-dark);
 	border-radius: var(--radius-1);
-	background: var(--color-surface-primary);
-	backdrop-filter: var(--strength-blur-normal);
 
-	box-shadow: var(--shadow-window);
+	box-shadow: var(--shadow-window), var(--shadow-glass-rim);
 }
 
 .MainMenu--compact {

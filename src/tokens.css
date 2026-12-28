@@ -15,7 +15,7 @@
  *
  * Prefixes:
  *   --font-*             typefaces + the font-size scale
- *   --color-*            palette (seed / accent / text / border / surface / reading / error)
+ *   --color-*            palette (seed / accent / text / border / surface / glass / reading / error)
  *   --gradient-*         title-bar background gradients
  *   --size-*             spacing scale + layout dimensions
  *   --border-*           border width + radius (decoupled from spacing)
@@ -73,6 +73,14 @@
 	--color-surface-primary: oklch(from var(--color-seed-1) 0.24 0.02 h / 0.6);
 	--color-surface-secondary: oklch(from var(--color-seed-1) 0.18 0.01 h / 0.5);
 
+	/* Glass */
+	--color-glass-fill: oklch(from var(--color-seed-1) 0.22 0.025 h / 0.55);
+	--color-glass-highlight: oklch(from var(--color-seed-1) 0.98 0.015 h / 0.65);
+	--color-glass-highlight-soft: oklch(
+		from var(--color-seed-1) 0.98 0.015 h / 0.2
+	);
+	--color-glass-glow: oklch(from var(--color-seed-1) 0.98 0.015 h / 0.18);
+
 	/* Reading */
 	--color-reading-surface: oklch(from var(--color-seed-1) 0.14 0.01 h);
 
@@ -126,9 +134,10 @@
 	--radius-2: 4px;
 
 	/* Effects */
-	--strength-blur-normal: blur(16px);
-	--strength-blur-heavy: blur(32px);
-	--strength-saturation-normal: saturate(180%);
+	--strength-lens-blur: blur(2px);
+	--strength-glass-blur: blur(12px);
+	--strength-glass-blur-heavy: blur(32px);
+	--strength-glass-saturation: saturate(160%);
 
 	/* Bevel + drop shadows (composed from --border-width) */
 	--shadow-emboss:
@@ -147,6 +156,10 @@
 		var(--color-border-bright);
 	--shadow-drop-strong: calc(var(--border-width) * 2)
 		calc(var(--border-width) * 2) var(--color-border-dark);
+	--shadow-glass-rim:
+		inset 0 1.5px 0 var(--color-glass-highlight),
+		inset 0 -1px 0 var(--color-glass-highlight-soft),
+		inset 0 0 22px var(--color-glass-glow);
 	--shadow-window:
 		inset var(--border-width) var(--border-width) var(--color-border-bright),
 		0 30px 60px -30px rgba(0, 0, 0, 0.65);
@@ -181,6 +194,14 @@
 	/* Surfaces */
 	--color-surface-primary: oklch(from var(--color-seed-1) 0.8 0.02 h / 0.4);
 	--color-surface-secondary: oklch(from var(--color-seed-1) 0.9 0.01 h / 0.8);
+
+	/* Glass */
+	--color-glass-fill: oklch(from var(--color-seed-1) 0.8 0.02 h / 0.42);
+	--color-glass-highlight: oklch(from var(--color-seed-1) 0.99 0.01 h / 0.75);
+	--color-glass-highlight-soft: oklch(
+		from var(--color-seed-1) 0.99 0.01 h / 0.25
+	);
+	--color-glass-glow: oklch(from var(--color-seed-1) 0.99 0.01 h / 0.16);
 
 	/* Reading */
 	--color-reading-surface: oklch(from var(--color-seed-1) 0.98 0.005 h);

@@ -24,6 +24,15 @@
 		<link rel="manifest" href="/site.webmanifest" />
 		<link rel="canonical" href="https://saturno.services/" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<script>
+			if (
+				!navigator.userAgentData?.brands?.some(
+					(brand) => brand.brand === 'Chromium',
+				)
+			) {
+				document.documentElement.classList.add('no-lens');
+			}
+		</script>
 		<meta
 			name="description"
 			content="Desarrollo web a medida, interfaces limpias y soluciones digitales sin complicaciones. Desarrollador Frontend Senior en Barcelona."

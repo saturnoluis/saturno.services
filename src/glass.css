@@ -1,0 +1,23 @@
+.Glass {
+	background: var(--color-glass-fill);
+	box-shadow: var(--shadow-glass-rim);
+	backdrop-filter: var(--strength-glass-blur) var(--strength-glass-saturation);
+}
+
+.Glass--lens {
+	backdrop-filter: url(#lens) var(--strength-lens-blur)
+		var(--strength-glass-saturation);
+}
+
+.no-lens .Glass--lens {
+	backdrop-filter: var(--strength-glass-blur) var(--strength-glass-saturation);
+}
+
+@media (prefers-reduced-transparency: reduce) {
+	.Glass,
+	.Glass--lens,
+	.no-lens .Glass--lens {
+		background: var(--color-reading-surface);
+		backdrop-filter: none;
+	}
+}

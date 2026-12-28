@@ -51,5 +51,8 @@ The question control is rendered before `controls`.
   requested size. The safe area accounts for the taskbar and footer heights.
 - Drag to move; use the edge and corner handles to resize.
 - Set `static` for windows that are part of a longer page layout.
+- Windows use the shared glass surface with SVG rim refraction via the `#lens`
+  filter; Chromium gets the lens and other browsers fall back to frosted blur
+  through the `no-lens` root class.
 - Use `className` with a BEM element class from the host view instead of
   targeting internal `Window` classes from another stylesheet.

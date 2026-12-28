@@ -283,6 +283,11 @@ container with:
 - Optional `help` content adds a question control and a non-modal, anchored
   speech bubble with a scrollable body, outside/Escape dismissal, and a
   persistent bottom-right Dismiss action.
+- Uses the shared glass surface in `src/glass.css`: a lens displacement map
+  (the `#lens` filter in `src/App.tsx`, with its map inlined as a data URI)
+  bends the backdrop at the rim, with a frosted blur fallback for browsers
+  without SVG `backdrop-filter` support (tracked by the `no-lens` class on
+  `<html>`).
 - Accepts a `className` prop (merged with `Window` and its modifier classes) so
   host views can style individual windows via BEM element classes.
 
@@ -350,11 +355,13 @@ in both themes.
 
 `src/tokens.css` is the single source of truth for spacing, color, and
 typography. It uses eight prefixes: `--font-*` (typefaces + the type scale),
-`--color-*` (palette), `--gradient-*` (title-bar background gradients),
-`--size-*` (spacing scale + layout dimensions), `--border-*` (border width and
-radius), `--strength-*` (reusable filter primitives), `--shadow-*` (bevel and
-drop shadows, composed from `--border-width`), and `--outline-*` (focus-ring
-style). See the header comment in `tokens.css` for the full taxonomy.
+`--color-*` (palette, including glass fill and highlight tokens),
+`--gradient-*` (title-bar background gradients), `--size-*` (spacing scale +
+layout dimensions), `--border-*` (border width and radius), `--strength-*`
+(reusable filter primitives for glass blur and saturation), `--shadow-*` (bevel,
+glass rim, and drop shadows, composed from `--border-width`), and `--outline-*`
+(focus-ring style). See the header comment in `tokens.css` for the full
+taxonomy.
 
 **Seeds and derivation.** `--color-seed-1..4` are the only colors authored from
 scratch — they carry the hue and chroma. Every other `--color-*` token is

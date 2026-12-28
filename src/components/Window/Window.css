@@ -9,10 +9,7 @@
 
 	border: var(--border-width) solid var(--color-border-dark);
 	border-radius: var(--radius-1);
-	box-shadow: var(--shadow-window);
-
-	background: var(--color-surface-primary);
-	backdrop-filter: url(#glass-distortion);
+	box-shadow: var(--shadow-window), var(--shadow-glass-rim);
 
 	user-select: none;
 	touch-action: none;

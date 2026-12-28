@@ -341,7 +341,8 @@
 		border-radius: var(--radius-1);
 		box-shadow: var(--shadow-emboss);
 		background: var(--color-surface-secondary);
-		backdrop-filter: var(--strength-blur-normal);
+		backdrop-filter: var(--strength-glass-blur)
+			var(--strength-glass-saturation);
 		text-decoration: none;
 		color: var(--color-text);
 		font-family: var(--font-title);

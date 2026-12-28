@@ -35,6 +35,17 @@ function DesktopLayout() {
 	);
 }
 
+const LENS_MAP_HREF = `data:image/svg+xml,${encodeURIComponent(
+	`<svg xmlns='http://www.w3.org/2000/svg' width='470' height='268' viewBox='0 0 470 268'>
+	<filter id='b'><feGaussianBlur stdDeviation='14'/></filter>
+	<linearGradient id='x'><stop stop-color='black'/><stop offset='1' stop-color='red'/></linearGradient>
+	<linearGradient id='y' x2='0' y2='1'><stop stop-color='black'/><stop offset='1' stop-color='blue'/></linearGradient>
+	<rect width='470' height='268' fill='url(#x)'/>
+	<rect width='470' height='268' fill='url(#y)' style='mix-blend-mode: screen'/>
+	<rect x='26' y='26' width='418' height='216' fill='#800080' filter='url(#b)'/>
+</svg>`,
+)}`;
+
 function App() {
 	return (
 		<I18nProvider>
@@ -47,33 +58,27 @@ function App() {
 							focusable='false'
 						>
 							<filter
-								id='glass-distortion'
-								x='0%'
-								y='0%'
+								id='lens'
+								x='0'
+								y='0'
 								width='100%'
 								height='100%'
+								colorInterpolationFilters='sRGB'
 							>
-								<feTurbulence
-									type='fractalNoise'
-									baseFrequency='0.003 0.003'
-									numOctaves='1'
-									seed='50'
-									result='noise'
-								/>
-								<feGaussianBlur
-									in='noise'
-									stdDeviation='2'
-									result='blurred'
+								<feImage
+									href={LENS_MAP_HREF}
+									result='map'
+									width='100%'
+									height='100%'
+									preserveAspectRatio='none'
 								/>
 								<feDisplacementMap
 									in='SourceGraphic'
-									in2='blurred'
-									scale='85'
+									in2='map'
+									scale='16'
 									xChannelSelector='R'
-									yChannelSelector='G'
-									result='displaced'
+									yChannelSelector='B'
 								/>
-								<feGaussianBlur in='displaced' stdDeviation='8' />
 							</filter>
 						</svg>
 						<div className='App'>

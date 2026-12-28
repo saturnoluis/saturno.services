@@ -18,7 +18,9 @@ export default function Taskbar({ menuOpen, onMenuClick }: TaskbarProps) {
 		<div
 			role='toolbar'
 			aria-label={t('taskbar.aria')}
-			className={scrollable ? 'Taskbar Taskbar--fixed' : 'Taskbar'}
+			className={
+				scrollable ? 'Taskbar Taskbar--fixed Glass' : 'Taskbar Glass'
+			}
 		>
 			<div className='Taskbar__navigation'>
 				<Button

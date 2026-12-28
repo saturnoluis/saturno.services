@@ -81,7 +81,7 @@ export default function MainMenu({ open, onClose }: MainMenuProps) {
 	return (
 		<div
 			ref={menuRef}
-			className={['MainMenu', isCompact ? 'MainMenu--compact' : '']
+			className={['MainMenu', 'Glass', isCompact ? 'MainMenu--compact' : '']
 				.filter(Boolean)
 				.join(' ')}
 		>

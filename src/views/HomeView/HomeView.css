@@ -27,7 +27,7 @@
 	min-height: var(--homeview-hero-height);
 	padding: var(--size-3);
 	padding-bottom: calc(var(--size-6) + var(--size-3));
-	backdrop-filter: var(--strength-blur-normal);
+	background-color: oklch(from var(--color-reading-surface) l c h / 0.2);
 }
 
 .HomeView__scroll-cue {
@@ -171,12 +171,8 @@
 	min-height: var(--homeview-section-height);
 	padding: var(--size-4) var(--size-4);
 	scroll-margin-top: calc(var(--size-taskbar) + var(--size-4));
-	background: linear-gradient(
-		to bottom,
-		oklch(from var(--color-reading-surface) l c h / 1),
-		oklch(from var(--color-reading-surface) l c h / 0.6),
-		oklch(from var(--color-reading-surface) l c h / 0)
-	);
+	background-color: oklch(from var(--color-reading-surface) l c h / 0.4);
+	backdrop-filter: blur(var(--size-4));
 }
 
 .HomeView__services-container {
@@ -338,7 +334,8 @@
 	padding: var(--size-6) var(--size-5);
 	padding-bottom: var(--size-7);
 	background: oklch(from var(--color-reading-surface) l c h / 0.8);
-	backdrop-filter: var(--strength-blur-heavy);
+	backdrop-filter: var(--strength-glass-blur-heavy)
+		var(--strength-glass-saturation);
 }
 
 .HomeView__experience-columns {

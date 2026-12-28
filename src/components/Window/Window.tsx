@@ -247,6 +247,8 @@ export default function Window({
 			aria-labelledby={title ? titleId : undefined}
 			className={[
 				'Window',
+				'Glass',
+				'Glass--lens',
 				className,
 				isCompact ? 'Window--compact' : '',
 				isStatic ? 'Window--static' : '',

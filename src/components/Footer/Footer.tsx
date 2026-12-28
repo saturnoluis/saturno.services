@@ -7,7 +7,9 @@ export default function Footer() {
 	const { t } = useI18n();
 
 	return (
-		<footer className={scrollable ? 'Footer' : 'Footer Footer--fixed'}>
+		<footer
+			className={scrollable ? 'Footer Glass' : 'Footer Footer--fixed Glass'}
+		>
 			<span className='Footer__text'>{t('footer.signature')}</span>
 		</footer>
 	);
