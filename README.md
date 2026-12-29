@@ -29,7 +29,7 @@ The business follows an open-book model: clients work directly with the person
 writing the code, and domains, servers, and third-party tools are registered in
 their name at cost, without markups.
 
-Custom pixel-art illustrations are by Dulce Camacho (`@dulceilustra` ·
+Custom pixel-art illustrations are by Dulce Saturno (`@dulceilustra` ·
 `dulceilustra.com`). Icons are from the Pixel Icon Library by HackerNoon
 (CC BY 4.0).
 

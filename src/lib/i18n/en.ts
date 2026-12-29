@@ -347,7 +347,7 @@ export const en: MessageCatalog = {
 		'"Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."',
 	'portfolio.p2.author': '- Founders, The Latin Bros',
 
-	'portfolio.p3.name': 'Dulce Ilustra',
+	'portfolio.p3.name': 'Dulce Saturno',
 	'portfolio.p3.meta': 'Barcelona, Spain · Editorial art catalog',
 	'portfolio.p3.summary':
 		'An editorial online catalog showcasing illustration, oil painting, and comics, designed like a printed art book where English and Spanish sit side by side.',
@@ -366,7 +366,7 @@ export const en: MessageCatalog = {
 	'portfolio.p3.visit': '↗ Visit dulceilustra.com',
 	'portfolio.p3.creditLabel': 'Illustrations',
 	'portfolio.p3.creditBody':
-		'Custom pixel art by Dulce Camacho (@dulceilustra · dulceilustra.com).',
+		'Custom pixel art by Dulce Saturno (@dulceilustra · dulceilustra.com).',
 
 	'editor.properties': 'Properties',
 	'editor.effects': 'Effects',

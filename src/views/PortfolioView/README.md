@@ -33,6 +33,6 @@ professional.
 - Project and section data lives in the `SECTIONS` constant in the view.
 - Section ids (`staff-augmentation`, `desarrollo-web`) are linked from
   `ServicesView` and the main menu flow.
-- Dulce Camacho is credited as the site's illustrator, not as a testimonial
+- Dulce Saturno is credited as the site's illustrator, not as a testimonial
   source.
 - Prefer real outcomes and verifiable details over decorative copy.

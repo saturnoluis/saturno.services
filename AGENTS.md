@@ -14,7 +14,7 @@ draggable windows over a WebGL2 wallpaper. To build a mental model, start with
 - Contact and Portfolio are core business pages; keep them clean and
   professional.
 - WallpaperEditorView is a playful customization tool and easter egg.
-- Custom illustrations are by Dulce Camacho (`@dulceilustra`,
+- Custom illustrations are by Dulce Saturno (`@dulceilustra`,
   `dulceilustra.com`). Credit her as the illustrator; never present her as a
   client testimonial.
 - Source code is MIT-licensed; website copy and illustrations are not. See
