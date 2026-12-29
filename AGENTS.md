@@ -103,9 +103,10 @@ There are no release tags.
    as `chore(release): vX.Y.Z` on `develop`, and fast-forwards local `main`.
    It never pushes.
 2. Push both branches: `git push origin develop main`.
-3. On the VPS, pull `main` and run `npm run deploy`.
-4. Verify: `curl -s https://saturno.services/version.txt` must show the new
-   version.
+3. Luis runs the VPS steps himself: on the VPS he pulls `main` and runs
+   `npm run deploy`. Agents must not connect to the VPS or attempt SSH access.
+4. Verify with the live stamp: `curl -s https://saturno.services/version.txt`
+   must show the new version once Luis confirms the deploy.
 
 ## Deploying to the VPS
 
@@ -123,6 +124,13 @@ version unless `--force` is passed. It builds, stamps `dist/version.txt`
 
 The live version stamp is also the quickest way to know what the public site is
 running at any moment.
+
+Agent boundary: never attempt to SSH into or run commands on the VPS, even when
+a deploy or verification appears blocked. Luis keeps VPS access personal and
+transparent to himself; agents work only in the local repo (or a local VPS
+checkout if one is explicitly provided). When a VPS fact is uncertain, confirm
+it from the live URL/version stamp or ask Luis rather than probing the server,
+then hand off the VPS steps (`git pull`, `npm run deploy`) for Luis to run.
 
 ## Commit rules
 
