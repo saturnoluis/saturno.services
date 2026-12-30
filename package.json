@@ -31,7 +31,7 @@
 		"react-dom": "^19.2.8",
 		"react-router": "^8.5.1",
 		"three": "^0.188.0",
-		"twgl.js": "^7.0.5"
+		"twgl.js": "^7.0.6"
 	},
 	"devDependencies": {
 		"@types/node": "^26.6.12",
